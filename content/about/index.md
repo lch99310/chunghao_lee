@@ -100,8 +100,6 @@ So I built one. I qualified a second-source module for real, alongside the custo
 
 **When you have nothing that makes a counterparty move, build it. Leverage is manufactured before the conversation, not discovered during it.**
 
-*More from both sides of the supplier table: [Both Sides of the Supplier Table](/portfolio/both-sides-of-the-supplier-table/).*
-
 ---
 
 ### University of Maryland — Supply Chain Analyst & Research Assistant
@@ -146,8 +144,3 @@ I tend to solve my own problems by building something, then open-sourcing it.
 
 I also write about how humans and AI should divide the work — [Beyond the Interface: Designing a Common Language for Humans and AI](/posts/beyond-the-interface-designing-a-common-language-for-humans-and-ai/).
 
----
-
-## Get in Touch
-
-If you work on AI evaluation and assurance, or on the data centres AI runs on, in Sydney or across APAC, I'd be glad to compare notes: [email](mailto:lch99310@gmail.com) · [LinkedIn](https://www.linkedin.com/in/lch99310/).
