@@ -14,24 +14,9 @@ Hi, I'm **Chung-Hao (CH) Lee 李崇豪**, based in Sydney.
 
 ### Now: TikTok
 
-TikTok Live relies on dozens of AI models to judge live content — nudity, hate speech, bullying and more. When a model gets a call wrong, someone has to work out why and make sure the right team fixes it. That is my job. I built the process and the platform for it from scratch. Its third generation, RCA Copilot, is an AI agent that does the first pass while people make the final call.
+TikTok Live relies on 35 AI models to judge live content — nudity, hate speech, bullying and more. When a model gets a call wrong, someone has to work out why and make sure the right team fixes it. That is my job. I built the process and the platform for it from scratch; it has cut investigation time by about 56%. Its third generation, RCA Copilot, is an AI agent that does the first pass while people make the final call.
 
 I also build the answer key. To know whether a model is right, you need cases where the right answer is already known. I built the AI pipeline that produces them: over a million cases, labeled at ~99% accuracy, used to test the models in production.
-
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin:24px 0;">
-  <div style="border:1px solid rgba(128,128,128,0.35);border-radius:8px;padding:14px 16px;">
-    <div style="font-size:1.6rem;font-weight:800;line-height:1.2;">35 models</div>
-    <div style="font-size:0.9rem;opacity:0.8;">in production, judging live content</div>
-  </div>
-  <div style="border:1px solid rgba(128,128,128,0.35);border-radius:8px;padding:14px 16px;">
-    <div style="font-size:1.6rem;font-weight:800;line-height:1.2;">1M+ cases</div>
-    <div style="font-size:0.9rem;opacity:0.8;">labeled at ~99% accuracy</div>
-  </div>
-  <div style="border:1px solid rgba(128,128,128,0.35);border-radius:8px;padding:14px 16px;">
-    <div style="font-size:1.6rem;font-weight:800;line-height:1.2;">~56% faster</div>
-    <div style="font-size:0.9rem;opacity:0.8;">to find out why a model got it wrong</div>
-  </div>
-</div>
 
 ### How I got here
 
