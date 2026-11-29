@@ -1,4 +1,4 @@
-At TikTok in Sydney, I build the systems that check AI's judgments and trace each mistake to its cause. Before that, I spent six years on hardware: factory lines at Pegatron (building Google Home, ~2M units/yr), supply-chain research at the University of Maryland, and industrial AI for Dell at Wistron.
+I learned this on factory lines, long before AI. At Pegatron, when a Google Home line stopped, the real cause turned out to be a supplier's glue. At Wistron, I used AI to catch laptop failures early. Now, at TikTok, I do the same for AI itself: find where its judgments go wrong, and why.
 
 [About me](about) · [Portfolio](Portfolio) · [Posts](posts)
 
@@ -7,7 +7,7 @@ At TikTok in Sydney, I build the systems that check AI's judgments and trace eac
 
 **Start reading**
 
-* **How AI gets checked** — [Beyond the Interface: Designing a Common Language for Humans and AI](/posts/beyond-the-interface-designing-a-common-language-for-humans-and-ai/). How people and AI should divide the work, and who makes the final call.
+* **When AI gets it wrong** — [Beyond the Demo: What I Learned When My AI-Powered Site Was Running on Fake Data](/posts/what-i-learned-when-my-ai-powered-site-was-running-on-fake-data/), and how I found out. [Beyond the Model: Infrastructure and Workflow Design are the Hidden Engines of AI Iteration](/posts/beyond-the-model-infrastructure-and-workflow-design-are-the-hidden-engines/), with a laptop failure-detection case from the factory floor.
 * **Where AI runs** — [Data Center 101](/tags/data-center-101/), a 14-part series on how AI data centres work, and [Why Global Capital Is Betting on Sydney's AI Data Centers](/posts/sydney-ai-data-center-advantages/).
 
 Every series and topic: [Tags](tags).
