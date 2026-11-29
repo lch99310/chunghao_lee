@@ -6,53 +6,42 @@ showPagination = false
 showAuthor = true
 +++
 
-## From atoms to tokens: map the supply chain, find the bottleneck, build the loop.
+## When AI makes the wrong call, I find out why.
 
-**Bridging atom factories and token factories.** Atom factories build AI's hardware — chips, servers, power. Token factories (data centers) turn that hardware into intelligence. My work lives in the translation between the two: between the physical constraints of supply, and the AI workloads that run on top. I've worked both ends, and both sides of the supplier table.
+At TikTok, I build the systems that check AI's judgments and trace each mistake to its cause. Before that, I spent six years on hardware: factory lines, supply chains, and the AI that kept them running.
 
-> **Product = Analysis + Process.**
->
-> Analysis maps the supply chain and finds the bottleneck. Process turns the answer into a repeatable loop that can scale beyond one person.
+Hi, I'm **Chung-Hao (CH) Lee 李崇豪**, based in Sydney.
 
-Hi, I'm **Chung-Hao (CH) Lee 李崇豪** — based in Sydney.
+### Now: TikTok
 
-Since 2018, my work has followed one thread: find the physical single points of failure behind complex systems, then build the systems that manage them.
+TikTok Live relies on dozens of AI models to judge live content — nudity, hate speech, bullying and more. When a model gets a call wrong, someone has to work out why and make sure the right team fixes it. That is my job. I built the process and the platform for it from scratch. Its third generation, RCA Copilot, is an AI agent that does the first pass while people make the final call.
 
-I started on factory floors and grew into AI systems. At **Pegatron Suzhou** I led a 15-person cross-functional team operating the Google Home manufacturing line — around 2M AIoT units a year — and learned what a supply agreement is worth when a line is down and the supplier isn't yours.
+I also build the answer key. To know whether a model is right, you need cases where the right answer is already known. I built the AI pipeline that produces them: over a million cases, labeled at ~99% accuracy, used to test the models in production.
 
-As a Supply Chain Analyst at the **University of Maryland**, I owned the semiconductor portion of a National Defense Industrial Association study, mapping raw-material, supplier and logistics risk and the single points of failure inside them, using public data only. The work was covered by *National Defense Magazine*.
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin:24px 0;">
+  <div style="border:1px solid rgba(128,128,128,0.35);border-radius:8px;padding:14px 16px;">
+    <div style="font-size:1.6rem;font-weight:800;line-height:1.2;">35 models</div>
+    <div style="font-size:0.9rem;opacity:0.8;">in production, judging live content</div>
+  </div>
+  <div style="border:1px solid rgba(128,128,128,0.35);border-radius:8px;padding:14px 16px;">
+    <div style="font-size:1.6rem;font-weight:800;line-height:1.2;">1M+ cases</div>
+    <div style="font-size:0.9rem;opacity:0.8;">labeled at ~99% accuracy</div>
+  </div>
+  <div style="border:1px solid rgba(128,128,128,0.35);border-radius:8px;padding:14px 16px;">
+    <div style="font-size:1.6rem;font-weight:800;line-height:1.2;">~56% faster</div>
+    <div style="font-size:0.9rem;opacity:0.8;">to find out why a model got it wrong</div>
+  </div>
+</div>
 
-At **Wistron Taipei** — a global Tier-1 ODM for Dell — I brought industrial AI to Dell laptop manufacturing, delivering $1.2M in annual cost savings through AI-driven predictive maintenance across 20B+ telemetry records scaling to 40B+. Dell's SVP of Worldwide Procurement signed the 2023 award for the programme I led. Sitting on the supplier side taught me the other half of the table: how a quote is built, where the margin sits, and what a customer can and cannot be asked to pay for.
+### How I got here
 
-Now at **TikTok Sydney**, I point the same method at AI itself. I built TikTok Live's Root Cause Analysis system — process and platform — from 0 to 1, tracing why content-moderation models fail and routing each fix to the team that owns it. Its third generation, RCA Copilot, is an AI agent where humans and agents work in one system.
+I started on a factory floor. At **Pegatron** in Suzhou I ran the line that built Google Home, about two million units a year, and learned that when a product fails, the obvious suspect is rarely the cause. At the **University of Maryland** I mapped where a defence semiconductor supply chain could break, for a National Defense Industrial Association study. At **Wistron**, one of Dell's main manufacturers, I brought AI onto the factory floor: models reading 20B+ machine records to catch failures early, saving $1.2M a year.
 
-Two years ago I started reading down the stack: from the models I operate, to the servers under them, to the power and land under those. That reading became the [Data Center](/tags/data-center/) series, an Australian siting framework, and a daily intelligence feed I run for myself. It's the direction I'm heading — the buying side of data centre capacity: what it costs, where it goes, and what the deal says.
+Different places, the same work: analysis to find out why, and process so the fix holds. **Product = Analysis + Process.**
 
-The through-line isn't a domain. It's the method: map the supply chain, find the bottleneck, then design repeatable workflows that close the loop.
+### The machines underneath
 
----
-
-## Both Sides of the Supplier Table
-
-Most people who buy have only ever bought. I've done both, and the second half is what makes the first half work.
-
-Contract manufacturing runs on a two-sided relationship. At **Pegatron** I was the factory — holding the line, chasing suppliers, carrying the cost when something upstream failed. At **Wistron** I was the supplier — building the quote, defending the price, asking a Tier-1 customer to pay for something. The two jobs read the same contract from opposite ends, and only one of them teaches you where a quote is soft, when a counterparty genuinely cannot deliver, and when they are simply holding a position.
-
-Buying capacity is that same job at a different scale: securing supply from a counterparty you don't control, at a price you can defend, under a contract that decides who carries the risk.
-
----
-
-## Data Centres — What I've Built and Published
-
-For the past two years I've been working down into the commercial side of data centres: how capacity is priced, where it gets built, how it's financed, and what the contracts say. Self-directed, and published as I go.
-
-**[Data Center 101](/tags/data-center-101/)** — a self-taught 14-part series working down the stack. TCO economics and why this is an OPEX-dominated business, power, cooling, the supply chain from copper mines to AI clusters, reliability tiers, DCIM, and a [Sydney regional deep-dive](/tags/data-center/).
-
-**A data-driven siting framework for Australia** — data centres have to go somewhere, and there was no public, evidence-based way to argue about where. My GovHack 2025 entry built one: every major Australian region scored across five factors — power, cooling, connectivity, talent, land — using AEMO grid data, Bureau of Meteorology temperature and water data, Telstra InfraCo fibre and submarine-cable maps, Tech Council workforce data, and ABS population data. It put Brisbane and the ACT first, and scored Sydney's power zero. A year on, grid capacity is the constraint this market talks about most, and operators are being pushed toward Brisbane.
-
-**[My Daily Digest](https://github.com/lch99310/My_Daily_Digest)** — keeping a thesis current is a data problem, so I automated it. A daily brief I built and run for myself across 13 data-centre sources, including nine Australian operators and the AEMC and AEMO grid feeds, plus geopolitical risk and AI-builder tracking. GitHub Actions and free LLM APIs, delivered to Telegram in Traditional Chinese.
-
-**Capital and cycles** — infrastructure is financed long before it is proven, so I write about the money as much as the machines: [Why Global Capital Is Betting on Sydney's AI Data Centers](/posts/sydney-ai-data-center-advantages/) · [The AI Supply Chain Dividend](/posts/the-ai-supply-chain-dividend/) · [From the Coolidge Prosperity to the AI Boom](/posts/from-coolidge-prosperity-to-ai-boom/) · [The Global AI Training Pivot](/posts/passport-to-ai-era-special-editionthe-global-ai-training-pivot-positioning-sydney-as-a-strategic-infrastructure-nexus/).
+AI also needs machines to run on. For the past two years I've been studying the data centres that house them — power, cooling, siting, cost and contracts — and writing it up as I go: the 14-part [Data Center 101](/tags/data-center-101/) series, a data-driven siting framework for Australia built at GovHack 2025, a [daily briefing](https://github.com/lch99310/My_Daily_Digest) I run on data-centre and grid news, and essays on the capital behind the build, starting with [Why Global Capital Is Betting on Sydney's AI Data Centers](/posts/sydney-ai-data-center-advantages/).
 
 ---
 
@@ -81,9 +70,17 @@ I own Root Cause Analysis for TikTok Live's content-moderation AI — the proces
 - As the RCA platform matured and the operation scaled across the organisation, my scope focused to owning nudity detection end-to-end in greater depth — raising that model's F1 score 38% (to 80%+) through multi-agent orchestration with an arbiter agent and describe-then-verify hallucination control.
 - Established a recurring Product–Ops–Policy review that turns root-cause findings into owned fixes — a standing governance forum with named accountability, replacing case-by-case escalation with a systematic feedback loop from risk discovery to downstream ownership.
 
-#### What this side of the table taught me
+#### Story Sharing - Making "why did the model get this wrong?" answerable at scale
 
-I operate the workload that data centres exist to serve. Running 35 production models day to day is a direct education in what compute demand actually looks like from the inside — how it grows, where it spikes, and what happens when the capacity underneath it is wrong.
+**The goal was never to analyse more cases. It was to make every analysis end in a fix that someone owned.**
+
+When a moderation model made a wrong call, the evidence for why sat in several disconnected systems, and a finding was only worth something if it reached the team that could act on it.
+
+I started with the process, not the tool. First a checklist, so every investigation asked the same questions in the same order. Then a decision tree, so each case ended at one root cause instead of a list of possibilities. Only once the method held did I build the platform around it: one workspace for discovery, investigation and hand-off, with every finding routed to the team that owns the fix — algorithm, labeling, engineering or policy. The third generation, RCA Copilot, lets an AI agent do the first pass while people make the call.
+
+Investigation time fell by about 56%, and the platform now serves 40+ users and 10,000+ queries a month, including teams outside RCA.
+
+**A tool only scales a method that already works. Build the method first; then automate it.**
 
 *TikTok Spot Bonus Award, 2025 Q4 — for independently leading the RCA platform with strong ownership and cross-functional delivery.*
 
@@ -95,18 +92,6 @@ I operate the workload that data centres exist to serve. Running 35 production m
 - Worked inside a **global Tier-1 ODM for Dell** — the supplier side of the hardware supply chain.
 - Led a three-phase industrial AI program for Dell laptop manufacturing (smart diagnosis → predictive forecasting → knowledge consolidation) across 6 cross-functional teams and **20B+ telemetry records, scaling to 40B+**; also deployed LLMs for log analysis at scale.
 - Results: **70% faster debugging · 50% fewer return-to-repairs · $1.2M annual savings.**
-
-#### Story Sharing - Sizing an expansion, and settling who pays for it
-
-**The goal was never to win the argument. It was to keep the programme funded.**
-
-The programme ran on telemetry streaming off machines in the field, stored in the cloud on our side of the relationship. It worked well enough on laptops that the customer wanted desktops added — several times the data, and more storage than we were paying for. Nothing further could run until someone bought the capacity, and nobody had budgeted for it.
-
-I sized the growth and chose the option that fitted the existing stack over the cheapest one, on the view that migrating later would cost more than the difference now. Then I put the number to the customer. Their opening position was that the storage sat on our infrastructure, so it was our cost to carry.
-
-I did not argue about whose infrastructure it was. Arguing over ownership only produces two versions of the same story. I rebuilt the case from the record — why the expansion was needed, why this option and not the cheaper one, how the price was derived — and proposed splitting it. That reframing was the whole move: from *whose cost is this* to *how do we share it*.
-
-**We settled on a shared cost. Neither side won, which is exactly why the next expansion started from a precedent instead of a fight.**
 
 ---
 
@@ -130,17 +115,7 @@ So I built one. I qualified a second-source module for real, alongside the custo
 
 **When you have nothing that makes a counterparty move, build it. Leverage is manufactured before the conversation, not discovered during it.**
 
-#### Recovering the cost, and choosing what to give up
-
-**The second goal was not full recovery. It was a bill the customer would agree to share.**
-
-The stoppage left a real loss, and because the supplier was the customer's nomination, we put the claim to them. They pushed back: the fault was not wholly theirs.
-
-I did not contest that. Fighting over whose fault it was would have gone nowhere, so I moved the question from *whether* to *how much*, and broke the loss into a line-by-line bill — materials, rework, overhead, idle direct labour — each item with its basis and its evidence. In a money conversation what persuades is never grievance. It is an account the other side can audit and cannot fault.
-
-Then I discounted the idle-labour line myself. It was defensible, because those operators could be redeployed and the full figure was never truly lost. It was also a signal: we were not there to squeeze the last dollar out of the account.
-
-**Giving up one line bought something worth more than the line — a counterparty still willing to deal with us the following year. The aim is not to win the round. It is to make sure there is another one.**
+*More from both sides of the supplier table: [Both Sides of the Supplier Table](/portfolio/both-sides-of-the-supplier-table/).*
 
 ---
 
@@ -184,12 +159,10 @@ I tend to solve my own problems by building something, then open-sourcing it.
 
 **[WikiPolyDraft](https://github.com/lch99310/WikiPolyDraft)** — an open-source tool for AI-drafted Wikipedia translations. First article: Barangaroo, Sydney.
 
-I also write about how humans and AI should divide the work — [Beyond the Interface: Designing a Common Language for Humans and AI](/posts/beyond-the-interface-designing-a-common-language-for-humans-and-ai/). Most people are still using AI without having decided what they think about it; that essay is what I think.
+I also write about how humans and AI should divide the work — [Beyond the Interface: Designing a Common Language for Humans and AI](/posts/beyond-the-interface-designing-a-common-language-for-humans-and-ai/).
 
 ---
 
-## Let's Talk
+## Get in Touch
 
-If you're working on the commercial and physical side of AI infrastructure — data centre capacity, siting and power, procurement and contracts, or the supply chains underneath — especially in Sydney or across APAC, I'd genuinely enjoy comparing notes. I'm equally happy being told where my reading of the market is wrong.
-
-Reach me by [email](mailto:lch99310@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/lch99310/).
+If you work on AI evaluation and assurance, or on the data centres AI runs on, in Sydney or across APAC, I'd be glad to compare notes: [email](mailto:lch99310@gmail.com) · [LinkedIn](https://www.linkedin.com/in/lch99310/).

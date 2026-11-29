@@ -1,34 +1,30 @@
-### From atoms to tokens: map the supply chain, find the bottleneck, build the loop.
-##### Bridging atom factories and token factories — and the commercial layer in between: how AI capacity gets priced, sited, and contracted.
-###### Product = Analysis + Process.
+At TikTok in Sydney, I build the systems that check AI's judgments and trace each mistake to its cause. Before that, I spent six years on hardware: factory lines, supply chains, and the AI that kept them running.
 
-I'm **Chung-Hao (CH) Lee** — based in Sydney.
-
-From factory floors at Pegatron (building Google Home, ~2M units/yr in Suzhou) and the supplier side of Dell's supply chain at Wistron, to building TikTok Live's RCA system 0→1 — work threading hardware supply chains into AI operations.
-
-I've sat on both sides of the supplier table — managing suppliers on a production line, and being the supplier to a Tier-1 customer. Since 2026 I've been studying what sits underneath AI: the buildings, the power, and the contracts that decide where AI can run and what it costs.
-
-This site is where I write, build, and think in public.
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin:28px 0;text-align:left;">
+  <div style="border:1px solid rgba(128,128,128,0.35);border-radius:8px;padding:14px 16px;">
+    <div style="font-size:1.6rem;font-weight:800;line-height:1.2;">1M+ cases</div>
+    <div style="font-size:0.9rem;opacity:0.8;">labeled at ~99% accuracy to test AI models · TikTok</div>
+  </div>
+  <div style="border:1px solid rgba(128,128,128,0.35);border-radius:8px;padding:14px 16px;">
+    <div style="font-size:1.6rem;font-weight:800;line-height:1.2;">~56% faster</div>
+    <div style="font-size:0.9rem;opacity:0.8;">to find out why a model got it wrong · TikTok</div>
+  </div>
+  <div style="border:1px solid rgba(128,128,128,0.35);border-radius:8px;padding:14px 16px;">
+    <div style="font-size:1.6rem;font-weight:800;line-height:1.2;">$1.2M a year</div>
+    <div style="font-size:0.9rem;opacity:0.8;">saved with AI on the factory floor · Wistron</div>
+  </div>
+</div>
 
 [About me](about) · [Portfolio](Portfolio) · [Posts](posts)
 
 ---
 <div align="left">
 
-**Start here** — three pieces that show how I think about the physical layer:
+**Start reading**
 
-* [Why Global Capital Is Betting on Sydney's AI Data Centers](/posts/sydney-ai-data-center-advantages/) — A$21.6B, A$25B, A$20B written to the same address in twelve months. What the world's most disciplined capital allocators saw, and why the advantage compounds.
-* [Data Center 101](/tags/data-center-101/) — a 14-part series on how AI data centers actually work: TCO economics, power, cooling, supply chain, and a Sydney deep-dive.
-* [From the Coolidge Prosperity to the AI Boom](/posts/from-coolidge-prosperity-to-ai-boom/) — a century's echo. Every infrastructure boom is financed before it is proven; this one is no exception.
+* **How AI gets checked** — [Beyond the Interface: Designing a Common Language for Humans and AI](/posts/beyond-the-interface-designing-a-common-language-for-humans-and-ai/). How people and AI should divide the work, and who makes the final call.
+* **Where AI runs** — [Data Center 101](/tags/data-center-101/), a 14-part series on how AI data centres work, and [Why Global Capital Is Betting on Sydney's AI Data Centers](/posts/sydney-ai-data-center-advantages/).
 
-**Continuously updated series** (full archive in [Tags](tags)):
-
-* [Passport to AI Era](/tags/passport-to-ai-era/) — AI industry analysis: data centers, capital and supply chains, Sydney as an AI infrastructure nexus.
-* [Data Center](/tags/data-center/) — everything on the physical layer, in one place.
-* [AI Practice Journal](/tags/ai-practice-journal/) — Hands-on AI side projects (multi-lens-thinking, WikiPolyDraft, My Daily Digest).
-* [Beyond the XXX](/tags/beyond-the___/) — Reflections and root-cause thinking from professional journey and daily life — including [Beyond the Interface](/posts/beyond-the-interface-designing-a-common-language-for-humans-and-ai/), on designing a common language between humans and AI.
-* [Product Decoder](/tags/product-decoder/) — Deconstructing exceptional product designs.
-* [Book Review](/tags/book-review/) — Notes from impactful books.
+Every series and topic: [Tags](tags).
 
 </div>
-
