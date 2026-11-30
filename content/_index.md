@@ -1,4 +1,4 @@
-I learned this on factory lines, long before AI. At Pegatron, when a Google Home line stopped, the real cause turned out to be a supplier's glue. At Wistron, I used AI to catch laptop failures early. Now, at TikTok, I do the same for AI itself: find where its judgments go wrong, and why.
+I learned this on factory lines, long before AI. At Pegatron, when products started failing inspection, everyone first suspected our own line; the real cause was a supplier that had quietly changed one material. At Wistron, I used AI to catch laptop failures early. Now, at TikTok, I do the same for AI itself: find where its judgments go wrong, and why.
 
 [About me](about) · [Portfolio](Portfolio) · [Posts](posts)
 

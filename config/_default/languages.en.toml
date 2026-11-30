@@ -9,14 +9,14 @@ title = "Chung-Hao Lee"
 [params]
   dateFormat = "January 2, 2006"
   # mainSections = ["section1", "section2"]
-  description = "Chung-Hao (CH) Lee, Sydney. When AI makes the wrong call, I find out why. Essays on AI quality, data centres and supply chains."
+  description = "Chung-Hao (CH) Lee, Sydney. AI makes mistakes. I find out why. Essays on AI quality, data centres and supply chains."
   favicon = "favicon.ico"
 
 [params.author]
   name = "Chung-Hao Lee"
   image = "img/author_CHLee.jpg"
-  headline = "When AI makes the wrong call, I find out why."
-  bio = "When AI makes the wrong call, I find out why."
+  headline = "AI makes mistakes. I find out why."
+  bio = "AI makes mistakes. I find out why."
   links = [
      { email = "mailto:lch99310@gmail.com" },
   #   { link = "https://link-to-some-website.com/" },
