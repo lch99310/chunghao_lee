@@ -7,14 +7,14 @@ title = "Chung-Hao Lee"
 
 [params]
   dateFormat = "2006 年 1 月 2 日"
-  description = "Chung-Hao (CH) Lee，雪梨。AI 判錯的時候，我負責找出原因。文章涵蓋 AI 品質、資料中心與供應鏈。"
+  description = "Chung-Hao (CH) Lee，雪梨。AI 會出錯。我找出原因。文章涵蓋 AI 品質、資料中心與供應鏈。"
   favicon = "favicon.ico"
 
 [params.author]
   name = "Chung-Hao Lee"
   image = "img/author_CHLee.jpg"
-  headline = "AI 判錯的時候，我負責找出原因。"
-  bio = "AI 判錯的時候，我負責找出原因。"
+  headline = "AI 會出錯。我找出原因。"
+  bio = "AI 會出錯。我找出原因。"
   links = [
     { email = "mailto:lch99310@gmail.com" },
     { linkedin = "https://www.linkedin.com/in/lch99310/" },
