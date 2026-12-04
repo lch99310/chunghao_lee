@@ -67,6 +67,7 @@ The model's accuracy (F1) rose 38%, to above 80%. The more valuable result was t
 
 **What looks like a model problem is often a measurement problem. Check the ruler before you tune the machine.**
 
+*TikTok Team Spot Bonus Award, 2026 Q3*
 *TikTok Spot Bonus Award, 2025 Q4 — for independently leading the RCA platform with strong ownership and cross-functional delivery.*
 
 ---
@@ -123,6 +124,7 @@ MBA major in Supply Chain Management; MS in Information Systems with a machine-l
 
 ## Selected Achievements
 
+- **TikTok Team Spot Bonus Award, 2026 Q3**
 - **TikTok Spot Bonus Award, 2025 Q4** — for leading RCA Copilot 0→1
 - **Dell Outstanding Leadership & Execution Award, 2023** — presented to the Wistron AI Team for the programme I led, signed by Dell's SVP of Worldwide Procurement
 - **Wistron Excellent Digital Transformation Project Award, 2023**
