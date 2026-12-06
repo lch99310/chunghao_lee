@@ -1,7 +1,9 @@
 +++
 date = '2026-12-06T00:00:00+11:00'
 title = "巴菲特的判斷: A Casebook of Warren Buffett's Decisions, 1965–2025"
-tags = ['Analytics', 'Investing', '中文']
+slug = "buffett-casebook"
+aliases = ["/portfolio/buffett-casebook/"]
+tags = ['Investing', 'History as Mirror', '中文']
 thumbnail = 'pic.png'
 +++
 
