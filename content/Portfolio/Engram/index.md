@@ -1,6 +1,6 @@
 +++
 date = '2026-12-01T00:00:00+11:00'
-title = "From Pasting Context to Not Repeating Mistakes: How I Designed Engram, My AI Memory System"
+title = "Engram: My AI Memory System. From Pasting Context to Not Repeating Mistakes: How I Designed"
 tags = ['Product Design', 'AI', 'PM', '中文']
 thumbnail = 'pic.png'
 +++
