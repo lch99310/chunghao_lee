@@ -10,18 +10,12 @@ thumbnail = 'pic.png'
 
 This is the AI era. This series is what I learned from using AI in 2026, in three parts:
 
-<ul style="list-style: none; padding-left: 0; line-height: 1.9;">
-  <li><strong>① Everyone Uses AI Now. But Do You Know If It Got It Right?</strong> (this part)</li>
-  <li style="opacity: .45;"><a href="/posts/ai-and-people-2/">② Everyone Uses AI Now. But Do You Know Who Should Do What, and How?</a></li>
-  <li style="opacity: .45;"><a href="/posts/ai-and-people-3/">③ Everyone Uses AI Now. But Do You Know What to Build?</a></li>
-</ul>
-
 現在是 AI 時代。這個系列是我 2026 年使用 AI 的心得，一共三篇：
 
 <ul style="list-style: none; padding-left: 0; line-height: 1.9;">
-  <li><strong>① AI 時代，人人都用 AI，但你要知道 AI 做得對不對</strong>（本篇）</li>
-  <li style="opacity: .45;"><a href="/posts/ai-and-people-2/">② AI 時代，人人都用 AI，但你要知道交給誰、怎麼做</a></li>
-  <li style="opacity: .45;"><a href="/posts/ai-and-people-3/">③ AI 時代，人人都用 AI，但你要知道要做什麼</a></li>
+  <li><strong>① Everyone Uses AI Now. But Do You Know If It Got It Right? // ① AI 時代，人人都用 AI，但你要知道 AI 做得對不對</strong> (this part // 本篇)</li>
+  <li style="opacity: .45;"><a href="/posts/ai-and-people-2/">② Everyone Uses AI Now. But Do You Know Who Should Do What, and How? // ② AI 時代，人人都用 AI，但你要知道交給誰、怎麼做</a></li>
+  <li style="opacity: .45;"><a href="/posts/ai-and-people-3/">③ Everyone Uses AI Now. But Do You Know What to Build? // ③ AI 時代，人人都用 AI，但你要知道要做什麼</a></li>
 </ul>
 
 This part is about one thing: AI lets you walk into a new field and reach expert level fast, but whether its work is right is still yours to know.
@@ -65,16 +59,13 @@ AI has pushed the cost of doing far down, and the walls have come down with it.
 AI 把「做」的成本大幅壓低，牆就倒了。
 
 In 2026, I used AI to walk into several fields I couldn't have entered before:
-- **February, [Newsletter Manager](https://github.com/lch99310/newsletter_manager):** backend automation.
-- **April, [My Daily Digest](https://github.com/lch99310/My_Daily_Digest):** a morning roundup of data-center news every day, and of frontier AI every week.
-- **April to June, [Data Center 101](/posts/data-center-101-01-introduction/):** learning data centers from zero, then writing it up as a full series.
-- **July to November, [Engram](/portfolio/engram/):** designing a memory system for my own AI, three versions in five months.
 
 2026 年，我用 AI 走進了好幾個原本進不去的領域：
-- **2 月，[Newsletter Manager](https://github.com/lch99310/newsletter_manager)：** 後端自動化。
-- **4 月，[My Daily Digest](https://github.com/lch99310/My_Daily_Digest)：** 每天早上自動整理數據中心的消息，每週整理 AI 前沿的動態。
-- **4 到 6 月，[Data Center 101](/posts/data-center-101-01-introduction/)：** 從零開始學數據中心，學完寫成一整個系列。
-- **7 到 11 月，[Engram](/portfolio/engram/)：** 替自己的 AI 設計一套記憶系統，五個月改了三版。
+
+- **February, [Newsletter Manager](https://github.com/lch99310/newsletter_manager):** backend automation. // **2 月，[Newsletter Manager](https://github.com/lch99310/newsletter_manager)：** 後端自動化。
+- **April, [My Daily Digest](https://github.com/lch99310/My_Daily_Digest):** a morning roundup of data-center news every day, and of frontier AI every week. // **4 月，[My Daily Digest](https://github.com/lch99310/My_Daily_Digest)：** 每天早上自動整理數據中心的消息，每週整理 AI 前沿的動態。
+- **April to June, [Data Center 101](/tags/data-center-101/):** learning data centers from zero, then writing it up as a full series. // **4 到 6 月，[Data Center 101](/tags/data-center-101/)：** 從零開始學數據中心，學完寫成一整個系列。
+- **July to November, [Engram](/portfolio/engram/):** designing a memory system for my own AI, three versions in five months. // **7 到 11 月，[Engram](/portfolio/engram/)：** 替自己的 AI 設計一套記憶系統，五個月改了三版。
 
 Walking into one industry after another used to be what consulting firms did. A McKinsey consultant doesn't spend ten years in each industry; they have a method for entering unfamiliar fields fast and a bench of experts to call on. Now anyone who uses AI well carries that kit in their pocket.
 
@@ -120,9 +111,9 @@ The good news is that knowing has sped up too, thanks to AI.
 
 好消息是，「懂」這件事本身，也被 AI 加速了。
 
-That's how I learned data centers. It was a field I didn't know, so I asked AI to teach me all the way through, and from April to June it became the 14 posts of [Data Center 101](/posts/data-center-101-01-introduction/). By August I could take a public data-center contract, read it clause by clause, and write [From 40 MW to Usable Capacity](/portfolio/data-center-contract-case-study/).
+That's how I learned data centers. It was a field I didn't know, so I asked AI to teach me all the way through, and from April to June it became the 14 posts of [Data Center 101](/tags/data-center-101/). By August I could take a public data-center contract, read it clause by clause, and write [From 40 MW to Usable Capacity](/portfolio/data-center-contract-case-study/).
 
-我學數據中心，就是這樣走過來的。數據中心原本是我不熟的領域，我請 AI 一路教，從 4 月到 6 月寫成了 14 篇的〈[Data Center 101](/posts/data-center-101-01-introduction/)〉。8 月，我已經能拿一份公開的數據中心合約來逐條讀，寫成〈[從 40 MW 到可用容量](/portfolio/data-center-contract-case-study/)〉。
+我學數據中心，就是這樣走過來的。數據中心原本是我不熟的領域，我請 AI 一路教，從 4 月到 6 月寫成了 14 篇的〈[Data Center 101](/tags/data-center-101/)〉。8 月，我已經能拿一份公開的數據中心合約來逐條讀，寫成〈[從 40 MW 到可用容量](/portfolio/data-center-contract-case-study/)〉。
 
 After Fiery Golden Eyes, I also made independent checks a habit: every data pipeline I build has validation gates at key points, stops as soon as a source fails, and is never allowed to quietly fall back to fake data; core numbers get spot-checked as well.
 

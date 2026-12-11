@@ -10,18 +10,12 @@ thumbnail = 'pic.png'
 
 This is the AI era. This series is what I learned from using AI in 2026, in three parts:
 
-<ul style="list-style: none; padding-left: 0; line-height: 1.9;">
-  <li style="opacity: .45;"><a href="/posts/ai-and-people-1/">① Everyone Uses AI Now. But Do You Know If It Got It Right?</a></li>
-  <li style="opacity: .45;"><a href="/posts/ai-and-people-2/">② Everyone Uses AI Now. But Do You Know Who Should Do What, and How?</a></li>
-  <li><strong>③ Everyone Uses AI Now. But Do You Know What to Build?</strong> (this part)</li>
-</ul>
-
 現在是 AI 時代。這個系列是我 2026 年使用 AI 的心得，一共三篇：
 
 <ul style="list-style: none; padding-left: 0; line-height: 1.9;">
-  <li style="opacity: .45;"><a href="/posts/ai-and-people-1/">① AI 時代，人人都用 AI，但你要知道 AI 做得對不對</a></li>
-  <li style="opacity: .45;"><a href="/posts/ai-and-people-2/">② AI 時代，人人都用 AI，但你要知道交給誰、怎麼做</a></li>
-  <li><strong>③ AI 時代，人人都用 AI，但你要知道要做什麼</strong>（本篇）</li>
+  <li style="opacity: .45;"><a href="/posts/ai-and-people-1/">① Everyone Uses AI Now. But Do You Know If It Got It Right? // ① AI 時代，人人都用 AI，但你要知道 AI 做得對不對</a></li>
+  <li style="opacity: .45;"><a href="/posts/ai-and-people-2/">② Everyone Uses AI Now. But Do You Know Who Should Do What, and How? // ② AI 時代，人人都用 AI，但你要知道交給誰、怎麼做</a></li>
+  <li><strong>③ Everyone Uses AI Now. But Do You Know What to Build? // ③ AI 時代，人人都用 AI，但你要知道要做什麼</strong> (this part // 本篇)</li>
 </ul>
 
 This part is about one thing: when doing is no longer scarce, what becomes scarce.
@@ -50,14 +44,18 @@ In February 2026 I built it: [Daily Underestimated MLB Player Ranking](https://l
 
 2026 年 2 月，我把它做出來了：[Daily Underestimated MLB Player Ranking](https://lch99310.github.io/Daily_underestimated_MLBplayer_ranking/)。
 
-<div style="display: flex; gap: 20px; width: 100%; align-items: flex-start;">
-  <div style="flex: 1;">
-    <img src="pic1.png" alt="Interface mock-up, November 2024" style="width: 100%; height: auto; margin: 0;">
-    <p style="margin-top: 8px; text-align: center; font-size: 0.85em; color: #555;">November 2024: only mock-ups // 2024 年 11 月：只做得出介面草圖</p>
+<div style="display: flex; flex-wrap: wrap; gap: 20px; width: 100%; align-items: flex-start;">
+  <div style="flex: 1 1 280px; min-width: 0;">
+    <div style="aspect-ratio: 16 / 9; width: 100%; display: flex; align-items: center; justify-content: center; background: #f3f3f3; border-radius: 8px; overflow: hidden;">
+      <img src="pic1.png" alt="Interface mock-up, November 2024" style="width: 100%; height: 100%; object-fit: contain; margin: 0;">
+    </div>
+    <p style="margin: 8px 0 0; text-align: center; font-size: 0.8em; color: #666;">November 2024: only mock-ups // 2024 年 11 月：只做得出介面草圖</p>
   </div>
-  <div style="flex: 1;">
-    <img src="gif1.gif" alt="The live site, February 2026" style="width: 100%; height: auto; margin: 0;">
-    <p style="margin-top: 8px; text-align: center; font-size: 0.85em; color: #555;">February 2026: a site that updates itself every day // 2026 年 2 月：每天自動更新的網站</p>
+  <div style="flex: 1 1 280px; min-width: 0;">
+    <div style="aspect-ratio: 16 / 9; width: 100%; display: flex; align-items: center; justify-content: center; background: #f3f3f3; border-radius: 8px; overflow: hidden;">
+      <img src="gif1.gif" alt="The live site, February 2026" style="width: 100%; height: 100%; object-fit: contain; margin: 0;">
+    </div>
+    <p style="margin: 8px 0 0; text-align: center; font-size: 0.8em; color: #666;">February 2026: a site that updates itself every day // 2026 年 2 月：每天自動更新的網站</p>
   </div>
 </div>
 
@@ -97,13 +95,9 @@ Looking back at the things I've built with AI, not one need came from a prompt.
 
 我那些用 AI 做出來的東西，回頭看，沒有一個需求是靠提示詞想出來的。
 
-- **[SciCover Summary](https://lch99310.github.io/SciCover_Summary/):** the cover research in the top journals each week is hard for most people to keep up with: no time to visit every journal's site, dense jargon, and little timely explanation in Chinese. The site turns them into Chinese anyone can follow, every week.
-- **[WikiPolyDraft](https://github.com/lch99310/WikiPolyDraft):** I often run at Barangaroo in Sydney. Once I wanted to send my parents the Chinese Wikipedia page about it and found the Chinese page didn't exist. This tool has AI draft a Wikipedia translation, then hands it to people to review.
-- **[multi-lens-thinking](https://github.com/lch99310/multi-lens-thinking):** I asked AI whether gold was worth investing in. The answer was fluent and correct, but written for the "median reader." The problem is, the median reader isn't me.
-
-- **[SciCover Summary](https://lch99310.github.io/SciCover_Summary/)：** 頂級期刊每週的封面研究，一般人很難跟上：沒時間逛各家官網、術語太密、少有即時的中文解讀。這個網站每週把它們整理成看得懂的中文。
-- **[WikiPolyDraft](https://github.com/lch99310/WikiPolyDraft)：** 我常在雪梨的 Barangaroo 晨跑，有一次想傳中文維基百科的介紹給爸媽看，才發現中文版根本沒有這一頁。這個工具讓 AI 起草維基翻譯，再交給人審。
-- **[multi-lens-thinking](https://github.com/lch99310/multi-lens-thinking)：** 我問 AI 黃金值不值得投資，它給的答案流暢、正確，卻是為「中位數讀者」寫的。問題是，中位數讀者不是我。
+- **[SciCover Summary](https://lch99310.github.io/SciCover_Summary/):** the cover research in the top journals each week is hard for most people to keep up with: no time to visit every journal's site, dense jargon, and little timely explanation in Chinese. The site turns them into Chinese anyone can follow, every week. // **[SciCover Summary](https://lch99310.github.io/SciCover_Summary/)：** 頂級期刊每週的封面研究，一般人很難跟上：沒時間逛各家官網、術語太密、少有即時的中文解讀。這個網站每週把它們整理成看得懂的中文。
+- **[WikiPolyDraft](https://github.com/lch99310/WikiPolyDraft):** I often run at Barangaroo in Sydney. Once I wanted to send my parents the Chinese Wikipedia page about it and found the Chinese page didn't exist. This tool has AI draft a Wikipedia translation, then hands it to people to review. // **[WikiPolyDraft](https://github.com/lch99310/WikiPolyDraft)：** 我常在雪梨的 Barangaroo 晨跑，有一次想傳中文維基百科的介紹給爸媽看，才發現中文版根本沒有這一頁。這個工具讓 AI 起草維基翻譯，再交給人審。
+- **[multi-lens-thinking](https://github.com/lch99310/multi-lens-thinking):** I asked AI whether gold was worth investing in. The answer was fluent and correct, but written for the "median reader." The problem is, the median reader isn't me. // **[multi-lens-thinking](https://github.com/lch99310/multi-lens-thinking)：** 我問 AI 黃金值不值得投資，它給的答案流暢、正確，卻是為「中位數讀者」寫的。問題是，中位數讀者不是我。
 
 None of these needs was dreamed up while talking to AI. Each came from seeing real people: readers who can't keep up with the journals, parents who can't find a page in Chinese, an investor whose answer wasn't written for him. As I wrote in [Beyond the PRD](/posts/beyond_the_prd/), the best builders are also users. The real pain points never show up on a requirements sheet.
 

@@ -10,18 +10,12 @@ thumbnail = 'pic.png'
 
 This is the AI era. This series is what I learned from using AI in 2026, in three parts:
 
-<ul style="list-style: none; padding-left: 0; line-height: 1.9;">
-  <li style="opacity: .45;"><a href="/posts/ai-and-people-1/">① Everyone Uses AI Now. But Do You Know If It Got It Right?</a></li>
-  <li><strong>② Everyone Uses AI Now. But Do You Know Who Should Do What, and How?</strong> (this part)</li>
-  <li style="opacity: .45;"><a href="/posts/ai-and-people-3/">③ Everyone Uses AI Now. But Do You Know What to Build?</a></li>
-</ul>
-
 現在是 AI 時代。這個系列是我 2026 年使用 AI 的心得，一共三篇：
 
 <ul style="list-style: none; padding-left: 0; line-height: 1.9;">
-  <li style="opacity: .45;"><a href="/posts/ai-and-people-1/">① AI 時代，人人都用 AI，但你要知道 AI 做得對不對</a></li>
-  <li><strong>② AI 時代，人人都用 AI，但你要知道交給誰、怎麼做</strong>（本篇）</li>
-  <li style="opacity: .45;"><a href="/posts/ai-and-people-3/">③ AI 時代，人人都用 AI，但你要知道要做什麼</a></li>
+  <li style="opacity: .45;"><a href="/posts/ai-and-people-1/">① Everyone Uses AI Now. But Do You Know If It Got It Right? // ① AI 時代，人人都用 AI，但你要知道 AI 做得對不對</a></li>
+  <li><strong>② Everyone Uses AI Now. But Do You Know Who Should Do What, and How? // ② AI 時代，人人都用 AI，但你要知道交給誰、怎麼做</strong> (this part // 本篇)</li>
+  <li style="opacity: .45;"><a href="/posts/ai-and-people-3/">③ Everyone Uses AI Now. But Do You Know What to Build? // ③ AI 時代，人人都用 AI，但你要知道要做什麼</a></li>
 </ul>
 
 This part is about one thing: what using AI well actually means.
@@ -43,14 +37,12 @@ One day in October 2026, the data-center briefing carried two stories under the 
 2026 年 10 月的某一天，數據中心那份簡報裡出現了兩條新聞，還掛著一家真實媒體的名字。那兩條新聞不存在，是模型自己編的。
 
 My fix wasn't a sterner prompt. I shrank what the model was allowed to touch:
-- Every source article gets a number first, and when the model writes a card, all it can give is the number of the article it cites.
-- The code then checks back: any card that doesn't cite a real number is thrown out.
-- Article links are always carried over from the source data. The model never writes them.
 
 我的修法，不是把提示詞寫得更嚴厲。我把模型能碰的東西縮小了：
-- 每一篇原始新聞先編上號碼，模型寫卡片時，只能寫它引用的是第幾號。
-- 程式再回頭核對：引用不到真實號碼的卡片，直接丟掉。
-- 新聞的連結一律從原始資料帶過來，從不讓模型寫。
+
+- Every source article gets a number first, and when the model writes a card, all it can give is the number of the article it cites. // 每一篇原始新聞先編上號碼，模型寫卡片時，只能寫它引用的是第幾號。
+- The code then checks back: any card that doesn't cite a real number is thrown out. // 程式再回頭核對：引用不到真實號碼的卡片，直接丟掉。
+- Article links are always carried over from the source data. The model never writes them. // 新聞的連結一律從原始資料帶過來，從不讓模型寫。
 
 The weekly AI picks go further: the model only picks the card numbers worth reading that week. The headline, summary and link all come from the original card.
 
@@ -67,14 +59,12 @@ My answer: using AI well isn't about giving commands. It's about knowing who sho
 我的答案是：會用 AI，不是會下指令，而是知道每一件事該交給誰。
 
 Most work holds three kinds of tasks, each with its proper owner:
-- **Judgment goes to the model.** Which of these dozens of stories really matter? How should they read? That's what models are good at and scripts can't do.
-- **Fixed, checkable work goes to scripts.** Dates, links, amounts, whether a list has changed: these have right answers, and a script handles them fast and without mistakes. A model would get them wrong, because what it's good at is sounding right, not being right.
-- **Anything that causes damage when wrong stays with me.** Setting the rules, deciding where the checks go, judging whether the results can be trusted: that's my job. People don't need to watch every sentence AI writes. They design the mechanism, so that even when AI hallucinates, the mechanism catches it.
 
 一件工作裡，通常有三種事，各有該交的對象：
-- **需要判斷的事，交給模型。** 這幾十則新聞裡，哪幾則真正重要？讀起來該怎麼寫？這是模型擅長、腳本做不到的。
-- **固定、可以核對的事，交給腳本。** 日期、連結、金額、名單有沒有變，這些有標準答案，腳本做得又快又不會錯。模型來做反而會出錯，因為它擅長的是「寫得像」，不是「寫得對」。
-- **錯了會出事的事，留給自己。** 規則怎麼定、哪裡要設檢查、結果能不能信，這是我的工作。人不用盯著 AI 的每一句話，而是把機制設計好，讓 AI 就算因為幻覺出錯，也有機制兜底。
+
+- **Judgment goes to the model.** Which of these dozens of stories really matter? How should they read? That's what models are good at and scripts can't do. // **需要判斷的事，交給模型。** 這幾十則新聞裡，哪幾則真正重要？讀起來該怎麼寫？這是模型擅長、腳本做不到的。
+- **Fixed, checkable work goes to scripts.** Dates, links, amounts, whether a list has changed: these have right answers, and a script handles them fast and without mistakes. A model would get them wrong, because what it's good at is sounding right, not being right. // **固定、可以核對的事，交給腳本。** 日期、連結、金額、名單有沒有變，這些有標準答案，腳本做得又快又不會錯。模型來做反而會出錯，因為它擅長的是「寫得像」，不是「寫得對」。
+- **Anything that causes damage when wrong stays with me.** Setting the rules, deciding where the checks go, judging whether the results can be trusted: that's my job. People don't need to watch every sentence AI writes. They design the mechanism, so that even when AI hallucinates, the mechanism catches it. // **錯了會出事的事，留給自己。** 規則怎麼定、哪裡要設檢查、結果能不能信，這是我的工作。人不用盯著 AI 的每一句話，而是把機制設計好，讓 AI 就算因為幻覺出錯，也有機制兜底。
 
 My briefing has the most extreme example: a monthly comparison of which new companies Australian venture firms have backed. No model is involved at all. The code reads the portfolio lists on the firms' own websites and compares them with last month's. A new name is often a funding round that hasn't hit the news yet. The names come only from links on the firms' sites, so they can't be made up.
 
@@ -171,14 +161,12 @@ It's using it well. What a model does best is judge which stories matter. What i
 是會用。模型最擅長的事，是判斷哪些新聞重要；最不擅長的事，是保證每個連結和出處都對。把前者交給它，後者交給腳本，再由自己設計防呆，讓錯的東西沒有路可以走，簡報才能每天早上準時送到，而且每一條都找得到出處。
 
 Before you hand anything to AI, ask three questions:
-- **Will I do this again?** If so, make it a script or something reusable.
-- **Does it have a right answer?** If so, give it to a script, not a model.
-- **Will it cause damage if it's wrong?** If so, design mistake-proofing for it: not a reminder to be careful, but a way for wrong things not to get through.
 
 把任何一件事交給 AI 之前，可以先問三個問題：
-- **這件事下次還會再做嗎？** 會，就做成腳本或可複用的應用。
-- **它有標準答案嗎？** 有，就交給腳本，不要交給模型。
-- **錯了會出事嗎？** 會，就替它設計一道防呆：不是提醒自己小心，是讓錯的東西過不去。
+
+- **Will I do this again?** If so, make it a script or something reusable. // **這件事下次還會再做嗎？** 會，就做成腳本或可複用的應用。
+- **Does it have a right answer?** If so, give it to a script, not a model. // **它有標準答案嗎？** 有，就交給腳本，不要交給模型。
+- **Will it cause damage if it's wrong?** If so, design mistake-proofing for it: not a reminder to be careful, but a way for wrong things not to get through. // **錯了會出事嗎？** 會，就替它設計一道防呆：不是提醒自己小心，是讓錯的東西過不去。
 
 That leaves one last question. Almost all of these methods are in my public code and posts; anyone can copy them. If methods can be copied, what's left between people that can't be?
 
