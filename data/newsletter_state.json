@@ -1,5 +1,5 @@
 {
-  "last_sent_at": "2026-12-05T01:35:06.387Z",
+  "last_sent_at": "2026-12-12T10:01:21.133Z",
   "history": [
     {
       "sent_at": "2026-05-09T03:02:04.013Z",
@@ -755,6 +755,43 @@
           "title": "From Pasting Context to Not Repeating Mistakes: How I Designed Engram, My AI Memory System",
           "link": "https://chunghaolee.com/portfolio/engram/",
           "pubDate": "2026-11-30T13:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "sent_at": "2026-12-12T10:01:21.133Z",
+      "broadcast_id": "ad284e38-3cd7-45d0-8cac-e1ed04c16535",
+      "item_count": 6,
+      "items": [
+        {
+          "title": "Everyone Uses AI Now. But Do You Know What to Build?",
+          "link": "https://chunghaolee.com/posts/ai-and-people-3/",
+          "pubDate": "2026-12-11T00:07:00.000Z"
+        },
+        {
+          "title": "Everyone Uses AI Now. But Do You Know Who Should Do What, and How?",
+          "link": "https://chunghaolee.com/posts/ai-and-people-2/",
+          "pubDate": "2026-12-11T00:06:00.000Z"
+        },
+        {
+          "title": "Everyone Uses AI Now. But Do You Know If It Got It Right?",
+          "link": "https://chunghaolee.com/posts/ai-and-people-1/",
+          "pubDate": "2026-12-11T00:05:00.000Z"
+        },
+        {
+          "title": "[External Article] - 巴菲特留下 3,800 億現金，等的是聯準會不出手的危機：資金變貴、聯準會換了人，這筆錢似乎又要派上用場了",
+          "link": "https://chunghaolee.com/reading-notes/%E5%9B%9E%E9%A1%A7%E5%B7%B4%E8%8F%B2%E7%89%B9/",
+          "pubDate": "2026-12-10T00:05:00.000Z"
+        },
+        {
+          "title": "[External Article] - Satya Nadella: The Two Frontiers of Intelligence",
+          "link": "https://chunghaolee.com/reading-notes/the-two-frontiers-of-intelligence/",
+          "pubDate": "2026-12-07T00:10:00.000Z"
+        },
+        {
+          "title": "巴菲特的判斷: A Casebook of Warren Buffett's Decisions, 1965–2025",
+          "link": "https://chunghaolee.com/posts/buffett-casebook/",
+          "pubDate": "2026-12-05T13:00:00.000Z"
         }
       ]
     }
