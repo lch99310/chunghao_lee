@@ -1,0 +1,1085 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="disclosure" content="P">
+<meta name="description" content="回顧梅特涅 1809–1848 年的判斷：六個案例與四個主題，拆解一個弱國的外交大臣看到什麼、怎麼分析、怎麼出牌、計畫失靈時怎麼辦，以及他的模型在哪裡失效。">
+<title>梅特涅的判斷</title>
+<style>
+:root{--bg:#fbfaf7;--surface:#fff;--ink:#1d1d1b;--ink2:#4f4d48;--ink3:#86837c;--rule:#e4e1da;--grid:#ecebe6;--c1:#257de0;--c2:#f47230;--c3:#7a6fd0;--c1soft:rgba(37,125,224,.12);--c2soft:rgba(244,114,48,.14);--quote:#f3f1ec;--tag:#efece5}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#141413;--surface:#1c1c1a;--ink:#ecebe7;--ink2:#bdbab2;--ink3:#8a877f;--rule:#34332f;--grid:#2a2926;--c1:#338ced;--c2:#e76624;--c3:#9a90e8;--c1soft:rgba(51,140,237,.18);--c2soft:rgba(231,102,36,.2);--quote:#22221f;--tag:#2a2926}}
+:root[data-theme="dark"]{--bg:#141413;--surface:#1c1c1a;--ink:#ecebe7;--ink2:#bdbab2;--ink3:#8a877f;--rule:#34332f;--grid:#2a2926;--c1:#338ced;--c2:#e76624;--c3:#9a90e8;--c1soft:rgba(51,140,237,.18);--c2soft:rgba(231,102,36,.2);--quote:#22221f;--tag:#2a2926}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.85 "PingFang TC","Noto Sans TC","Microsoft JhengHei",-apple-system,BlinkMacSystemFont,sans-serif}
+main{max-width:760px;margin:0 auto;padding:0 16px 80px}
+header.hero{max-width:760px;margin:0 auto;padding:64px 16px 8px}
+.kicker{font-size:13px;letter-spacing:.12em;color:var(--c2);font-weight:700;margin:0 0 10px}
+h1{font:700 40px/1.25 "Noto Serif TC","Songti TC",serif;margin:0 0 14px}
+h2{font:700 24px/1.4 "Noto Serif TC","Songti TC",serif;margin:56px 0 10px;padding-top:20px;border-top:1px solid var(--rule)}
+h2 .n{display:block;font:600 13px/1 -apple-system,sans-serif;letter-spacing:.1em;color:var(--ink3);margin-bottom:8px}
+h3{font-size:18px;margin:28px 0 6px}
+p{margin:0 0 14px}
+.lede{font-size:18px;color:var(--ink2)}
+.question{background:var(--surface);border:1px solid var(--rule);border-left:4px solid var(--c2);border-radius:8px;padding:14px 16px;margin:20px 0;font-size:17px}
+.question b{display:block;font-size:13px;color:var(--ink3);font-weight:600;margin-bottom:4px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}
+@media (max-width:620px){.cards{grid-template-columns:1fr}h1{font-size:28px}}
+.co{background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:12px 14px}
+.co h4{margin:0 0 4px;font-size:15px}.co p{font-size:14px;margin:0;color:var(--ink2);line-height:1.7}
+blockquote{margin:18px 0;padding:12px 16px;background:var(--quote);border-left:3px solid var(--c1);border-radius:0 8px 8px 0}
+blockquote .zh{margin:0 0 6px;font-size:17px}
+blockquote .src{margin:0;font:italic 13px/1.5 Georgia,serif;color:var(--ink3)}
+blockquote .src q,q[lang=en]{quotes:"“" "”"}
+blockquote cite{display:block;font-style:normal;font-size:12px;color:var(--ink3);margin-top:4px}
+.tag{display:inline-block;font-size:12px;padding:1px 8px;border-radius:10px;margin-right:6px;vertical-align:1px}
+.tag.said{background:var(--c1soft)}.tag.inf{background:var(--c2soft)}.tag.ext{background:var(--tag);color:var(--ink2)}
+figure{margin:22px 0;background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:14px 14px 8px}
+figcaption{font-size:14px;color:var(--ink2);margin-bottom:6px}figcaption b{color:var(--ink);display:block;font-size:15px}
+.note{font-size:12.5px;color:var(--ink3);margin:6px 0 0;line-height:1.6}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--ink2);margin:0 0 6px}
+.legend i{display:inline-block;width:14px;height:3px;margin-right:6px;vertical-align:4px;border-radius:2px}
+svg{display:block;width:100%;height:auto;overflow:visible}
+svg text{fill:var(--ink2);font-size:11px;font-family:inherit}
+svg .lbl{fill:var(--ink);font-size:12px;font-weight:600}
+details{font-size:13px;margin:4px 0}details summary{cursor:pointer;color:var(--ink3)}
+details table,table.t{border-collapse:collapse;width:100%;font-size:14px;margin:8px 0}
+td,th{border-bottom:1px solid var(--grid);padding:6px 6px;text-align:left;vertical-align:top;font-variant-numeric:tabular-nums}
+th{font-size:12.5px;color:var(--ink3);font-weight:600}
+.tw{overflow-x:auto}
+.tip{position:fixed;pointer-events:none;z-index:10;max-width:280px;background:var(--surface);color:var(--ink);border:1px solid var(--rule);border-radius:8px;padding:8px 10px;font-size:13px;line-height:1.5;box-shadow:0 6px 20px rgba(0,0,0,.14);opacity:0;transition:opacity .1s}
+.steps{counter-reset:s;list-style:none;padding:0;margin:14px 0}
+.steps li{position:relative;padding:0 0 14px 40px}
+.steps li:before{counter-increment:s;content:counter(s);position:absolute;left:0;top:2px;width:26px;height:26px;border-radius:50%;background:var(--ink);color:var(--bg);font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.loop{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:16px 0}
+.loop div{background:var(--surface);border:1px solid var(--rule);border-radius:8px;padding:10px;font-size:14px;line-height:1.6}
+.loop b{display:block;font-size:12px;color:var(--ink3)}
+@media (max-width:620px){.loop{grid-template-columns:1fr 1fr}}
+.verdict{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}
+.verdict div{border-radius:10px;padding:12px 14px;font-size:15px}
+.verdict .ok{background:var(--c1soft)}.verdict .ng{background:var(--c2soft)}
+.verdict b{display:block;margin-bottom:4px}
+@media (max-width:620px){.verdict{grid-template-columns:1fr}}
+.sources{font-size:13px;color:var(--ink3);border-top:1px solid var(--rule);margin-top:40px;padding-top:12px}
+.themebtn{position:fixed;top:12px;right:12px;z-index:5;border:1px solid var(--rule);background:var(--surface);color:var(--ink2);border-radius:20px;font-size:12px;padding:4px 10px;cursor:pointer}
+
+.case,.theme{margin:0 0 40px;scroll-margin-top:16px}
+.case-head{margin:64px 0 8px;padding-top:28px;border-top:3px solid var(--ink)}
+.case-head .kicker{margin-bottom:8px}
+h2.case-title{font:700 30px/1.35 "Noto Serif TC","Songti TC",serif;margin:0 0 12px;padding:0;border:none}
+@media (max-width:620px){h2.case-title{font-size:25px}}
+.case-head .lede{font-size:18px;color:var(--ink2)}
+.part-head{margin:96px 0 0;padding:28px 0 6px;border-bottom:1px solid var(--rule);scroll-margin-top:16px}
+.part-head span{display:block;font-size:13px;letter-spacing:.2em;color:var(--c2);font-weight:700}
+.part-head b{display:block;font:700 28px/1.35 "Noto Serif TC","Songti TC",serif;margin-top:6px}
+.pending{opacity:.6}
+nav.side{display:none}
+@media (min-width:1260px){nav.side{display:block;position:fixed;top:0;left:0;bottom:0;width:250px;overflow-y:auto;padding:24px 16px 40px;border-right:1px solid var(--rule);background:var(--bg);font-size:13px;line-height:1.6}
+ nav.side .side-t{font-weight:700;margin:0 0 10px;font-size:14px}
+ nav.side ol{list-style:none;margin:0;padding:0}nav.side ol ol{padding-left:10px;margin:2px 0 10px}
+ nav.side a{color:var(--ink2);text-decoration:none}nav.side a:hover{color:var(--c1)}
+ nav.side .tp>a{color:var(--ink);font-weight:600}
+ .mtoc{display:none}}
+.mtoc{margin:16px 0 0;font-size:14px;background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:10px 14px}
+.mtoc ol{list-style:none;padding-left:0;margin:8px 0 0}.mtoc ol ol{padding-left:12px;margin:2px 0 8px}
+.mtoc a{color:var(--ink2);text-decoration:none}.mtoc .tp>a{font-weight:600;color:var(--ink)}
+a{color:var(--c1)}
+.chart{margin:4px 0}
+
+:root{--m-aus:#d9a43a;--m-aus2:#ecd9a6;--m-pru:#3b5b86;--m-ger:#9cc0b2;--m-g1:#9cc0b2;--m-g2:#b8d1a2;--m-g3:#c7b7d6;--m-g4:#e1c4a5;--m-fra:#cf9393;--m-gbr:#cdc6b3;--m-rus:#b8c5a9;--m-ott:#dacfb3;--water:#cfdbe5;--land:#ebe7de;--m-line:#ffffff;--m-label:#1d1d1b;--m-halo:#fbfaf7;--ok:#2e7d5b;--ng:#c0533a;--mix:#b8860b}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--m-aus:#b88b27;--m-aus2:#5f5232;--m-pru:#4f73a8;--m-ger:#3c665a;--m-g1:#3c665a;--m-g2:#4f673a;--m-g3:#5a4c6c;--m-g4:#6c543e;--m-fra:#8a4f50;--m-gbr:#4d4a40;--m-rus:#435038;--m-ott:#58503b;--water:#1b2833;--land:#2b2e33;--m-line:#141413;--m-label:#ecebe7;--m-halo:#141413;--ok:#5fbf92;--ng:#e2775c;--mix:#d6a640}}
+:root[data-theme="dark"]{--m-aus:#b88b27;--m-aus2:#5f5232;--m-pru:#4f73a8;--m-ger:#3c665a;--m-g1:#3c665a;--m-g2:#4f673a;--m-g3:#5a4c6c;--m-g4:#6c543e;--m-fra:#8a4f50;--m-gbr:#4d4a40;--m-rus:#435038;--m-ott:#58503b;--water:#1b2833;--land:#2b2e33;--m-line:#141413;--m-label:#ecebe7;--m-halo:#141413;--ok:#5fbf92;--ng:#e2775c;--mix:#d6a640}
+@media (max-width:700px){.tw table.t:has(tr:first-child > th:nth-child(5)){min-width:640px}.tw table.t:has(tr:first-child > th:nth-child(4)):not(:has(tr:first-child > th:nth-child(5))){min-width:520px}}
+.map path{stroke:var(--m-line);stroke-width:.6;stroke-linejoin:round;fill:var(--land)}
+.map .water{fill:var(--water)}
+.map .aus{fill:var(--m-aus)}.map .aus2{fill:var(--m-aus2)}.map .pru{fill:var(--m-pru)}.map .ger{fill:var(--m-ger)}
+.map .g1{fill:var(--m-g1)}.map .g2{fill:var(--m-g2)}.map .g3{fill:var(--m-g3)}.map .g4{fill:var(--m-g4)}
+.map .fra{fill:var(--m-fra)}.map .gbr{fill:var(--m-gbr)}.map .rus{fill:var(--m-rus)}.map .ott{fill:var(--m-ott)}
+.map .city circle{fill:var(--m-label);stroke:var(--m-halo);stroke-width:1.5}
+.map .city text,.map .region{paint-order:stroke;stroke:var(--m-halo);stroke-width:3.5px;stroke-linejoin:round;fill:var(--m-label)}
+.map .city text{font-size:12.5px;font-weight:500}
+.map .city.hot circle{fill:var(--c2)}.map .city.hot text{font-weight:700}
+.map .region{font-size:14px;font-weight:700;letter-spacing:.18em;opacity:.85}
+.map .region.inv{fill:#fff;stroke:none;opacity:.95}
+.dg .node rect{fill:var(--surface);stroke:var(--ink);stroke-width:1.4}
+.dg .node.hot rect{fill:var(--c2);stroke:var(--c2)}.dg .node.hot text{fill:#fff}
+.dg .node.dim rect{stroke-dasharray:4 3;stroke:var(--ink3)}
+.dg .node text{font-size:15px;font-weight:700;fill:var(--ink);text-anchor:middle;dominant-baseline:central}
+.dg .edge{stroke:var(--ink);stroke-width:2.2;fill:none}.dg .edge.ac{stroke:var(--c2)}.dg .edge.blue{stroke:var(--c1)}.dg .edge.red{stroke:var(--ng)}
+.dg .elabel{font-size:12.5px;fill:var(--ink2);text-anchor:middle;paint-order:stroke;stroke:var(--surface);stroke-width:4px}
+.dg .note{font-size:12.5px;fill:var(--ink2)}.dg .arrowhead{fill:var(--ink)}
+.dg svg{max-width:680px;margin:0 auto}
+.toggle{display:flex;gap:6px;flex-wrap:wrap;margin:4px 0 10px}
+.toggle button{font:inherit;font-size:13px;padding:4px 12px;border-radius:20px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);cursor:pointer}
+.toggle button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tag.mem{background:var(--tag);color:var(--ink2);border:1px dashed var(--ink3)}
+.tag.via{background:var(--c1soft)}
+.tag.warn{background:var(--c2soft);font-weight:600}
+table.mx{min-width:720px}
+table.mx td:first-child{font-weight:600;white-space:nowrap}
+table.mx td.got{color:var(--c1);font-weight:600}
+.legend .sw{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px;border:1px solid var(--rule)}
+.mirror{background:var(--quote);border-radius:8px;padding:10px 14px;margin:14px 0;font-size:15px}
+.mirror b{color:var(--ink)}
+.kv{display:grid;grid-template-columns:7.5em 1fr;gap:0;margin:10px 0 16px;border-top:1px solid var(--grid)}
+.kv dt,.kv dd{padding:8px 0;border-bottom:1px solid var(--grid);margin:0;font-size:15.5px;line-height:1.75}
+.kv dt{font-weight:600;color:var(--ink2)}
+@media (max-width:560px){.kv{grid-template-columns:1fr}.kv dd{border-top:0;padding-top:0}}
+.ov a{cursor:pointer}.ov text{font-size:11.5px}.ov .band text{font-size:12px;font-weight:600;fill:var(--ink2)}
+.ov .dot.ok{fill:var(--ok)}.ov .dot.ng{fill:var(--ng)}.ov .dot.mix{fill:var(--mix)}
+.res{font-weight:700}.res.ok{color:var(--ok)}.res.ng{color:var(--ng)}.res.mix{color:var(--mix)}
+</style>
+<style>.decision-list{display:grid;gap:4px;margin:18px 0}.decision-row{display:grid;grid-template-columns:6.5em minmax(0,1fr) auto;align-items:center;gap:12px;padding:10px 12px;border:1px solid var(--rule);border-radius:6px;color:var(--ink);text-decoration:none;line-height:1.45}.decision-row:hover,.decision-row:focus-visible{background:var(--quote);outline:2px solid var(--c1)}.decision-year{color:var(--ink2);font-variant-numeric:tabular-nums}.decision-result{white-space:nowrap;font-size:.86em;color:var(--ink2)}.decision-result i{display:inline-block;width:.7em;height:.7em;border-radius:50%;margin-right:.4em}@media(max-width:560px){.decision-row{grid-template-columns:5.4em minmax(0,1fr);gap:5px 9px}.decision-result{grid-column:2}}</style><style>.history-context{margin:1.5rem 0;padding:1rem 1.25rem;border:1px solid var(--rule);border-radius:8px;background:var(--surface);line-height:1.7}.history-context p{margin:.5em 0}.history-context small{color:var(--ink2)}</style></head>
+<body>
+<button class="themebtn" id="themebtn" type="button">淺色／深色</button>
+<div class="tip" id="tip"></div>
+<nav class="side" aria-label="目錄"><p class="side-t">梅特涅的判斷</p><ol><li class="tp"><a href="#part-0">序章</a><ol><li><a href="#prologue">人物、數據與決策模型</a></li></ol></li><li class="tp"><a href="#part-1">第一部　六個案例</a><ol><li><a href="#case-01">01 聯姻與「中立的盟友」（1809–1812）</a></li><li><a href="#case-02">02 武裝調停（1813）</a></li><li><a href="#case-03">03 維也納：薩克森與波蘭（1814–1815）</a></li><li><a href="#case-04">04 德意志邦聯與卡爾斯巴德（1815–1820）</a></li><li><a href="#case-05">05 會議體系：特拉保到希臘（1815–1827）</a></li><li><a href="#case-06">06 守成、不作為與崩潰（1830–1848）</a></li></ol></li><li class="tp"><a href="#part-2">第二部　四個主題</a><ol><li><a href="#theme-nation">主題一　多民族帝國與民族主義</a></li><li><a href="#theme-britain">主題二　他和英國：從卡斯爾雷到坎寧</a></li><li><a href="#theme-manifesto">主題三　《共產黨宣言》為什麼點他的名</a></li><li><a href="#theme-two-views">主題四　同一個人，兩種評價</a></li></ol></li><li class="tp"><a href="#part-3">第三部　收尾</a><ol><li><a href="#close-loop">他從失敗裡學到什麼</a></li><li><a href="#close-score">十四個決定的成績表</a></li><li><a href="#close-seventh">缺掉的第七個問題</a></li><li><a href="#close-legacy">他留下什麼：通往俾斯麥</a></li></ol></li><li class="tp"><a href="#part-4">附錄</a><ol><li><a href="#glossary">名詞小辭典</a></li><li><a href="#data">資料附錄</a></li></ol></li></ol></nav>
+<header class="hero">
+<p class="kicker">弱者的治國術 · 梅特涅的判斷 · 1809–1848</p>
+<h1>梅特涅的判斷：一個打不贏的國家，怎麼主導歐洲三十年</h1>
+<p class="lede">奧地利在二十年裡輸給法國四次，1811 年國家破產。梅特涅接手的是一副打不贏任何一場大戰的牌。這本案例集挑出他四十年裡十四個關鍵決定，逐一還原當時的處境與數據，拆解他看到什麼、還有哪幾條路、怎麼讓比他強的人照他的劇本走；計畫失靈時他怎麼轉向，最後又為什麼守不住。</p>
+<p>全書以公有領域的一手與早期史料為主：塔列朗的書信原文、梅特涅寫給利文伯爵夫人的書信集、德拉加德的維也納會議回憶錄、《共產黨宣言》，以及兩部引用大量原始文件的十九世紀史著（C. A. Fyffe《近代歐洲史 1792–1878》、J. Holland Rose《拿破崙傳》）。國力數據來自學界通用的 Correlates of War 資料庫。梅特涅沒有留下理由的地方，本書標明「推斷」。</p>
+<p class="note">系列：<a href="/metternich-casebook/">梅特涅的判斷</a>（本書）· <a href="/bismarck-casebook/" target="_blank" rel="noopener">俾斯麥</a> · 季辛吉（陸續推出）</p>
+</header>
+
+<main>
+<details class="mtoc"><summary>目錄</summary><ol><li class="tp"><a href="#part-0">序章</a><ol><li><a href="#prologue">人物、數據與決策模型</a></li></ol></li><li class="tp"><a href="#part-1">第一部　六個案例</a><ol><li><a href="#case-01">01 聯姻與「中立的盟友」（1809–1812）</a></li><li><a href="#case-02">02 武裝調停（1813）</a></li><li><a href="#case-03">03 維也納：薩克森與波蘭（1814–1815）</a></li><li><a href="#case-04">04 德意志邦聯與卡爾斯巴德（1815–1820）</a></li><li><a href="#case-05">05 會議體系：特拉保到希臘（1815–1827）</a></li><li><a href="#case-06">06 守成、不作為與崩潰（1830–1848）</a></li></ol></li><li class="tp"><a href="#part-2">第二部　四個主題</a><ol><li><a href="#theme-nation">主題一　多民族帝國與民族主義</a></li><li><a href="#theme-britain">主題二　他和英國：從卡斯爾雷到坎寧</a></li><li><a href="#theme-manifesto">主題三　《共產黨宣言》為什麼點他的名</a></li><li><a href="#theme-two-views">主題四　同一個人，兩種評價</a></li></ol></li><li class="tp"><a href="#part-3">第三部　收尾</a><ol><li><a href="#close-loop">他從失敗裡學到什麼</a></li><li><a href="#close-score">十四個決定的成績表</a></li><li><a href="#close-seventh">缺掉的第七個問題</a></li><li><a href="#close-legacy">他留下什麼：通往俾斯麥</a></li></ol></li><li class="tp"><a href="#part-4">附錄</a><ol><li><a href="#glossary">名詞小辭典</a></li><li><a href="#data">資料附錄</a></li></ol></li></ol></details>
+
+<div class="part-head" id="part-0" data-nav="序章"><span>序章</span><b>起手牌與他的六個問題</b></div>
+<section class="case" id="prologue" data-nav="人物、數據與決策模型">
+<header class="case-head"><p class="kicker">梅特涅的判斷 · 序章</p>
+<h2 class="case-title">一個大而脆的帝國，和一個靠規則打牌的人</h2>
+<p class="lede">後面六個案例反覆出現同一個拉鋸：奧地利的人口和法國一樣多，卻打不起一場長期戰爭。這一章先交代他是誰、手上是什麼牌，再整理他每次出牌前依序問的六個問題，作為讀後面案例的對照表。</p>
+</header>
+
+<h2><span class="n">一、給第一次讀的人</span>他是誰</h2>
+<p><b>克萊門斯・馮・梅特涅</b>（Klemens von Metternich，1773–1859），奧地利帝國外交大臣（1809–1848），1821 年起兼任帝國首相。他在位的四十年，歐洲人直接把那套秩序稱為「梅特涅體系」。1848 年維也納革命，他在 3 月 13 日下台，連夜出逃，流亡英國；1851 年回到維也納，1859 年去世。</p>
+<div class="cards">
+ <div class="co"><h4>奧地利帝國</h4><p>哈布斯堡家族統治的多民族帝國，首都維也納。境內有德意志人、馬扎爾人（匈牙利）、捷克人、波蘭人、義大利人、克羅埃西亞人、塞爾維亞人、羅馬尼亞人等十幾個民族。</p></div>
+ <div class="co"><h4>法蘭茨一世</h4><p>奧地利皇帝（在位至 1835 年），梅特涅的老闆。女兒瑪麗・路易絲 1810 年嫁給拿破崙。他對梅特涅的信任，是梅特涅權力的唯一來源。</p></div>
+ <div class="co"><h4>亞歷山大一世</h4><p>俄國沙皇（1801–1825）。打敗拿破崙最大的功臣，兼具宗教理想主義與擴張野心，想要整個波蘭。梅特涅最重要、也最難應付的對手。</p></div>
+ <div class="co"><h4>卡斯爾雷與塔列朗</h4><p>卡斯爾雷是英國外相（1812–1822），要的是大陸上沒有霸主。塔列朗是法國外交官，1814 年起代表戰敗的法國，維也納會議上最會借力的人。</p></div>
+</div>
+<p><b>幾個貫穿全書的名詞：</b><b>均勢</b>：列強實力互相抵銷，誰也吃不掉誰。<b>正統原則</b>：君主的權力來自合法繼承，不能被革命或武力推翻。<b>民族主義</b>：同一個民族應該組成自己的國家。<b>自由主義</b>：主張憲法、議會、新聞自由，限制君權。對單一民族的國家，民族主義是凝聚力；對奧地利這種多民族帝國，它是分裂力。</p>
+
+<h2><span class="n">二、起手牌</span>數據裡的奧地利：不是最小，而是大而脆</h2>
+<p>常見的說法是「奧地利是列強裡最弱的」。數據不支持這句話。拿 1816 年的國力指標來看，奧地利人口 2,948 萬，和法國幾乎一樣，是普魯士的將近三倍；綜合國力指數排在英、俄、法之後，高於普魯士。</p>
+<figure>
+ <figcaption><b>圖 P-1　五強占全世界國力的比例，1816–1848</b>綜合國力指數（CINC：人口、城市人口、鋼鐵產量、能源消耗、兵員、軍費六項的平均占比），%</figcaption>
+ <div class="chart" data-chart='{&quot;type&quot;: &quot;line&quot;, &quot;x&quot;: [1816, 1817, 1818, 1819, 1820, 1821, 1822, 1823, 1824, 1825, 1826, 1827, 1828, 1829, 1830, 1831, 1832, 1833, 1834, 1835, 1836, 1837, 1838, 1839, 1840, 1841, 1842, 1843, 1844, 1845, 1846, 1847, 1848], &quot;height&quot;: 300, &quot;y&quot;: {&quot;min&quot;: 0, &quot;max&quot;: 36, &quot;step&quot;: 6, &quot;fmt&quot;: &quot;%&quot;}, &quot;series&quot;: [{&quot;name&quot;: &quot;英國&quot;, &quot;color&quot;: &quot;ink3&quot;, &quot;values&quot;: [33.7, 32.8, 32.9, 31.7, 31.7, 31.7, 31.1, 31.8, 33.0, 33.1, 33.0, 33.3, 32.7, 32.3, 30.6, 29.9, 30.1, 30.3, 30.5, 30.5, 30.0, 30.1, 30.4, 30.9, 31.1, 30.8, 29.8, 29.9, 30.6, 31.8, 30.3, 29.8, 30.4]}, {&quot;name&quot;: &quot;俄國&quot;, &quot;color&quot;: &quot;c3&quot;, &quot;values&quot;: [16.4, 15.7, 15.4, 15.1, 16.1, 17.4, 17.3, 15.6, 17.0, 16.5, 15.0, 15.9, 15.3, 16.5, 15.7, 15.0, 15.7, 15.7, 15.4, 15.1, 16.6, 14.1, 13.7, 13.5, 13.8, 13.8, 14.3, 14.4, 14.0, 14.0, 12.9, 13.7, 12.3]}, {&quot;name&quot;: &quot;法國&quot;, &quot;color&quot;: &quot;c1&quot;, &quot;values&quot;: [11.7, 11.4, 11.5, 12.4, 12.3, 12.0, 13.2, 14.6, 13.7, 13.5, 13.8, 13.5, 14.4, 13.6, 14.0, 15.0, 14.2, 13.9, 13.7, 13.6, 13.2, 13.7, 13.7, 13.3, 15.0, 15.8, 15.8, 15.0, 14.4, 14.1, 13.7, 14.6, 13.6]}, {&quot;name&quot;: &quot;奧地利&quot;, &quot;color&quot;: &quot;c2&quot;, &quot;values&quot;: [8.6, 9.4, 9.1, 9.3, 9.3, 9.9, 9.6, 9.2, 9.0, 8.8, 9.0, 8.7, 8.7, 8.6, 7.9, 8.5, 8.4, 8.3, 8.6, 8.4, 8.0, 8.2, 8.3, 8.2, 7.2, 7.7, 8.0, 8.3, 7.8, 7.3, 7.0, 7.1, 7.6]}, {&quot;name&quot;: &quot;普魯士&quot;, &quot;color&quot;: &quot;var(--m-pru)&quot;, &quot;values&quot;: [5.2, 5.2, 5.3, 5.4, 5.2, 5.0, 5.1, 4.9, 4.8, 4.8, 5.0, 4.9, 4.9, 4.7, 4.5, 4.7, 4.9, 4.9, 5.0, 4.9, 5.3, 5.5, 5.7, 5.3, 5.1, 5.2, 5.4, 5.3, 5.2, 5.2, 5.1, 5.1, 4.9]}], &quot;marks&quot;: [{&quot;x&quot;: 1830, &quot;label&quot;: &quot;1830 七月革命&quot;}, {&quot;x&quot;: 1835, &quot;label&quot;: &quot;1835 法蘭茨一世去世&quot;}]}'></div>
+ <p class="note">資料：Correlates of War，National Material Capabilities v6.0（2021 年版）。普魯士在本書時段內指的是普魯士王國。</p>
+</figure>
+<p>奧地利的弱，在結構：</p>
+<figure>
+ <figcaption><b>圖 P-2　1816 年的人口與鋼鐵產量</b>同樣的人口，奧地利的工業產能只有法國的一半</figcaption>
+ <div class="chart" data-chart='{&quot;type&quot;: &quot;hbar&quot;, &quot;max&quot;: 50, &quot;labelWidth&quot;: 90, &quot;rows&quot;: [{&quot;label&quot;: &quot;英國&quot;, &quot;value&quot;: 19.5, &quot;color&quot;: &quot;ink3&quot;, &quot;text&quot;: &quot;19.5 百萬人&quot;}, {&quot;label&quot;: &quot;俄國&quot;, &quot;value&quot;: 45.9, &quot;color&quot;: &quot;c3&quot;, &quot;text&quot;: &quot;45.9 百萬人&quot;}, {&quot;label&quot;: &quot;法國&quot;, &quot;value&quot;: 29.5, &quot;color&quot;: &quot;c1&quot;, &quot;text&quot;: &quot;29.5 百萬人&quot;}, {&quot;label&quot;: &quot;奧地利&quot;, &quot;value&quot;: 29.5, &quot;color&quot;: &quot;c2&quot;, &quot;text&quot;: &quot;29.5 百萬人&quot;}, {&quot;label&quot;: &quot;普魯士&quot;, &quot;value&quot;: 10.3, &quot;color&quot;: &quot;ink3&quot;, &quot;text&quot;: &quot;10.3 百萬人&quot;}]}'></div>
+ <div class="chart" data-chart='{&quot;type&quot;: &quot;hbar&quot;, &quot;max&quot;: 300, &quot;labelWidth&quot;: 90, &quot;rows&quot;: [{&quot;label&quot;: &quot;英國&quot;, &quot;value&quot;: 270, &quot;color&quot;: &quot;ink3&quot;, &quot;text&quot;: &quot;270 千噸&quot;}, {&quot;label&quot;: &quot;俄國&quot;, &quot;value&quot;: 124, &quot;color&quot;: &quot;c3&quot;, &quot;text&quot;: &quot;124 千噸&quot;}, {&quot;label&quot;: &quot;法國&quot;, &quot;value&quot;: 115, &quot;color&quot;: &quot;c1&quot;, &quot;text&quot;: &quot;115 千噸&quot;}, {&quot;label&quot;: &quot;奧地利&quot;, &quot;value&quot;: 60, &quot;color&quot;: &quot;c2&quot;, &quot;text&quot;: &quot;60 千噸&quot;}, {&quot;label&quot;: &quot;普魯士&quot;, &quot;value&quot;: 50, &quot;color&quot;: &quot;ink3&quot;, &quot;text&quot;: &quot;50 千噸&quot;}]}'></div>
+ <p class="note">資料同圖 P-1。鋼鐵產量單位為千噸。</p>
+</figure>
+<p>錢更緊。1809 年第四次輸給拿破崙之後，和約讓奧地利失去大片領土和出海口 <span class="tag warn">⚠️ 來源不一</span>：Rose 記為三百五十萬人口、340 萬英鎊賠款，並有秘密條款把奧軍限制在 15 萬人以內；Fyffe 記為四百萬以上人口、五萬平方英里土地。兩年後的 1811 年，國家破產，紙幣按面值的五分之一兌換，所有債務和薪俸都跟著縮水。<span class="tag ext">外部</span></p>
+<figure>
+ <figcaption><b>圖 P-3　軍費與兵員，1816–1848</b>上：軍費（千英鎊）；下：兵員（千人）</figcaption>
+ <div class="chart" data-chart='{&quot;type&quot;: &quot;line&quot;, &quot;x&quot;: [1816, 1817, 1818, 1819, 1820, 1821, 1822, 1823, 1824, 1825, 1826, 1827, 1828, 1829, 1830, 1831, 1832, 1833, 1834, 1835, 1836, 1837, 1838, 1839, 1840, 1841, 1842, 1843, 1844, 1845, 1846, 1847, 1848], &quot;height&quot;: 280, &quot;y&quot;: {&quot;min&quot;: 0, &quot;max&quot;: 24000, &quot;step&quot;: 4000}, &quot;series&quot;: [{&quot;name&quot;: &quot;英國&quot;, &quot;color&quot;: &quot;ink3&quot;, &quot;values&quot;: [16942, 16088, 15039, 12453, 11748, 10225, 9335, 9783, 10386, 10568, 11475, 10941, 9459, 9559, 8491, 8903, 9332, 8184, 7919, 7147, 7721, 8448, 8531, 9737, 10028, 10730, 10836, 10581, 10032, 11869, 13117, 14680, 14883]}, {&quot;name&quot;: &quot;俄國&quot;, &quot;color&quot;: &quot;c3&quot;, &quot;values&quot;: [10582, 8425, 8833, 8942, 9317, 9654, 8796, 9261, 7510, 7476, 7376, 7880, 7587, 8079, 7780, 8058, 8662, 8671, 8648, 10173, 9833, 9893, 9987, 10964, 13162, 12924, 13613, 13024, 13134, 13718, 13957, 14086, 18003]}, {&quot;name&quot;: &quot;法國&quot;, &quot;color&quot;: &quot;c1&quot;, &quot;values&quot;: [10554, 8864, 8042, 9747, 9414, 8429, 9735, 13569, 11064, 10609, 10604, 10014, 12073, 11110, 12618, 18174, 15838, 14117, 12501, 11823, 11198, 11636, 11981, 12691, 18414, 20166, 20211, 18192, 17746, 17839, 19344, 20679, 22227]}, {&quot;name&quot;: &quot;奧地利&quot;, &quot;color&quot;: &quot;c2&quot;, &quot;values&quot;: [null, 6815, 5948, 5525, 6175, 7864, 7066, 6136, 5805, 5087, 4635, 4722, 4932, 5253, 4567, 7634, 7231, 6829, 6963, 6827, 5646, 5136, 5326, 5501, 5574, 5877, 5399, 5405, 5398, 5272, 5882, 6278, 7074]}, {&quot;name&quot;: &quot;普魯士&quot;, &quot;color&quot;: &quot;var(--m-pru)&quot;, &quot;values&quot;: [3516, 3061, 2964, 3756, 3714, 3691, 3643, 3377, 3134, 3085, 3085, 3072, 3073, 3084, 3096, 3135, 3162, 3162, 3371, 3338, 3313, 3282, 3265, 3281, 3376, 3377, 3379, 3379, 3429, 3385, 3714, 3733, 3445]}]}'></div>
+ <div class="chart" data-chart='{&quot;type&quot;: &quot;line&quot;, &quot;x&quot;: [1816, 1817, 1818, 1819, 1820, 1821, 1822, 1823, 1824, 1825, 1826, 1827, 1828, 1829, 1830, 1831, 1832, 1833, 1834, 1835, 1836, 1837, 1838, 1839, 1840, 1841, 1842, 1843, 1844, 1845, 1846, 1847, 1848], &quot;height&quot;: 280, &quot;y&quot;: {&quot;min&quot;: 0, &quot;max&quot;: 1200, &quot;step&quot;: 200}, &quot;series&quot;: [{&quot;name&quot;: &quot;英國&quot;, &quot;color&quot;: &quot;ink3&quot;, &quot;values&quot;: [255, 190, 173, 143, 144, 139, 125, 125, 132, 132, 149, 155, 155, 148, 140, 150, 145, 144, 137, 136, 143, 143, 155, 159, 168, 173, 184, 158, 185, 178, 191, 193, 208]}, {&quot;name&quot;: &quot;俄國&quot;, &quot;color&quot;: &quot;c3&quot;, &quot;values&quot;: [800, 700, 600, 596, 772, 949, 1001, 684, 1032, 860, 578, 675, 624, 803, 826, 851, 875, 900, 784, 668, 1020, 574, 570, 567, 623, 680, 736, 793, 754, 706, 677, 803, 526]}, {&quot;name&quot;: &quot;法國&quot;, &quot;color&quot;: &quot;c1&quot;, &quot;values&quot;: [132, 131, 138, 182, 208, 198, 243, 256, 239, 237, 237, 237, 247, 265, 259, 373, 311, 299, 267, 289, 294, 307, 304, 300, 446, 483, 438, 397, 361, 357, 388, 394, 387]}, {&quot;name&quot;: &quot;奧地利&quot;, &quot;color&quot;: &quot;c2&quot;, &quot;values&quot;: [222, 202, 182, 242, 258, 273, 273, 272, 273, 273, 273, 273, 273, 273, 273, 273, 252, 253, 271, 256, 281, 306, 332, 357, 267, 331, 396, 462, 393, 319, 318, 317, 409]}, {&quot;name&quot;: &quot;普魯士&quot;, &quot;color&quot;: &quot;var(--m-pru)&quot;, &quot;values&quot;: [130, 130, 130, 130, 130, 130, 130, 130, 130, 130, 130, 130, 130, 130, 130, 131, 132, 134, 134, 134, 134, 134, 165, 134, 135, 135, 135, 135, 135, 135, 135, 134, 135]}]}'></div>
+ <p class="note">資料同圖 P-1。奧地利 1816 年軍費缺值。1830 年奧地利軍費 457 萬英鎊，約為法國（1,262 萬）的 36%；同年兵員 27.3 萬，卻多於法國的 25.9 萬。</p>
+</figure>
+<p>這三張圖合起來，說明了梅特涅一生的處境：<b>奧地利養得起人頭，養不起戰爭。</b>它有一支名義上龐大的軍隊，卻沒有錢讓這支軍隊長期作戰；它有和法國一樣多的人口，卻被十幾種語言切開。它的位置在正中間，西邊是法國，東邊是俄國，北邊是普魯士，南邊是義大利半島和鄂圖曼帝國。打一場仗，可能就會四面受敵。<span class="tag inf">推斷</span></p>
+<div class="history-context" role="group" aria-label="1815 年奧地利面對的主要方向"><b>1815 年：奧地利周圍的力量</b><p>西邊：法國　｜　北邊：普魯士　｜　東邊：俄國　｜　南邊：義大利半島與鄂圖曼帝國</p><p>維也納會議後，比利時併入尼德蘭聯合王國。1818–1822 年，列強又在亞琛、特拉保、萊巴赫和維羅納等地開會。</p><small>這是關係說明，並非邊界地圖；事件依本書資料附錄整理。</small></div>
+
+<h2><span class="n">三、起點</span>他怎麼長成這樣的人，以及他自己怎麼說</h2>
+<p>梅特涅 1773 年 5 月 15 日生於萊茵河畔的科布倫茨，家族是神聖羅馬帝國（中歐由數百個邦國組成的鬆散帝國，哈布斯堡家族世襲皇帝頭銜，1806 年解散）在萊茵河一帶的貴族。父親是皇帝派駐萊茵諸侯和奧屬尼德蘭（今比利時，當時屬哈布斯堡家族）的外交官；1794 年法軍在弗勒呂斯得勝，父親被迫永久離開布魯塞爾。梅特涅 1788 年起在史特拉斯堡讀書，正好碰上法國大革命。<span class="tag ext">外部</span></p>
+<p>他晚年在回憶錄裡說，史特拉斯堡的見聞讓他從年輕時就厭惡革命。可是書信集的編者查了檔案以後寫道，很難相信那位家庭教師（後來成為雅各賓派記者；雅各賓派是法國大革命中最激進的共和派）對他的影響有他說的那麼大。<span class="tag mem">事後自述</span>這是讀梅特涅的第一課：<b>他的回憶錄寫的是他希望被記住的樣子。</b>本書凡是只出自回憶錄的話，一律標「事後自述」，並盡量找當時的文件對照。</p>
+<blockquote><p class="zh">我充滿信心，相信那個強大的組織（德意志帝國），會戰勝我在邊界另一邊看到的軟弱與混亂。</p><p class="src"><q lang="fr">J'étais plein de confiance, dit-il, dans un avenir qui, selon mes rêves de jeunesse, devait sceller le triomphe de cette organisation puissante (l'Empire d'Allemagne) sur la faiblesse et la confusion que je voyais au delà de nos frontières.</q></p><cite>梅特涅回憶早年參加 1790、1792 年法蘭克福加冕典禮的感想，轉引自《梅特涅致利文伯爵夫人書信集 1818–1819》編者導言 <span class="tag via">轉引</span><span class="tag mem">事後自述</span></cite></blockquote>
+
+<h2><span class="n">四、他的決策模型</span>六個依序的問題 <span class="tag inf">推斷</span></h2>
+<p>梅特涅沒有寫下一套自己的決策程序。下面六個問題，是本書從他在六個案例裡的實際做法歸納出來的。後面每個案例都會標出：這個決定在哪一題成立，在哪一題失敗。</p>
+<div class="tw"><table class="t">
+<tr><th>#</th><th>問題</th><th>為什麼這樣問</th><th>主要案例</th></tr>
+<tr><td>1</td><td><b>這會不會讓某一國獨霸大陸？</b></td><td>奧地利夾在法俄之間，任何一國獨大，奧地利都會被吃掉。均勢是生存條件，不是理想。</td><td>02、03</td></tr>
+<tr><td>2</td><td><b>這會不會動搖王朝正統？</b></td><td>多民族帝國沒有「民族」可以依靠，只能依靠王朝。承認一次革命，就等於承認奧地利可以被拆。</td><td>04、05、06</td></tr>
+<tr><td>3</td><td><b>誰能替奧地利出力，代價是什麼？</b></td><td>奧地利養不起長期戰爭，只能借別國的兵、錢和威望。</td><td>02、03、05</td></tr>
+<tr><td>4</td><td><b>時間站在誰那邊？</b></td><td>弱者的主要資源是時機。拖到對手先耗盡，價碼就會上漲。</td><td>01、02、05</td></tr>
+<tr><td>5</td><td><b>對手的退路有多差？</b></td><td>他很少說服別人，他算的是別人不合作時剩下什麼。</td><td>02、03、05</td></tr>
+<tr><td>6</td><td><b>輸家會不會變成掀桌的人？</b></td><td>被逼到牆角的強國，會成為下一個推翻秩序的國家。</td><td>02、03</td></tr>
+</table></div>
+<p>這六題都是「國與國之間」的問題。收尾一章會回到這一點：他最後輸掉的那一局，問題不在國與國之間。</p>
+
+<h2><span class="n">五、時代總覽</span>十四個決定，時間總覽</h2>
+<p>點選決定可以跳到該案例。顏色與文字代表結果。</p>
+<figure>
+ <figcaption><b>圖 P-4　梅特涅的十四個決定，1810–1848</b>依時間排列的決定與結果</figcaption>
+ <div class="legend"><span><i style="background:var(--ok);height:10px;width:10px;border-radius:50%"></i>成功</span><span><i style="background:var(--mix);height:10px;width:10px;border-radius:50%"></i>短成長敗（短期成功、長期付費）</span><span><i style="background:var(--ng);height:10px;width:10px;border-radius:50%"></i>失敗</span></div><div class="decision-list" aria-label="十四個決定，依時間排列"><a class="decision-row" href="#case-01"><span class="decision-year">1810</span><span class="decision-text">聯姻拿破崙</span><span class="decision-result"><i style="background:var(--ok)"></i>成功</span></a><a class="decision-row" href="#case-01"><span class="decision-year">1812</span><span class="decision-text">出兵攻俄但保留實力</span><span class="decision-result"><i style="background:var(--ok)"></i>成功</span></a><a class="decision-row" href="#case-02"><span class="decision-year">1813</span><span class="decision-text">武裝調停：兩頭都贏的條件</span><span class="decision-result"><i style="background:var(--ok)"></i>成功</span></a><a class="decision-row" href="#case-02"><span class="decision-year">1813</span><span class="decision-text">保證中等邦主權（特普利茨、里德）</span><span class="decision-result"><i style="background:var(--mix)"></i>短成長敗</span></a><a class="decision-row" href="#case-02"><span class="decision-year">1813–14</span><span class="decision-text">想留拿破崙當砝碼</span><span class="decision-result"><i style="background:var(--ng)"></i>失敗</span></a><a class="decision-row" href="#case-03"><span class="decision-year">1814</span><span class="decision-text">拆散俄普</span><span class="decision-result"><i style="background:var(--ng)"></i>失敗</span></a><a class="decision-row" href="#case-03"><span class="decision-year">1815</span><span class="decision-text">英奧法秘密同盟</span><span class="decision-result"><i style="background:var(--ok)"></i>成功</span></a><a class="decision-row" href="#case-04"><span class="decision-year">1815</span><span class="decision-text">德意志邦聯</span><span class="decision-result"><i style="background:var(--mix)"></i>短成長敗</span></a><a class="decision-row" href="#case-04"><span class="decision-year">1819</span><span class="decision-text">卡爾斯巴德決議</span><span class="decision-result"><i style="background:var(--mix)"></i>短成長敗</span></a><a class="decision-row" href="#case-05"><span class="decision-year">1820</span><span class="decision-text">特拉保的交易</span><span class="decision-result"><i style="background:var(--ok)"></i>成功</span></a><a class="decision-row" href="#case-05"><span class="decision-year">1821–25</span><span class="decision-text">拖住沙皇不救希臘</span><span class="decision-result"><i style="background:var(--mix)"></i>短成長敗</span></a><a class="decision-row" href="#case-06"><span class="decision-year">1830–32</span><span class="decision-text">承認七月王朝、出兵教皇國</span><span class="decision-result"><i style="background:var(--ok)"></i>成功</span></a><a class="decision-row" href="#case-06"><span class="decision-year">1835–48</span><span class="decision-text">不改革（不作為）</span><span class="decision-result"><i style="background:var(--ng)"></i>失敗</span></a><a class="decision-row" href="#case-06"><span class="decision-year">1848</span><span class="decision-text">三月革命下台</span><span class="decision-result"><i style="background:var(--ng)"></i>失敗</span></a></div><details><summary>數據表</summary><table><tr><th>年</th><th>決定</th><th>結果</th><th>案例</th></tr><tr><td>1810</td><td>聯姻拿破崙</td><td>成功</td><td><a href="#case-01">01</a></td></tr><tr><td>1812</td><td>出兵攻俄但保留實力</td><td>成功</td><td><a href="#case-01">01</a></td></tr><tr><td>1813</td><td>武裝調停：兩頭都贏的條件</td><td>成功</td><td><a href="#case-02">02</a></td></tr><tr><td>1813</td><td>保證中等邦主權（特普利茨、里德）</td><td>短成長敗</td><td><a href="#case-02">02</a></td></tr><tr><td>1813–14</td><td>想留拿破崙當砝碼</td><td>失敗</td><td><a href="#case-02">02</a></td></tr><tr><td>1814</td><td>拆散俄普</td><td>失敗</td><td><a href="#case-03">03</a></td></tr><tr><td>1815</td><td>英奧法秘密同盟</td><td>成功</td><td><a href="#case-03">03</a></td></tr><tr><td>1815</td><td>德意志邦聯</td><td>短成長敗</td><td><a href="#case-04">04</a></td></tr><tr><td>1819</td><td>卡爾斯巴德決議</td><td>短成長敗</td><td><a href="#case-04">04</a></td></tr><tr><td>1820</td><td>特拉保的交易</td><td>成功</td><td><a href="#case-05">05</a></td></tr><tr><td>1821–25</td><td>拖住沙皇不救希臘</td><td>短成長敗</td><td><a href="#case-05">05</a></td></tr><tr><td>1830–32</td><td>承認七月王朝、出兵教皇國</td><td>成功</td><td><a href="#case-06">06</a></td></tr><tr><td>1835–48</td><td>不改革（不作為）</td><td>失敗</td><td><a href="#case-06">06</a></td></tr><tr><td>1848</td><td>三月革命下台</td><td>失敗</td><td><a href="#case-06">06</a></td></tr></table></details>
+</figure>
+
+<h2><span class="n">六、怎麼讀這本書</span>標記與史料說明</h2>
+<p><span class="tag said">他的話</span>出自他當時的書信或文件。<span class="tag via">轉引</span>原文出自他人引用（例如十九世紀史家引用的書信），本書對過該史家的原文。<span class="tag mem">事後自述</span>出自回憶錄或多年後的追述，可能帶自我辯護。<span class="tag inf">推斷</span>來源沒有寫，是本書依他的一貫做法推論。<span class="tag ext">外部</span>來自其他可靠史料。<span class="tag warn">⚠️ 來源不一</span>不同來源記載不同，兩邊並列。</p>
+<p><b>關於兩部主要史著。</b>Fyffe 是十九世紀英國自由派史家，對梅特涅評價很低，常用空洞、陳腐一類的字眼形容他；Rose 是研究拿破崙的專家，大量引用梅特涅回憶錄。本書採用兩人記載的事實，評價則另外標出，並在第二部和季辛吉的看法對照。引語框裡的中文是本書翻譯，原文附在下方；正文裡的轉述不加引號。</p>
+<p><b>條約與評論。</b>神聖同盟、四國同盟、特拉保議定書等條約，依史家的轉述呈現；季辛吉的看法寫的是大意，不是引文。</p>
+<div class="sources"><p><b>資料來源</b></p><p>Correlates of War NMC v6.0；C. A. Fyffe, <i>A History of Modern Europe 1792–1878</i>（Project Gutenberg #6589）；J. Holland Rose, <i>The Life of Napoleon I</i>（#14300）；<i>Lettres du prince de Metternich à la comtesse de Lieven 1818–1819</i>（#50708）編者導言。</p></div>
+</section>
+
+<div class="part-head" id="part-1" data-nav="第一部　六個案例"><span>第一部</span><b>六個案例：從打不贏到主持牌局，再到守不住</b></div>
+<section class="case" id="case-01" data-nav="01 聯姻與「中立的盟友」（1809–1812）">
+<header class="case-head"><p class="kicker">梅特涅的判斷 · 案例 01 · 1809–1812</p>
+<h2 class="case-title">把皇帝的女兒嫁給敵人：用聯姻買時間</h2>
+<p class="lede">1809 年 10 月，奧地利第四次輸給拿破崙。四個月後，皇帝法蘭茨一世把女兒嫁給了打敗他的人。兩年後，奧地利再派兵跟著拿破崙攻打俄國。兩件事看起來都是投降，三年後卻成了奧地利翻身的本錢。</p>
+</header>
+<div class="question"><b>他面對的問題</b>打不贏、也不能孤立的時候，怎麼讓奧地利活到下一個機會？</div>
+<div class="cards">
+ <div class="co"><h4>神聖羅馬帝國</h4><p>中歐延續近千年的鬆散帝國，由數百個邦國組成，哈布斯堡家族世襲皇帝頭銜。1806 年被拿破崙解散，法蘭茨從此只稱奧地利皇帝。</p></div>
+ <div class="co"><h4>提爾西特和約（1807）</h4><p>拿破崙和沙皇亞歷山大一世在東普魯士簽訂的和約，兩國由敵轉盟，瓜分歐洲的勢力範圍。對奧地利而言，這是兩個最強鄰國站在一起。</p></div>
+ <div class="co"><h4>伊利里亞</h4><p>亞得里亞海東岸，今斯洛維尼亞與克羅埃西亞沿海一帶。1809 年割給法國後，奧地利失去出海口。</p></div>
+ <div class="co"><h4>瑪麗・路易絲</h4><p>法蘭茨一世的長女，1810 年嫁給拿破崙，次年生下拿破崙唯一的合法兒子（後來的萊希施塔特公爵）。</p></div>
+</div>
+
+<h2><span class="n">一、當時的處境</span>戰敗、破產、沒有盟友</h2>
+<p>1809 年的和約讓奧地利失去薩爾斯堡、伊利里亞（亞得里亞海沿岸）和加利西亞的一部分，從此沒有出海口 <span class="tag warn">⚠️ 來源不一</span>（人口損失 Rose 記三百五十萬，Fyffe 記四百萬以上）。兩年後國家破產，紙幣按面值五分之一兌換（序章圖 P-3）。這時的歐洲由兩個人主導：西邊的拿破崙，東邊的沙皇亞歷山大一世。兩人自 1807 年《提爾西特和約》起結盟。</p>
+<p>梅特涅 1809 年接任外交大臣，36 歲。他之前是駐巴黎大使，拿破崙本人點名要他。Fyffe 的評語是：在打仗不可能、孤立就是毀滅的時刻，奧地利最需要的是一個從來沒有承認自己是任何強國敵人的人。<span class="tag ext">外部</span></p>
+
+<h2><span class="n">二、他看到什麼</span>法俄同盟是奧地利最大的威脅，也是唯一的縫</h2>
+<p>對奧地利來說，最壞的局面不是拿破崙強，而是拿破崙和沙皇站在一起。只要法俄同盟還在，奧地利向東向西都沒有出路。同一時間，拿破崙正在找一位歐洲古老王室的妻子，好替自己的王朝取得「正統」；他第一個問的是沙皇的妹妹。</p>
+<p>Rose 查了法國外交檔案後寫道：回憶錄裡，梅特涅說是拿破崙先派人到維也納試探婚事；檔案卻顯示，<b>第一個暗示來自梅特涅</b>，他把這門婚事看成削弱法俄同盟、讓奧地利免於更多災難的手段。<span class="tag via">轉引</span><span class="tag mem">事後自述與檔案不一致</span></p>
+
+<h2><span class="n">三、可選的路</span>四條路，三條走不通</h2>
+<div class="tw"><table class="t">
+<tr><th>選項</th><th>好處</th><th>代價</th><th>他的判斷</th></tr>
+<tr><td>再打一次</td><td>維持尊嚴</td><td>國家已破產，軍隊被限制在 15 萬以內 <span class="tag warn">⚠️</span>，必敗</td><td>不可能</td></tr>
+<tr><td>投向俄國</td><td>反法</td><td>俄國正和法國結盟，不會為奧地利翻臉</td><td>沒有對象</td></tr>
+<tr><td>中立孤立</td><td>不必表態</td><td>夾在法俄之間，任由兩國瓜分</td><td>Fyffe 所說孤立就是毀滅</td></tr>
+<tr><td>和拿破崙結親、結盟</td><td>轉移拿破崙的劍；拆開法俄</td><td>國內貴族視為恥辱；表面上成為法國附庸</td><td><b>選了這條</b></td></tr>
+</table></div>
+
+<h2><span class="n">四、各方的利益與退路</span></h2>
+<div class="tw"><table class="t mx">
+<tr><th>人物</th><th>想要</th><th>害怕</th><th>談不成的退路</th><th>最後拿到</th></tr>
+<tr><td>拿破崙</td><td>古老王室的妻子與繼承人；東方穩定以便專心對付英國與俄國</td><td>被歐洲王室視為暴發戶</td><td>娶俄國或薩克森公主</td><td class="got">1810 年 4 月成婚，1811 年得子</td></tr>
+<tr><td>沙皇</td><td>不讓妹妹嫁給「篡位者」</td><td>國內貴族反彈</td><td>拖延回覆</td><td class="got">法俄關係開始轉冷</td></tr>
+<tr><td>法蘭茨一世</td><td>保住王朝與剩下的國土</td><td>第五次戰敗</td><td>沒有</td><td class="got">女兒成為法國皇后；數年和平</td></tr>
+<tr><td>梅特涅</td><td>時間；拆開法俄</td><td>奧地利被法俄瓜分</td><td>沒有</td><td class="got">三年的喘息；拿破崙之後轉向俄國</td></tr>
+</table></div>
+<p>Rose 記下拿破崙樞密會議的投票：四票支持奧地利、四票支持薩克森、三票支持俄國，最後由拿破崙拍板選奧地利。沙皇那邊遲遲不回覆，到 2 月 4 日才以公主年紀太小婉拒。<span class="tag ext">外部</span>拿破崙的退路其實不少，奧地利能被選上，靠的是時機：俄國正好在拖。</p>
+
+<h2><span class="n">五、他的判斷與出牌順序</span></h2>
+<ol class="steps">
+<li><b>1809 年底，先放出風聲。</b>由奧地利這一方暗示婚事，但不正式提出，保留被拒絕時的退路。<span class="tag via">轉引</span></li>
+<li><b>1810 年 2 月 7 日簽婚約，4 月在巴黎完婚。</b>Fyffe 寫道，這離和約簽訂還不到四個月。<span class="tag ext">外部</span></li>
+<li><b>1810–1811 年，結親但不結盟。</b>婚事之後，奧地利沒有加入任何對俄或對英的軍事安排，專心處理國內財政；1811 年仍然走到國家破產（序章）。<span class="tag ext">外部</span></li>
+</ol>
+
+<h2><span class="n">六、計畫失靈時</span>聯姻換來的不是中立，而是出兵的義務</h2>
+<p>他的算盤是：婚事讓拿破崙不再打奧地利，奧地利就可以在法俄之間保持中立，等兩國翻臉。1812 年，法俄真的翻臉了，但拿破崙不接受岳家中立。Fyffe 寫道，梅特涅和法蘭茨一世都寧可中立，因為國家正處於破產；拿破崙卻堅持奧地利必須出兵。<span class="tag ext">外部</span>他原本的計畫在最關鍵的一步失靈：兩強開戰時，奧地利還是得選邊。</p>
+<p>他沒有拒絕，也沒有照單全收，而是把出兵的條件改到對奧地利最有利的形狀：</p>
+<ol class="steps">
+<li><b>先看別人的價碼。</b>同年 2 月，普魯士被迫交出兩萬兵，不得自行徵兵、不得在未經拿破崙同意下調動部隊，軍隊等於法軍的一個軍。<span class="tag ext">外部</span>奧地利的條件必須不同於此，否則就是第二個普魯士。</li>
+<li><b>拿到三個條件。</b>奧軍單獨作戰，由奧地利將領指揮，只受拿破崙本人節制；拿破崙承諾戰後歸還伊利里亞；奧地利在外交文書上仍被稱為「中立國」，雖然實際參戰。<span class="tag ext">外部</span></li>
+<li><b>私下告訴對手：這是做做樣子。</b>他向俄國與普魯士宮廷說明，這個同盟是被迫的。Fyffe 的總結是：只要俄軍不傷害奧軍，奧軍就不會認真傷害俄軍；如果沙皇打贏，他和這些被迫的盟友不難達成諒解。<span class="tag ext">外部</span></li>
+</ol>
+<p>這三步讓一個失靈的計畫，變成另一種形式的中立：奧地利的兵在戰場上，但它的承諾在兩邊都留了退路。<span class="tag inf">推斷</span></p>
+
+<h2><span class="n">七、結果</span>買到三年，也買到一個位置</h2>
+<p>Fyffe 寫道，梅特涅的目的達到了：法俄友誼瓦解，拿破崙的劍至少有幾年不會指向奧地利；而法俄單獨對峙時，奧地利的支持對雙方都變得重要。1812 年拿破崙在俄國大敗，1813 年 4 月他接見新任奧地利大使施瓦岑貝格，就是 1812 年指揮那支奧軍的將領。Rose 寫道，拿破崙帶著最深的諷刺，恭喜他在 1812 年打了一場漂亮的仗。<span class="tag via">轉引</span></p>
+<div class="tw"><table class="t">
+<tr><th>他要的</th><th>結果</th><th>和預期比</th></tr>
+<tr><td>拿破崙不再攻打奧地利</td><td>1809 到 1813 年奧法沒有開戰</td><td class="res ok">符合</td></tr>
+<tr><td>拆開法俄同盟</td><td>1810 年起轉冷，1812 年開戰</td><td class="res ok">符合</td></tr>
+<tr><td>法俄開戰時保持中立</td><td>被迫出兵，以「名義中立」的形式參戰</td><td class="res mix">部分符合</td></tr>
+<tr><td>保住實力</td><td>奧軍在側翼單獨作戰，沒有隨主力進入莫斯科；1813 年奧地利能以完整兵力介入（案例 02） <span class="tag ext">外部</span></td><td class="res ok">符合</td></tr>
+</table></div>
+
+<h2><span class="n">八、他事後怎麼說</span>回憶錄把主動改成被動</h2>
+<p>他在回憶錄裡把提議婚事的功勞推給法國。這個改寫很好理解：1815 年以後，他是「反拿破崙的歐洲秩序」的主持人，主動把皇帝的女兒送給拿破崙，不是一段好看的歷史。<span class="tag inf">推斷</span>這也提醒讀者：<b>他事後的說法，最不可靠的地方，往往就是他當時最主動的地方。</b></p>
+
+<h2><span class="n">九、剖析</span>用一門婚事拆開兩個強國</h2>
+<div class="verdict"><div class="ok"><b>成立的地方</b>第 4 題「時間站在誰那邊」：他判斷法俄同盟撐不久，所以用一門婚事換時間，而不是用一場仗換尊嚴。第 3 題「誰能替奧地利出力」：拆開法俄之後，兩邊都得拉攏奧地利。第 1 題「會不會一國獨霸」：1812 年他出兵卻不出力，讓法國不能靠奧地利打垮俄國，也讓俄國不至於把奧地利當敵人。</div><div class="ng"><b>代價</b>國內貴族的屈辱感；提洛的抗法英雄霍弗在婚約與婚禮之間被拿破崙處決，奧地利沒有出面。他用國家的名譽付了這筆帳。</div></div>
+<p><b>決定成敗的變數：法俄同盟的壽命。</b>如果沙皇 1810 年就把妹妹嫁給拿破崙，法俄關係會更緊，奧地利的婚事就只是附庸的象徵。梅特涅押的是沙皇會拖，而他押對了。</p>
+<p><b>換一種做法會怎樣？</b>如果他選擇中立孤立，1812 年拿破崙攻俄時，奧地利要嘛被迫全面參戰，要嘛被當成敵人。「名義中立、實際出兵、私下放水」這個奇怪的身份，讓他在拿破崙失敗的那一刻，同時是法國的岳家、俄國心照不宣的朋友。<span class="tag inf">推斷</span></p>
+<p class="mirror"><b>中國鏡子・漢朝和親：</b>漢初國力不足，以公主和親換取匈奴不南下。<b>不成立之處：</b>漢朝和親是為了讓對手不動；梅特涅的和親是為了讓兩個對手動起來，互相猜忌。</p>
+<div class="sources"><p><b>資料來源</b></p><p>Fyffe, <i>A History of Modern Europe</i>, 1809–1812 章（Metternich；Marriage of Napoleon with Marie Louise；Alliance of Austria with Napoleon）；Rose, <i>The Life of Napoleon I</i>, 第 22、23 章（婚事的檔案記載、1813 年 4 月接見施瓦岑貝格）。</p></div>
+</section>
+
+<section class="case" id="case-02" data-nav="02 武裝調停（1813）">
+<header class="case-head"><p class="kicker">梅特涅的判斷 · 案例 02 · 1813</p>
+<h2 class="case-title">1813：讓拿破崙和沙皇都來求奧地利</h2>
+<p class="lede">1813 年春天，奧地利還是法國的盟友。到了 8 月，它是反法聯軍裡兵力最大的一支，聯軍總司令是奧地利元帥。中間只隔了一個夏天的停戰。最晚上桌的國家拿到了最大的那張椅子，但梅特涅最想要的那個結果沒有發生。</p>
+</header>
+<div class="question"><b>他面對的問題</b>拿破崙在俄國大敗，但還沒倒；俄普聯軍追擊，但打不贏。奧地利要選邊，還是讓兩邊都來選奧地利？</div>
+<div class="cards">
+ <div class="co"><h4>武裝調停</h4><p>不加入任何一方，但帶著軍隊居中調停；言下之意是不接受調停的一方會被打。梅特涅 1813 年春天替奧地利選的身份。</p></div>
+ <div class="co"><h4>停戰（1813 年 6 月 4 日）</h4><p>拿破崙春季在呂岑、包岑兩次擊退俄普聯軍後同意停戰，原定 7 月 20 日到期，後延到 8 月 10 日。</p></div>
+ <div class="co"><h4>施泰因</h4><p>前普魯士首相，當時是沙皇的顧問。主張發動全德意志的民族起義、廢掉投靠拿破崙的德意志諸侯，建立統一的德國。</p></div>
+ <div class="co"><h4>華沙大公國</h4><p>拿破崙 1807 年用普魯士、奧地利瓜分波蘭所得的土地建立的附庸國。1813 年後由俄軍占領，沙皇要把它變成由自己兼任國王的「波蘭王國」。</p></div>
+ <div class="co"><h4>卡利什條約（1813）</h4><p>俄普結盟條約，沙皇承諾讓普魯士恢復到 1805 年的規模。維也納的爭議，就是「用哪一塊土地兌現這個承諾」。</p></div>
+ <div class="co"><h4>萊茵邦聯的中等邦</h4><p>巴伐利亞、符騰堡等國，國王頭銜和大片領土都是拿破崙給的，一直跟著法國作戰。</p></div>
+</div>
+
+<h2><span class="n">一、當時的處境</span>兩邊都打不贏，都需要第三者</h2>
+<p>拿破崙 1812 年帶進俄國的大軍幾乎全軍覆沒。1813 年 2 月，普魯士和俄國在卡利什結盟。拿破崙重新徵兵，5 月在呂岑、包岑兩度得勝，卻沒有一場是決定性的勝利。Fyffe 的判斷是：五月的戰局對梅特涅的政策「出奇地有利」，拿破崙沒有大勝，聯軍離勝利也很遠，奧地利幾乎可以對自己的加盟開任何價。<span class="tag ext">外部</span></p>
+<p>拿破崙為什麼同意停戰？Fyffe 引了他 6 月 2 日給義大利總督的信：</p>
+<blockquote><p class="zh">我同意休戰，是因為奧地利的武裝，也是為了爭取時間，把義大利軍團調到萊巴赫（今盧比安納），威脅維也納。</p><p class="src"><q lang="en">I shall grant a truce on account of the armaments of Austria, and in order to gain time to bring up the Italian army to Laibach to threaten Vienna.</q></p><cite>拿破崙致義大利總督，1813 年 6 月 2 日，轉引自 Fyffe <span class="tag via">轉引</span></cite></blockquote>
+<p>換句話說，停戰本身就是奧地利造成的。兩邊都想用這段時間對付奧地利：拿破崙想嚇住它，聯軍想拉攏它。</p>
+<figure>
+ <figcaption><b>圖 2-1　1813 年 8 月的兵力</b>千人；奧地利是決定天平的那一塊</figcaption>
+ <div class="chart" data-chart='{&quot;type&quot;: &quot;hbar&quot;, &quot;max&quot;: 360, &quot;labelWidth&quot;: 230, &quot;rows&quot;: [{&quot;label&quot;: &quot;拿破崙在前線（8 月）&quot;, &quot;value&quot;: 300, &quot;color&quot;: &quot;ink3&quot;, &quot;text&quot;: &quot;約 30 萬&quot;}, {&quot;label&quot;: &quot;聯軍面對法軍的兵力（8 月）&quot;, &quot;value&quot;: 350, &quot;color&quot;: &quot;c1&quot;, &quot;text&quot;: &quot;約 35 萬&quot;}, {&quot;label&quot;: &quot;其中奧地利主力：波希米亞軍團&quot;, &quot;value&quot;: 200, &quot;color&quot;: &quot;c2&quot;, &quot;text&quot;: &quot;約 20 萬&quot;}, {&quot;label&quot;: &quot;拿破崙情報估計的奧軍總數&quot;, &quot;value&quot;: 100, &quot;color&quot;: &quot;ink3&quot;, &quot;text&quot;: &quot;10 萬&quot;}]}'></div>
+ <p class="note">資料：Fyffe（8 月停戰結束時的兵力與三路聯軍編制；拿破崙情報誤判奧軍總數為 10 萬，實際約為兩倍；聯軍另有約 30 萬在途或擔任守備；波希米亞軍團由施瓦岑貝格指揮）。</p>
+</figure>
+
+<h2><span class="n">二、他看到什麼</span>他要的不是打倒拿破崙，而是讓法俄都不能獨大</h2>
+<p>Fyffe 這樣概括他的目標：不是把拿破崙趕下王位，而是建立一個法國和俄國都不能完全主宰的歐洲體系。<span class="tag ext">外部</span>Rose 引用奧地利當時給大使的指示，說它要的不是偽裝成和約的休戰，像過去和拿破崙簽的每一份條約那樣，而是一個在主要國家之間建立均勢的和平。<span class="tag via">轉引</span></p>
+<p>他也看到另一件事：施泰因和普魯士愛國派要的，是一場推翻諸侯的民族革命。對多民族的奧地利來說，這比拿破崙更危險（序章第 2 題）。所以他要贏，但不能讓「德意志民族」贏。</p>
+
+<h2><span class="n">三、可選的路</span></h2>
+<div class="tw"><table class="t">
+<tr><th>選項</th><th>好處</th><th>代價</th><th>他的判斷</th></tr>
+<tr><td>繼續當法國盟友</td><td>拿破崙承諾歸還伊利里亞</td><td>拿破崙若勝，奧地利永遠是附庸；若敗，奧地利跟著陪葬</td><td>不選</td></tr>
+<tr><td>立刻加入俄普</td><td>站在可能的勝方</td><td>只是盟軍之一，戰後格局由沙皇和施泰因定</td><td>不選</td></tr>
+<tr><td>中立</td><td>不必流血</td><td>戰後兩邊都不欠奧地利</td><td>不選</td></tr>
+<tr><td>武裝調停，開條件</td><td>兩邊都得出價；條件由奧地利定</td><td>要擴軍（國家剛破產），也要承擔兩邊的猜疑</td><td><b>選了這條</b></td></tr>
+</table></div>
+
+<h2><span class="n">四、各方的利益與退路</span></h2>
+<div class="tw"><table class="t mx">
+<tr><th>人物</th><th>想要</th><th>害怕</th><th>談不成的退路</th><th>最後拿到</th></tr>
+<tr><td>拿破崙</td><td>保住帝國與德意志的控制權</td><td>國內認為他軟弱</td><td>再打；他相信奧軍只有 10 萬，而且岳父不會開戰</td><td class="got">戰敗，1814 年退位</td></tr>
+<tr><td>沙皇</td><td>解放者的榮耀；波蘭</td><td>春季兩敗證明沒有奧地利打不贏</td><td>和普魯士繼續硬打</td><td class="got">奧地利參戰；戰後拿到大部分波蘭（案例 03）</td></tr>
+<tr><td>普魯士</td><td>恢復 1806 年前的國土</td><td>再被拿破崙擊潰</td><td>幾乎沒有，完全綁在俄國身上</td><td class="got">戰後擴張</td></tr>
+<tr><td>英國</td><td>法國退出低地國；大陸均勢</td><td>大陸國家各自跟法國單獨媾和</td><td>繼續在海上打，花錢補助</td><td class="got">1814 年 3 月肖蒙條約（四強約定共同作戰到底、戰後繼續結盟，英國出資），四強同盟由此成形</td></tr>
+<tr><td>中等邦（巴伐利亞等）</td><td>保住拿破崙給的王冠與領土</td><td>被施泰因的計畫廢掉</td><td>跟著拿破崙沉</td><td class="got">奧地利保證主權</td></tr>
+</table></div>
+<p>英國的錢是這張表上沒寫出的力量：Rose 記載，英國在 6 月 14、15 日分別和俄普簽約，每年補助俄國 1,133,334 英鎊、普魯士減半，換取兩國維持 16 萬和 8 萬野戰兵力。<span class="tag via">轉引</span>聯軍有了錢，就有了等奧地利的本錢。</p>
+
+<h2><span class="n">五、他的判斷與出牌順序</span></h2>
+<ol class="steps">
+<li><b>春天：從盟友改口為「調停者」，同時擴軍。</b>Fyffe 寫道，他對拿破崙說，只要做出某些讓步，奧地利仍是朋友，而且這話並非不真誠；同時又讓聯軍相信奧地利在某些條件下會出手。<span class="tag ext">外部</span></li>
+<li><b>6 月 7 日：寫下奧地利調停的條件。</b>Rose 列出四個「不可讓步」的條件：解散華沙大公國、普魯士隨之重建、伊利里亞歸還奧地利、恢復漢薩城市（漢堡、呂貝克、不來梅等北德自由商港）；另有兩個奧地利會「極力堅持」的條件：解散萊茵邦聯、普魯士恢復到 1805 年規模。<span class="tag via">轉引</span><span class="tag warn">⚠️ 來源不一</span>Fyffe 記錄的賴興巴赫條件只有三項（華沙、伊利里亞、1810 年被併入法國的北德地區），並強調奧地利拒絕把更嚴苛的條件寫進調停案。</li>
+<li><b>6 月 17 日：在奧波奇納說服沙皇。</b>這是他「兩頭都贏」設計最清楚的一句話：
+<blockquote><p class="zh">沙皇問：「如果拿破崙接受你們的調停，我們怎麼辦？」梅特涅答：「他若拒絕，休戰就結束，您會在盟軍的行列裡看到我們。他若接受，談判也會確切證明拿破崙既不明智也不公正；結果是一樣的。」</p><p class="src"><q lang="en">"What will become of us," asked the Czar, "if Napoleon accepts your mediation?" To which the statesman replied: "If he refuses it, the truce will be at an end, and you will find us in the ranks of your allies. If he accepts it, the negotiations will prove to a certainty that Napoleon is neither wise nor just; and the issue will be the same."</q></p><cite>Rose, <i>The Life of Napoleon I</i>（1902） <span class="tag via">轉引</span></cite></blockquote></li>
+<li><b>6 月 26 日：德勒斯登馬科里尼宮，和拿破崙關門長談。</b>據梅特涅回憶，拿破崙先發火，說既然奧地利也要戰爭，那就給你們戰爭，會面的地點在維也納。梅特涅冷靜地提醒他，和平取決於他，他的權力必須回到合理的範圍，否則就會在接下來的鬥爭中垮台。他提到拿破崙的新兵都是少年，拿破崙回答，像他這樣的人不太在乎一百萬人的性命。離開前拿破崙問他，你們不會對我開戰吧？他答，陛下，您完了；來的時候有預感，走的時候確定了。<span class="tag via">轉引</span><span class="tag mem">事後自述</span></li>
+<li><b>6 月 27 日：賴興巴赫秘密條約。</b>奧地利承諾，若拿破崙在停戰結束前不接受條件，就加入俄普。Rose 補充，條約又加了一條法軍撤出所有波蘭與普魯士要塞，幾乎可以確定拿破崙會拒絕。<span class="tag via">轉引</span></li>
+<li><b>7–8 月：布拉格和會。</b>拿破崙派代表去，但沒有給他接受條件的權力。Fyffe 寫道，普魯士將領最怕的，反而是拿破崙接受條件。8 月 10 日午夜和會解散，奧地利參戰；三路聯軍中最大的波希米亞軍團約 20 萬人，由奧地利元帥施瓦岑貝格指揮。<span class="tag ext">外部</span></li>
+<li><b>9–10 月：先把戰後寫好。</b>9 月 9 日《特普利茨條約》，三國約定萊茵邦聯各國戰後「完全獨立」；接著和巴伐利亞簽《里德條約》，保證它的主權和領土（提洛等奧地利舊地除外），換它倒戈。<span class="tag ext">外部</span><span class="tag warn">⚠️</span>《里德條約》日期，Fyffe 記為 10 月 3 日，通行說法為 10 月 8 日。</li>
+<li><b>11 月 9 日：萊比錫大勝之後，仍向拿破崙提出和平條件。</b>只要他放棄萊茵河與阿爾卑斯山以外的征服地，就可以保有比利時、薩伏依和萊茵左岸。12 月 1 日撤回。<span class="tag ext">外部</span></li>
+</ol>
+
+<h2><span class="n">六、計畫失靈時</span>他最想要的結果，被拿破崙自己拿掉了</h2>
+<p>梅特涅的首選，是一個打了敗仗、但還夠強的拿破崙法國，在戰後牽制俄國。這個選項需要拿破崙接受條件。拿破崙沒有接受。原因不在條件太苛：Fyffe 寫道，奧地利要的範圍有多大，對拿破崙並不重要，因為他根本不打算讓步。</p>
+<p>Rose 記下拿破崙 1813 年 4 月對奧地利大使說的一段話，這才是拿破崙的真正限制：</p>
+<blockquote><p class="zh">如果我簽下一個不光彩的和約，那就是我的末日。我是一個新人；我必須更在意輿論，因為我需要它。</p><p class="src"><q lang="en">If I concluded a dishonourable peace, it would be my overthrow. I am a new man; I must pay the more heed to public opinion, because I stand in need of it.</q></p><cite>拿破崙對奧地利大使施瓦岑貝格，1813 年 4 月，轉引自 Rose <span class="tag via">轉引</span></cite></blockquote>
+<p>計畫失靈之後，他做了三件事：第一，馬上兌現承諾參戰，換到聯軍指揮權，讓戰爭的節奏由奧地利控制；第二，在戰爭中先用《特普利茨條約》《里德條約》鎖住戰後的德意志格局；第三，萊比錫之後仍提出和平條件（11 月 9 日），直到最後一刻都在嘗試保住一個能牽制俄國的法國。<span class="tag inf">推斷</span></p>
+
+<h2><span class="n">七、結果</span>奧地利從附庸變成主持人；拿破崙這個砝碼沒了</h2>
+<p>10 月 16–19 日萊比錫會戰，拿破崙約 17 萬人（另有約 1.5 萬在附近），聯軍第一天投入約 15 萬，之後陸續增援；拿破崙戰敗，退回萊茵河。1814 年 3 月 31 日聯軍進入巴黎，4 月拿破崙退位。<span class="tag ext">外部</span>1814 年 5 月 30 日第一次巴黎和約，法國保留 1792 年的疆界。</p>
+<div class="tw"><table class="t">
+<tr><th>他要的</th><th>結果</th><th>和預期比</th></tr>
+<tr><td>奧地利主導戰後安排</td><td>聯軍指揮權；戰後由梅特涅主持維也納會議</td><td class="res ok">符合</td></tr>
+<tr><td>德意志中等邦保持獨立，不推動民族統一</td><td>《特普利茨條約》《里德條約》；施泰因的計畫落空</td><td class="res ok">符合</td></tr>
+<tr><td>保留一個夠強的法國牽制俄國</td><td>拿破崙拒絕；波旁王朝復辟後的法國暫時無力，俄國聲望到頂</td><td class="res ng">不符合</td></tr>
+</table></div>
+
+<h2><span class="n">八、他事後怎麼說</span>和別人怎麼評</h2>
+<p>德勒斯登那段對話，最精彩的那句（陛下，您完了）只出自梅特涅自己的回憶錄。<span class="tag mem">事後自述</span>Fyffe 的評價則從另一個方向下刀：奧地利確實讓擊敗拿破崙成為可能，但它的加盟是用終結德意志民族統一的一切希望換來的。<span class="tag ext">外部</span>這句話在梅特涅眼裡是成就，在 Fyffe 眼裡是罪名，第二部會再回到這個分歧。</p>
+
+<h2><span class="n">九、剖析</span>決定結果的，是對手的國內處境</h2>
+<div class="verdict"><div class="ok"><b>成立：兩頭都贏的提案</b>第 5 題「對手的退路有多差」：沙皇春天打不贏，普魯士完全依賴俄國，所以兩國接受奧地利的條件；拿破崙接受，奧地利得到它要的和平；拒絕，奧地利以「和平努力失敗」參戰，並取得指揮權。</div><div class="ng"><b>失敗：他算錯了拿破崙的退路</b>他把拿破崙當成一個會算帳的君主。但拿破崙是「新人」：他的王位靠勝利撐著，一個「不光彩的和約」等於退位。對他來說，接受溫和條件的成本，比打輸更高。</div></div>
+<p><b>決定成敗的變數：對手是不是「正統」君主。</b>這正是梅特涅第 2 題的反面。一個世襲君主可以打輸一仗、簽一份吃虧的和約，王位還在；一個靠勝利取得權力的人不行。梅特涅一生維護正統原則，1813 年卻剛好栽在一個不受這條原則保護的對手身上。<span class="tag inf">推斷</span></p>
+<p><b>換一種做法會怎樣？</b>如果他把條件開得更低，拿破崙依然不會接受，因為問題不在價格。如果他更早參戰，奧地利就拿不到指揮權，也鎖不住戰後的德意志。他在這一年做對的，是把「出牌的時機」變成籌碼；他沒做到的，是讓一個不能後退的對手後退。</p>
+<p class="mirror"><b>中國鏡子・卞莊刺虎：</b>等兩虎相鬥、一死一傷再出手。<b>不成立之處：</b>卞莊子要兩隻虎都死；梅特涅要法國這隻虎受傷但活著，因為北邊還有一頭熊。</p>
+<div class="sources"><p><b>資料來源</b></p><p>Rose, <i>The Life of Napoleon I</i>, 1813 年各章（奧地利條件、奧波奇納會談、德勒斯登會談、賴興巴赫條約、英國補助、1813 年 4 月拿破崙對施瓦岑貝格的談話）；Fyffe, <i>A History of Modern Europe</i>, 1813 年各節（Napoleon and Austria、Treaty of Reichenbach、Congress of Prague、Armies of Napoleon and the Allies、German policy of Stein and of Austria、Battle of Leipzig、Frankfort）。</p></div>
+</section>
+
+<section class="case" id="case-03" data-nav="03 維也納：薩克森與波蘭（1814–1815）">
+<header class="case-head"><p class="kicker">梅特涅的判斷 · 案例 03 · 1814.09–1815.06</p>
+<h2 class="case-title">維也納：二對二的僵局，怎麼變成三對二</h2>
+<p class="lede">戰勝的四強在維也納分配歐洲。俄國要整個波蘭，普魯士要整個薩克森，兩國互相撐腰；奧地利和英國反對，卻拿不出能嚇住對方的兵。四個月後，三國簽下秘密同盟，俄普讓步。扭轉局面的槓桿不是梅特涅自己找到的，是戰敗國的代表遞過來的。</p>
+</header>
+<div class="question"><b>他面對的問題</b>俄國西進、普魯士南下，奧地利北邊和東邊同時被強鄰壓住。不能打仗的時候，怎麼讓兩個戰勝國收手？</div>
+<div class="cards">
+ <div class="co"><h4>維也納會議（1814–1815）</h4><p>擊敗拿破崙之後，各國在維也納決定戰後疆界與秩序的會議。實際決策由英、俄、奧、普四強（後加入法國）私下進行。</p></div>
+ <div class="co"><h4>薩克森王國</h4><p>德意志中部的王國，國王是拿破崙最後的盟友，萊比錫之後被俘，國土由聯軍占領。普魯士要整個吞下，當作讓出波蘭領土的補償。</p></div>
+ <div class="co"><h4>波蘭－薩克森問題</h4><p>俄國要整個華沙大公國（案例 02），普魯士要整個薩克森作為補償；兩國互相支持。卡利什條約承諾讓普魯士恢復到 1805 年的規模，爭議在於用哪一塊土地兌現。</p></div>
+ <div class="co"><h4>塔列朗</h4><p>經歷大革命、拿破崙、復辟三個政權都在位的法國外交官。1814 年代表戰敗的法國出席維也納會議。</p></div>
+</div>
+
+<h2><span class="n">一、當時的處境</span>一場用舞會掩蓋的分贓會議</h2>
+<p>會議 1814 年 9 月在維也納召開，梅特涅被公推為主席。Fyffe 記載，奧地利國家已經破產、有些地區人民生活困苦，政府卻有一段時間每天花約一萬英鎊招待各國賓客。<span class="tag ext">外部</span>當時在維也納的利涅親王對一位年輕訪客說：</p>
+<blockquote><p class="zh">會議不往目標前進，它在跳舞。這是一群王室組成的人潮。四面八方都在喊和平、正義、均勢、補償，最後這個詞是貝內文托親王（塔列朗）對外交詞彙的新貢獻。</p><p class="src"><q lang="en">the Congress does not march to its goal; it dances. It is a royal mob. From all sides there are cries of peace, justice, equilibrium, indemnity; the last word being the new contribution of the Prince de Bénévent to the diplomatic vocabulary.</q></p><cite>利涅親王語，德拉加德《維也納會議軼聞回憶》英譯本 <span class="tag via">轉引</span></cite></blockquote>
+<p>四強（奧、英、普、俄）原本打算先在內部決定所有領土問題，再交給法國和其他國家。Fyffe 的分析是：四強之間的分歧，已經大到「對抗法國」這個舊紐帶，比不上拉法國來對付彼此的誘惑。<span class="tag ext">外部</span></p>
+
+<h2><span class="n">二、他看到什麼</span>兩個要求，加起來是奧地利的災難</h2>
+<p>俄國拿下整個波蘭，邊界就推到奧地利的加利西亞旁，連克拉科夫要塞都落入沙皇手中；普魯士吞下整個薩克森，就直接壓在奧地利的波希米亞北邊。Fyffe 記載，梅特涅最在意的是克拉科夫不能落入沙皇手中；對薩克森，他不喜歡普魯士吞併，但只要普魯士在西德意志守在美因河以北，就不會認真反對。<span class="tag ext">外部</span></p>
+
+<h2><span class="n">三、可選的路</span></h2>
+<div class="tw"><table class="t">
+<tr><th>選項</th><th>好處</th><th>代價</th><th>他的判斷</th></tr>
+<tr><td>默認俄普要求</td><td>不必衝突</td><td>北、東兩面被強鄰壓住；均勢破產</td><td>不選</td></tr>
+<tr><td>拿薩克森換普魯士站隊</td><td>拆開俄普，三國一起在波蘭問題上擋沙皇</td><td>讓普魯士南下靠近波希米亞</td><td><b>第一個計畫</b></td></tr>
+<tr><td>拉戰敗的法國進來</td><td>二對二變成三對二</td><td>讓剛被打敗的國家重回大國俱樂部</td><td><b>第一個計畫失敗後</b></td></tr>
+<tr><td>開戰</td><td>—</td><td>奧地利打不起；英國陸軍還在北美</td><td>只能當威脅，不能真打</td></tr>
+</table></div>
+
+<h2><span class="n">四、各方的利益與退路</span></h2>
+<div class="tw"><table class="t mx">
+<tr><th>人物</th><th>想要</th><th>害怕</th><th>談不成的退路</th><th>最後拿到</th></tr>
+<tr><td>沙皇</td><td>整個華沙大公國，成立由他兼任國王的波蘭王國</td><td>戰勝之後被盟友聯手排擠</td><td>軍隊已占著波蘭，造成既成事實</td><td class="got">華沙大公國的大部分；克拉科夫成為自由市</td></tr>
+<tr><td>普魯士</td><td>整個薩克森</td><td>拿得比 1805 年還少</td><td>跟著沙皇；放話寧可一戰</td><td class="got">薩克森的一部分＋萊茵蘭、西發里亞，總面積與人口恢復到 1805 年水準</td></tr>
+<tr><td>英國（卡斯爾雷）</td><td>擋住俄國西進；低地國擋法國</td><td>俄國取代法國成為大陸霸主</td><td>手上沒有可用的陸軍</td><td class="got">大陸均勢</td></tr>
+<tr><td>法國（塔列朗）</td><td>從戰敗國回到大國俱樂部</td><td>被排除，任人宰割</td><td>沒有，只有一個原則</td><td class="got">四強會議的席位</td></tr>
+<tr><td>巴伐利亞等中等邦</td><td>保住主權，不被普魯士或德意志民族運動吞掉</td><td>普魯士壯大</td><td>跟著奧地利</td><td class="got">主權保住</td></tr>
+</table></div>
+
+<h2><span class="n">五、他的判斷與出牌順序</span></h2>
+<ol class="steps">
+<li><b>10 月：三國聯手擋沙皇。</b>奧、普、英在整個 10 月一起試圖說服沙皇放棄華沙。英國的算盤是讓普魯士拿薩克森、換它一起擋俄國；梅特涅對此沒有認真反對。<span class="tag ext">外部</span></li>
+<li><b>11 月初：計畫失敗。</b>普魯士國王完全屈服於沙皇，下令首相哈登堡撤回對俄國方案的反對。梅特涅在波蘭問題上被普魯士拋下。<span class="tag ext">外部</span></li>
+<li><b>同一時間：塔列朗遞來槓桿。</b>塔列朗早就預料普魯士撐不久，先寫信給路易十八取得授權；路易十八的答覆剛好在這時送到，塔列朗得以向梅特涅保證：若必須抵抗俄普，奧地利可以指望一支法國軍隊。<span class="tag ext">外部</span></li>
+<li><b>12 月 10 日：翻轉薩克森立場。</b>梅特涅寫信給哈登堡：既然普魯士選擇犧牲華沙，皇帝絕對禁止普魯士吞併超過五分之一的薩克森。卡斯爾雷對俄國的固執、普魯士國王的順從感到厭惡，轉而支持這個新計畫。<span class="tag ext">外部</span></li>
+<li><b>12 月：讓原則替利益穿上衣服。</b>塔列朗在給卡斯爾雷和梅特涅的照會中提出「正統原則」：二十年的戰爭是革命與既有權利之爭，要結束革命，正統原則必須無例外地勝利，「薩克森王國必須保存」。Fyffe 寫道，英國外交部把這份宣言說成一場「滑稽戲」，梅特涅也太熟悉原則的語言，不會當真；但對歐洲各方，這是最好的口號。<span class="tag ext">外部</span></li>
+<li><b>1815 年 1 月 3 日：秘密同盟。</b>在哈登堡魯莽地揚言開戰之後，法、英、奧三國簽下秘密條約，必要時共同出兵對抗俄普。作戰計畫擬好，兵力數目也定了；巴伐利亞已經武裝，皮埃蒙特、漢諾威甚至鄂圖曼都被列為未來的成員。<span class="tag ext">外部</span>英國能簽，是因為 1814 年 12 月 24 日英美《根特條約》結束了北美的戰爭，英國陸軍騰得出手。<span class="tag ext">外部</span></li>
+</ol>
+<div class="dg">
+<div class="toggle" role="group" aria-label="切換時間點"><button type="button" id="vc-a" aria-pressed="true">1814 年 11 月：二對二</button><button type="button" id="vc-b" aria-pressed="false">1815 年 1 月 3 日：三對二</button></div>
+<svg class="svgbox" viewBox="0 0 640 330" role="img" aria-label="維也納會議期間五強關係的變化">
+        <g id="vc-ga">
+          <line class="edge red" x1="320" y1="50" x2="500" y2="130"/>
+          <text class="elabel" x="452" y="70">俄要波蘭・普要薩克森</text>
+          <line class="edge blue" x1="140" y1="130" x2="440" y2="280"/>
+          <text class="elabel" x="270" y="186">英奧反對，但英國沒有兵</text>
+          <text class="note" x="120" y="322">法國：戰敗國，坐在門外</text>
+        </g>
+        <g id="vc-gb" style="opacity:0">
+          <line class="edge red" x1="320" y1="50" x2="500" y2="130"/>
+          <text class="elabel" x="452" y="70">俄普：只好讓步</text>
+          <line class="edge ac" x1="140" y1="130" x2="440" y2="280"/>
+          <line class="edge ac" x1="140" y1="130" x2="200" y2="280"/>
+          <line class="edge ac" x1="200" y1="280" x2="440" y2="280"/>
+          <text class="elabel" x="262" y="228">英・奧・法 秘密防禦條約</text>
+          <text class="note" x="120" y="322">根特條約讓英國騰出兵力</text>
+        </g>
+        <g class="node"><rect x="274" y="30" width="92" height="40" rx="4"/><text x="320" y="50">俄羅斯</text></g>
+        <g class="node"><rect x="454" y="110" width="92" height="40" rx="4"/><text x="500" y="130">普魯士</text></g>
+        <g class="node hot"><rect x="394" y="260" width="92" height="40" rx="4"/><text x="440" y="280">奧地利</text></g>
+        <g class="node dim" id="n-fr"><rect x="154" y="260" width="92" height="40" rx="4"/><text x="200" y="280">法國</text></g>
+        <g class="node"><rect x="94" y="110" width="92" height="40" rx="4"/><text x="140" y="130">英國</text></g>
+      </svg>
+<p class="note" id="vc-note">戰勝四強各說各話，戰敗的法國被排除在外。奧地利和英國擋不住俄普聯手，英國的陸軍還被綁在北美。</p>
+</div>
+<p>塔列朗第二天寫信給路易十八：</p>
+<blockquote><p class="zh">陛下，現在同盟已經瓦解，而且永遠瓦解了。法國不但不再孤立於歐洲，陛下已經有了一個五十年的談判也未必能給您的聯盟體系。</p><p class="src"><q lang="fr">Maintenant, Sire, la coalition est dissoute, et elle l'est pour toujours. Non seulement la France n'est plus isolée en Europe; mais Votre Majesté a déjà un système fédératif tel que cinquante ans de négociations ne semblaient pas pouvoir parvenir à le lui donner.</q></p><cite>塔列朗致路易十八，維也納，1815 年 1 月 4 日，《塔列朗回憶錄》第二卷 <span class="tag said">當時文件</span></cite></blockquote>
+
+<h2><span class="n">六、計畫失靈時</span>他沒有硬撐，他換了一張牌</h2>
+<p>10 月的計畫建立在一個假設上：普魯士首相哈登堡能代表普魯士。11 月初，普魯士國王當面被沙皇說服，這個假設就破了。梅特涅沒有再去拉普魯士，而是做了兩件事：一、把薩克森從「給普魯士的獎品」改成「不能給普魯士的底線」；二、接受塔列朗提供的法國兵力。<b>他換的不是盟友，是整盤棋的結構：從「拆開對手」改成「擴大自己這邊」。</b><span class="tag inf">推斷</span></p>
+
+<h2><span class="n">七、結果</span>每個人都拿到一部分，沒有人輸到想掀桌</h2>
+<p>秘密條約的消息在簽約後立刻傳到沙皇耳中，會議的氣氛轉向妥協。沙皇拿到華沙大公國的大部分，但同意克拉科夫成為獨立的共和國，並把但澤、托倫等地交給普魯士；薩克森國王復位，保有德勒斯登和大約一半國土，其餘歸普魯士；普魯士另得萊茵河左岸和西發里亞，面積和人口恢復到 1805 年的水準。<span class="tag ext">外部</span><span class="tag warn">⚠️</span>普魯士所得的薩克森比例，Fyffe 記為「大約一半」，其他史著多記為面積約五分之二到五分之三，各書計算基準不同。</p>
+<p>1815 年 3 月拿破崙從厄爾巴島逃回，列強宣布他為公敵；6 月 9 日簽署最終議定書；6 月 18 日滑鐵盧。</p>
+<div class="tw"><table class="t">
+<tr><th>他要的</th><th>結果</th><th>和預期比</th></tr>
+<tr><td>克拉科夫不落入沙皇手中</td><td>成為自由市</td><td class="res ok">符合</td></tr>
+<tr><td>普魯士不吞整個薩克森</td><td>薩克森保留約一半</td><td class="res ok">符合</td></tr>
+<tr><td>拆開俄普</td><td>沒拆開，但讓兩國讓步</td><td class="res mix">部分符合</td></tr>
+<tr><td>擋住俄國西進</td><td>俄國仍拿到波蘭大部分，邊界推進到中歐</td><td class="res ng">不符合</td></tr>
+</table></div>
+<div class="history-context" role="group" aria-label="維也納會議後普魯士的東西兩部分"><b>維也納會議後的德意志</b><p>普魯士在東部保有原有核心領地，在西部取得萊茵地區；兩部分之間隔著漢諾威、黑森等邦國。</p><small>這是文字示意，並非精確邊界地圖；依本書維也納會議資料整理。</small></div>
+
+<h2><span class="n">八、他事後怎麼說</span>以及這一局真正的設計者</h2>
+<p>梅特涅本人說明這一步理由的文字：來源未載，以下理由標推斷。值得注意的是 Fyffe 的判讀：這一局的設計者其實是塔列朗。他到維也納時就決定，要在波蘭或薩克森問題上把盟軍「一分為二」，讓法國和其中兩強站在一起。<span class="tag ext">外部</span>梅特涅是在自己的計畫失敗後，<b>接過了對手遞來的槓桿</b>。老手之間不是誰騙了誰，是每個人都在借別人的力：塔列朗借奧地利讓法國回到牌桌，梅特涅借法國的兵擋俄普，卡斯爾雷借兩人擋俄國。</p>
+
+<h2><span class="n">九、剖析</span>一個沒有開出的價碼：萊茵蘭</h2>
+<div class="verdict"><div class="ok"><b>成立</b>第 5 題「對手的退路有多差」：俄普的退路是開戰，但面對英奧法加上德意志中等邦，這條退路的成本突然變高。第 6 題「輸家會不會掀桌」：把法國請上桌，它就有東西可以失去。</div><div class="ng"><b>失敗（長期）</b>為了讓普魯士人口「恢復到 1805 年」，會議把萊茵蘭交給普魯士。Fyffe 寫道，這塊被當時視為薩克森「可憐替代品」的土地，實際上是價值大得多的禮物：它讓普魯士成為德意志對抗法國的屏障，也給了普魯士日後統一德國的條件。</div></div>
+<p><b>決定成敗的變數：英國有沒有兵。</b>根特條約晚三個月簽，三國同盟就只是一紙空話。梅特涅的設計需要時機配合，而這一次時機剛好站在他這邊。<span class="tag inf">推斷</span></p>
+<p><b>換一種做法會怎樣？</b>如果他堅持 10 月的計畫，繼續拉普魯士，普魯士國王不會背叛沙皇，僵局會拖到開戰邊緣，主動權落在俄國手上。他放棄拆開對手、改為擴大己方，是這一局最關鍵的一步。他沒有看到的代價在西邊：萊茵蘭讓普魯士在半個世紀後有能力拆掉他親手建立的德意志邦聯（見俾斯麥卷）。</p>
+<p class="mirror"><b>中國鏡子・赤壁前的孫劉聯盟：</b>孫權單獨擋不住曹操，需要剛打敗仗的劉備；諸葛亮過江遊說。<b>不成立之處：</b>赤壁真的打了一仗；維也納的三國同盟一槍未發，消息走漏，對手就讓步了。</p>
+<div class="sources"><p><b>資料來源</b></p><p>Fyffe, <i>A History of Modern Europe</i>, Congress of Vienna 各節（Talleyrand and the four Powers、Polish question、Saxon question、Theory of Legitimacy、Alliance against Russia and Prussia、Compromise）；《塔列朗回憶錄》第二卷（Project Gutenberg #28427），1815 年 1 月 4 日致路易十八信；德拉加德《維也納會議軼聞回憶》英譯本（#54061）。根特條約日期為通行史實。</p></div>
+</section>
+
+<section class="case" id="case-04" data-nav="04 德意志邦聯與卡爾斯巴德（1815–1820）">
+<header class="case-head"><p class="kicker">梅特涅的判斷 · 案例 04 · 1815–1820</p>
+<h2 class="case-title">德意志：設計一個做不了事的聯邦，再用它來管人</h2>
+<p class="lede">1815 年的德意志邦聯有 39 個成員、一個在法蘭克福開會的議會，卻幾乎沒有中央權力。四年後，同一個議會在幾個小時內通過了梅特涅起草的審查與調查法令。一個刻意做弱的制度，在需要的時候變成了一件強力的工具，也留下了一筆後來要付的帳。</p>
+</header>
+<div class="question"><b>他面對的問題</b>德意志人在 1813 年被號召「為民族而戰」，戰後開始要憲法、要統一。對一個多民族帝國來說，這股力量必須被管住；可是奧地利自己沒有權力管別國的內政。怎麼辦？</div>
+<div class="cards">
+ <div class="co"><h4>德意志邦聯</h4><p>1815 年 6 月 8 日《邦聯法》成立的德語邦國聯盟，議會設在法蘭克福，由各國政府派代表，奧地利主持。各成員國實際上仍各自獨立。</p></div>
+ <div class="co"><h4>大學生社團與瓦特堡節</h4><p>戰後德意志大學生組成的民族主義社團。1817 年在瓦特堡集會，燒毀被視為反動的書籍，各國政府開始警覺。</p></div>
+ <div class="co"><h4>科策布遇刺</h4><p>1819 年 3 月 23 日，保守派作家科策布被大學生桑德刺殺。梅特涅以此為由推動全德意志的鎮壓法令。</p></div>
+ <div class="co"><h4>卡爾斯巴德決議</h4><p>1819 年 8 月在卡爾斯巴德（今捷克卡羅維瓦利）由八國大臣議定、9 月 20 日經邦聯議會通過的一組法令：新聞許可、大學監督、中央調查委員會。</p></div>
+</div>
+
+<h2><span class="n">一、當時的處境</span>民族主義被戰爭喚醒，然後被要求回家</h2>
+<p>1813 年，俄軍統帥曾警告投靠拿破崙的德意志諸侯會失去王位；施泰因主張建立一個人人可以向它申訴、對抗本國暴政的中央權力。Fyffe 寫道，到奧地利提出調停和支持時，「一切都變了」。<span class="tag ext">外部</span>戰後的德意志有兩股力量：一股要統一與憲法（施泰因、大學生、普魯士愛國派），一股要保住各自的主權（巴伐利亞、符騰堡等中等邦）。</p>
+
+<h2><span class="n">二、他看到什麼</span>中等邦的恐懼，是他可以借用的力量</h2>
+<p>Fyffe 這樣描述梅特涅的系統：既不創新，也不回到過去，而是讓事情維持原樣。在奧地利本土這不難，因為事情本來就不會動；難的是邊界外面，那些本來不該進入這個世界的觀念。<span class="tag ext">外部</span></p>
+<p>他也看到一個可以利用的結構：中等邦國的國王最怕兩件事，一是被普魯士或德意志民族運動吞掉，二是被要求交出主權。只要邦聯「什麼都不能做」，中等邦就會支持它；只要把民族運動說成對所有王權的威脅，中等邦就會配合鎮壓。<span class="tag inf">推斷</span></p>
+
+<h2><span class="n">三、可選的路</span></h2>
+<div class="tw"><table class="t">
+<tr><th>選項</th><th>好處</th><th>代價</th><th>他的判斷</th></tr>
+<tr><td>恢復神聖羅馬帝國皇帝</td><td>奧地利名義上統領德意志</td><td>要承擔中央政府的責任；刺激民族期待</td><td>Fyffe 記載，法蘭茨一世在他建議下謝絕復辟帝號</td></tr>
+<tr><td>施泰因式的聯邦國家</td><td>德意志可以自衛</td><td>中央權力和憲政權利會被民族運動利用</td><td>不選</td></tr>
+<tr><td>鬆散的邦聯，由奧地利主持</td><td>各國保持主權、需要奧地利仲裁</td><td>無法真正防衛德意志</td><td><b>選了這條</b></td></tr>
+</table></div>
+
+<h2><span class="n">四、各方的利益與退路</span></h2>
+<div class="tw"><table class="t mx">
+<tr><th>人物</th><th>想要</th><th>害怕</th><th>談不成的退路</th><th>最後拿到</th></tr>
+<tr><td>普魯士國王</td><td>王權穩固；對臣民的憲法承諾可以拖</td><td>大學生與民族主義者</td><td>自己實行憲法（國王不願）</td><td class="got">鎮壓法令；憲法承諾不再提</td></tr>
+<tr><td>巴伐利亞、巴登、符騰堡</td><td>保住主權；不被普魯士或奧地利支配</td><td>民族統一運動；也怕奧普聯手</td><td>各自頒布憲法，以民意自保</td><td class="got">1818–1819 年各自立憲</td></tr>
+<tr><td>大學生與自由派</td><td>統一與憲法</td><td>被鎮壓</td><td>轉入地下</td><td class="got">一整個世代的審查</td></tr>
+<tr><td>梅特涅</td><td>用邦聯的名義管住德意志的民族運動</td><td>奧地利被當成干涉他國內政</td><td>只能管奧地利自己</td><td class="got">全德意志適用的審查與調查法令</td></tr>
+</table></div>
+
+<h2><span class="n">五、他的判斷與出牌順序</span></h2>
+<ol class="steps">
+<li><b>1815 年：把邦聯做弱。</b>《邦聯法》成立聯邦議會，禁止成員國結盟對抗共同利益，宣布各國應有憲法；但讓各國實際上獨立於邦聯，議會代表全由政府任命，也沒有任何條款強制憲政。<span class="tag ext">外部</span></li>
+<li><b>1819 年 3 月：科策布遇刺，他在羅馬接到消息。</b>不公開表態，先擬好鎮壓方案，發出召集各國大臣的邀請。<span class="tag ext">外部</span></li>
+<li><b>1819 年夏：先在特普利茨單獨見普魯士國王。</b>Fyffe 寫道，他要求普魯士接受的原則，已經先私下向國王建議過。普魯士代表此後在每一項鎮壓措施上都熱烈支持，小邦大臣公開反對已經沒有用。<span class="tag ext">外部</span></li>
+<li><b>8 月：卡爾斯巴德會議只花了一個月。</b>八國政府出席，Fyffe 的說法是，會議只不過登記了梅特涅早已形成的結論。他在這時寫道：
+<blockquote><p class="zh">靠上帝的幫助，我希望擊敗德意志的革命，就像我擊敗了那位世界的征服者。革命黨以為我離得很遠，因為我在五百里格之外。他們錯了；我一直在他們中間，現在我要出手了。</p><p class="src"><q lang="en">By the help of God, I hope to defeat the German Revolution, just as I vanquished the conqueror of the world. The revolutionists thought me far away, because I was five hundred leagues off. They deceived themselves; I have been in the midst of them, and now I am striking my blows.</q></p><cite>梅特涅書信，1819 年，轉引自 Fyffe <span class="tag via">轉引</span></cite></blockquote></li>
+<li><b>9 月 20 日：邦聯議會用幾個小時通過。</b>Fyffe 的對照是：這個議會三年來沒有制定過一條有用的法律，卻在幾個小時內批准了全部法令。內容包括：所有報刊須經許可方可出版，各國政府對境內出版品向整個邦聯負責；各大學派駐政府專員，免職的教授不得在其他邦任職；十五天內在美因茲成立特別委員會，可以調查、必要時逮捕任何德意志邦國的臣民。<span class="tag ext">外部</span></li>
+<li><b>1820 年 6 月：把臨時措施變成永久法。</b>《維也納最後議定書》規定，除四個自由市外，各邦最高權力只屬於君主一人，憲法最多只能約束君主在特定事項上與等級議會（按貴族、教士、市民等身份分別選出的傳統代表機構，不同於代表全體人民的議會）合作。<span class="tag ext">外部</span></li>
+</ol>
+
+<h2><span class="n">六、計畫失靈時</span>中等邦先一步立憲</h2>
+<p>他原本的設計，是讓各邦的代表機構只按省分或等級組成。可是巴伐利亞（1818 年 5 月）和巴登搶先頒布了憲法，下議院在某種程度上代表全體人民。Fyffe 解釋了原因：普魯士越聽梅特涅的，中等邦就越覺得威脅來自維也納而不是柏林，於是轉向民意自保。梅特涅認為這些憲法根本上是壞的、革命的，卻知道很難正面攻擊，只能先用議會宣言阻止其他邦國跟進。<span class="tag ext">外部</span>這是他的工具第一次反過來推了對手一把：<b>奧普聯手壓下來的力道，讓小邦去找人民當靠山。</b></p>
+
+<h2><span class="n">七、結果</span>一個世代的安靜</h2>
+<p>Fyffe 寫道，從此德意志僅存的自由在中等邦國；在普魯士，最開明的大臣洪堡辭職抗議，反動全面勝利。卡爾斯巴德會議在德意志人的記憶裡，理所當然地與一整個世代的自由被壓制連在一起。<span class="tag ext">外部</span></p>
+<div class="tw"><table class="t">
+<tr><th>他要的</th><th>結果</th><th>和預期比</th></tr>
+<tr><td>德意志不出現全國性的代議機構</td><td>做到，直到 1848 年</td><td class="res ok">符合</td></tr>
+<tr><td>大學與報刊受控</td><td>做到一個世代</td><td class="res ok">符合</td></tr>
+<tr><td>各邦不再立憲</td><td>巴伐利亞、巴登、符騰堡已立憲</td><td class="res ng">不符合</td></tr>
+<tr><td>邦聯成為奧地利主導的穩定架構</td><td>維持到 1866 年，被普魯士以戰爭拆解</td><td class="res mix">短期成、長期敗</td></tr>
+</table></div>
+
+<h2><span class="n">八、他事後怎麼說</span></h2>
+<p>他當時的書信（上引）把鎮壓德意志革命和擊敗拿破崙相提並論，顯示他把這兩件事看成同一場戰爭。<span class="tag said">當時書信</span></p>
+<p>他事後對卡爾斯巴德的檢討：來源未載。行為上的線索是，十三年後南德再起風潮，他用同一套工具再做一次（1832 年議會法令、1833 年法蘭克福中央委員會，案例 06），內容幾乎沒有修改。他把 1819 年當成一次成功，而不是一次需要檢討的代價。<span class="tag inf">推斷</span></p>
+
+<h2><span class="n">九、剖析</span>把邦聯做弱，讓各邦只能找奧地利</h2>
+<div class="verdict"><div class="ok"><b>成立</b>第 2 題「會不會動搖正統」與第 3 題「誰能替奧地利出力」：他沒有權力管別國內政，就借邦聯議會的名義；他沒有能力壓普魯士，就先私下說服普魯士國王。邦聯平時弱到什麼都做不了，所以中等邦願意留在裡面；一有危機，就能拿來通過全體適用的法令。</div><div class="ng"><b>失敗</b>壓力沒有消失，只是換了地方。普魯士越依附奧地利，南德越走向憲政；民族主義轉入地下，等到 1848 年一起爆發（案例 06）。邦聯沒有能力防衛德意志，也就沒有能力抵抗後來的普魯士。</div></div>
+<p><b>決定成敗的變數：普魯士站在哪邊。</b>只要普魯士跟著奧地利，邦聯就是奧地利的工具；普魯士一旦有自己的路線，這個鬆散的架構就沒有任何力量阻止它。梅特涅在 1819 年把普魯士綁在身邊，卻沒有讓這種依附成為制度。<span class="tag inf">推斷</span></p>
+<p><b>換一種做法會怎樣？</b>如果他當時接受一個有限的全德代議機構，由奧地利主導，民族運動可能會有一個合法的出口，而不是只能走向革命。代價是承認「民族」可以成為政治單位，這正是他不能承認的東西（序章第 2 題）。他的選擇在他的模型裡是對的，問題在模型本身。</p>
+<p class="mirror"><b>中國鏡子・春秋霸主會盟：</b>周天子名義上是共主，實際上由霸主借天子的名義召集諸侯會盟、號令天下。<b>不成立之處：</b>春秋的霸主和共主是兩個人；梅特涅同時扮演兩者，奧地利主持邦聯（共主），也由他召集會議、起草法令（霸主），而邦聯是他刻意設計成沒有力量的。</p>
+<div class="sources"><p><b>資料來源</b></p><p>Fyffe, <i>A History of Modern Europe</i>：German Federation、Metternich's policy in Germany、Murder of Kotzebue、Action of Metternich、Conference of Carlsbad、Supplementary Act of Vienna、The reaction in Prussia 各節。</p></div>
+</section>
+
+<section class="case" id="case-05" data-nav="05 會議體系：特拉保到希臘（1815–1827）">
+<header class="case-head"><p class="kicker">梅特涅的判斷 · 案例 05 · 1815–1827</p>
+<h2 class="case-title">借沙皇的威望，做奧地利的事</h2>
+<p class="lede">奧地利養不起一支「歐洲警察」。俄國養得起，而沙皇想當歐洲的守護者。從 1820 年到 1825 年，梅特涅讓沙皇的威望替奧地利鎮壓義大利的革命，又讓沙皇忍住不去救同為東正教徒的希臘人。他拿來交換的，是沙皇最想要的角色；這筆交易在 1825 年隨著沙皇去世而失效。</p>
+</header>
+<div class="question"><b>他面對的問題</b>1820 年拿坡里發生革命，奧地利在義大利的勢力受到威脅。奧地利要出兵，但不能被看成擴張；沙皇當時還同情憲政，可能反過來支持拿坡里。怎麼讓沙皇站到奧地利這邊？</div>
+<div class="cards">
+ <div class="co"><h4>神聖同盟（1815.09）</h4><p>沙皇亞歷山大一世起草的宣言，要各國君主以基督教精神治國、互為兄弟。英國沒有簽，教宗和蘇丹沒被邀請。</p></div>
+ <div class="co"><h4>四國同盟（1815.11）</h4><p>英、俄、奧、普在第二次巴黎和約同日簽的條約，最後一條約定四強定期開會，商討共同利益與歐洲和平。這是「會議體系」的法律基礎。</p></div>
+ <div class="co"><h4>卡波季斯特里亞斯</h4><p>出身希臘的俄國外交大臣，傾向自由派，主張以和平方式處理拿坡里，同情希臘獨立。梅特涅在俄國宮廷的主要對手，後來成為希臘第一任國家元首。</p></div>
+ <div class="co"><h4>希臘獨立戰爭（1821–1830）</h4><p>希臘人反抗鄂圖曼帝國的戰爭。1821 年鄂圖曼在復活節處死君士坦丁堡的東正教牧首，俄國輿論要求出兵。</p></div>
+</div>
+
+<h2><span class="n">一、當時的處境</span>一份沒人當真的宣言，和一條約定開會的條款</h2>
+<p>神聖同盟的條文出自沙皇本人。Fyffe 記下各方的反應：普魯士國王認真簽了；奧地利皇帝說，如果這份文件講的是宗教，他要交給告解神父，如果講的是國家機密，就交給梅特涅；梅特涅的意見是：</p>
+<blockquote><p class="zh">這是一堆空話。</p><p class="src"><q lang="en">It is verbiage.</q></p><cite>梅特涅語，轉引自 Fyffe <span class="tag via">轉引</span></cite></blockquote>
+<p>英國外相卡斯爾雷寫信給首相：事實是，沙皇的頭腦並不完全健全。<span class="tag via">轉引</span>Fyffe 特別強調，常見的「神聖同盟是君主聯合鎮壓自由派的基礎」這個說法是錯的：1818 年以前沒有這種聯合，而且起草它的沙皇當時是自由派的朋友。真正的法律基礎是四國同盟的最後一條：定期開會。<span class="tag ext">外部</span></p>
+<p>梅特涅手上還有一張外人看不到的牌。Fyffe 在序言中指出，奧地利 1815 年與拿坡里簽有秘密條約，取得阻止拿坡里偏離專制政體的法律權利，而且英國政府知情並默許。<span class="tag ext">外部</span></p>
+
+<h2><span class="n">二、他看到什麼</span>沙皇想要的是一個角色</h2>
+<p>沙皇 1818 年就提議，列強應宣布任何國家反抗權威都是破壞歐洲和平，盟國有權以武力鎮壓；因英國反對，一直沒有成為國際原則。<span class="tag ext">外部</span>梅特涅看到的是：沙皇要的是「歐洲集體干預」這個原則和守護者的角色，奧地利要的是在義大利的實際控制。兩者可以交換。<span class="tag inf">推斷</span></p>
+
+<h2><span class="n">三、可選的路</span></h2>
+<div class="tw"><table class="t">
+<tr><th>選項</th><th>好處</th><th>代價</th><th>他的判斷</th></tr>
+<tr><td>立刻單獨出兵拿坡里</td><td>最快</td><td>被看成擴張；沙皇可能反對</td><td>Fyffe：他本想如此，但不能無視沙皇</td></tr>
+<tr><td>接受沙皇的折衷：國王主動給明智而自由的制度</td><td>英法可能回來</td><td>拿坡里國王擺脫對奧地利的秘密義務</td><td>他要阻止的正是這個</td></tr>
+<tr><td>召開會議，用集體原則包裝奧地利出兵</td><td>名義是歐洲的，行動是奧地利的</td><td>英法不會簽</td><td><b>選了這條</b></td></tr>
+</table></div>
+
+<h2><span class="n">四、各方的利益與退路</span></h2>
+<div class="tw"><table class="t mx">
+<tr><th>人物</th><th>想要</th><th>害怕</th><th>談不成的退路</th><th>最後拿到</th></tr>
+<tr><td>沙皇</td><td>集體干預原則；守護者的角色</td><td>革命（他自己的禁衛軍剛譁變）</td><td>單獨行動，跟奧英翻臉</td><td class="got">三強正式承認他 1818 年的原則</td></tr>
+<tr><td>卡波季斯特里亞斯</td><td>不讓奧地利以武力在拿坡里恢復專制</td><td>失去沙皇的信任</td><td>退出政壇</td><td class="got">1822 年 8 月辭職</td></tr>
+<tr><td>英國</td><td>不被綁上專制君主的戰車</td><td>為別國內政出兵的先例</td><td>只派觀察員</td><td class="got">抗議；1822 年後退出</td></tr>
+<tr><td>拿坡里國王斐迪南</td><td>保住王位</td><td>被迫實行憲法</td><td>當立憲君主</td><td class="got">奧軍替他恢復專制</td></tr>
+<tr><td>梅特涅</td><td>以歐洲之名在義大利出兵</td><td>被看成擴張；俄國單獨行動</td><td>單獨出兵</td><td class="got">列強授權的干預</td></tr>
+</table></div>
+
+<h2><span class="n">五、他的判斷與出牌順序</span></h2>
+<ol class="steps">
+<li><b>1820 年 10 月，特拉保（今捷克奧帕瓦，當時屬奧地利西里西亞）。</b>英國只派觀察員，法國代表內部分裂、無足輕重，會議實際上是三個東方君主和他們的大臣。普魯士已沒有獨立的外交政策，梅特涅只要拿下沙皇。<span class="tag ext">外部</span></li>
+<li><b>先拆掉沙皇身邊的對手。</b>Fyffe 寫道：「據說」他在一次私下談話中，借聖彼得堡剛發生的兵變觸動了沙皇最深的恐懼，一次就削弱了卡波季斯特里亞斯的影響力。<span class="tag via">轉引</span><span class="tag warn">⚠️ 史家以「據說」記載</span></li>
+<li><b>再給沙皇他要的東西。</b>奧普兩國正式接受沙皇 1818 年提出的集體干預原則；作為回報，沙皇讓梅特涅決定拿坡里干預的方式。<span class="tag ext">外部</span></li>
+<li><b>12 月 8 日，特拉保通函。</b>三國向歐洲各國宣告聯合干預的原則；英國抗議。<span class="tag ext">外部</span></li>
+<li><b>1821 年，萊巴赫（今斯洛維尼亞盧比安納，當時屬奧地利）。</b>邀請拿坡里國王本人到會，經由他向拿坡里人民發出要求放棄憲法、否則出兵的通告。奧軍隨即進入拿坡里恢復專制；同年皮埃蒙特的起事也告失敗。<span class="tag ext">外部</span></li>
+<li><b>1821 年起，希臘。</b>他把俄國對鄂圖曼的俄國自己的不滿和「希臘獨立」分開處理：前者請歐洲出面，讓鄂圖曼盡快滿足沙皇；後者不碰。這樣沙皇可以不失面子地讓希臘人自生自滅。<span class="tag ext">外部</span></li>
+</ol>
+<figure>
+ <figcaption><b>圖 5-1　穩定飛輪</b>每轉一圈，奧地利就更安全；外圈紅字是飛輪生鏽的地方</figcaption>
+ <div class="dg"><svg class="svgbox" viewBox="0 0 720 420" role="img" aria-label="梅特涅會議體系的穩定循環，以及它在 1822、1830 年後失靈的節點"><defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="arrowhead" d="M0,0L10,5L0,10z"/></marker></defs><path class="edge" d="M421.0,68.0 A150,150 0 0 1 471.5,104.6" marker-end="url(#ah)"/><path class="edge" d="M509.2,220.7 A150,150 0 0 1 489.9,280.0" marker-end="url(#ah)"/><path class="edge" d="M391.2,351.7 A150,150 0 0 1 328.8,351.7" marker-end="url(#ah)"/><path class="edge" d="M230.1,280.0 A150,150 0 0 1 210.8,220.7" marker-end="url(#ah)"/><path class="edge" d="M248.5,104.6 A150,150 0 0 1 299.0,68.0" marker-end="url(#ah)"/><g class="node hot"><rect x="304.0" y="36.0" width="112" height="38" rx="4"/><text x="360.0" y="55.0">合法性</text></g><text class="note" x="360.0" y="27.0" text-anchor="middle">王朝正統，誰都不能推翻</text><g class="node"><rect x="446.7" y="139.6" width="112" height="38" rx="4"/><text x="502.7" y="158.6">定期開會</text></g><text class="note" x="502.7" y="194.6" text-anchor="middle">列強坐下來決定怎麼處理</text><g class="node"><rect x="392.2" y="307.4" width="112" height="38" rx="4"/><text x="448.2" y="326.4">聯合出兵</text></g><text class="note" x="448.2" y="362.4" text-anchor="middle">以大家的名義鎮壓革命</text><g class="node"><rect x="215.8" y="307.4" width="112" height="38" rx="4"/><text x="271.8" y="326.4">革命壓下</text></g><text class="note" x="271.8" y="362.4" text-anchor="middle">短期恢復平靜</text><g class="node"><rect x="161.3" y="139.6" width="112" height="38" rx="4"/><text x="217.3" y="158.6">王朝靠攏</text></g><text class="note" x="217.3" y="194.6" text-anchor="middle">各國君主更依賴奧地利</text><text x="360" y="199" text-anchor="middle" style="font-family:var(--f-display);font-weight:900;font-size:17px;fill:var(--ink)">奧地利的安全</text><text x="360" y="223" text-anchor="middle" style="font-size:13px;fill:var(--muted)">＝ 歐洲的秩序</text><text x="548" y="262" text-anchor="start" style="font-size:12.5px;font-weight:700;fill:var(--iron)">✕ 1822 英國退出</text><text x="360" y="410" text-anchor="middle" style="font-size:12.5px;font-weight:700;fill:var(--iron)">✕ 1830 法國七月革命・比利時獨立</text><text x="40" y="96" text-anchor="start" style="font-size:12.5px;font-weight:700;fill:var(--iron)">✕ 1820s 希臘獨立：列強幫叛軍</text></svg></div>
+</figure>
+
+<h2><span class="n">六、計畫失靈時</span>換了一個英國外相，又換了一個沙皇</h2>
+<p>希臘問題撐了四年。Fyffe 寫道，卡波季斯特里亞斯看出沙皇不會脫離自己一手建立的君主聯盟，1822 年 8 月主動辭職，奧地利內閣響起勝利的號角。<span class="tag ext">外部</span>同年 8 月英國外相卡斯爾雷自殺，繼任的坎寧不願讓英國替大陸專制君主背書；10 月維羅納會議沒有對西班牙發表聯合宣言，法國隨後單獨出兵西班牙。1825 年 12 月 1 日沙皇亞歷山大去世，繼位的尼古拉一世更在乎俄國在巴爾幹的利益；1827 年 10 月 20 日，英、法、俄聯合艦隊在納瓦里諾擊潰土埃艦隊。<span class="tag ext">外部</span></p>
+<p>這一次，他沒有找到能替代的槓桿。整套安排靠的是兩個人：一個願意配合的英國外相，一個怕革命勝過愛東正教的沙皇。兩個人一走，飛輪就停了。<span class="tag inf">推斷</span></p>
+
+<h2><span class="n">七、結果</span></h2>
+<div class="tw"><table class="t">
+<tr><th>他要的</th><th>結果</th><th>和預期比</th></tr>
+<tr><td>以歐洲之名在義大利恢復專制</td><td>拿坡里、皮埃蒙特 1821 年恢復舊制</td><td class="res ok">符合</td></tr>
+<tr><td>集體干預成為歐洲原則</td><td>只有東方三國承認；英國退出</td><td class="res mix">部分符合</td></tr>
+<tr><td>希臘問題不動搖現狀</td><td>撐到 1825 年；1830 年希臘獨立</td><td class="res mix">短期成、長期敗</td></tr>
+</table></div>
+
+<h2><span class="n">八、他事後怎麼說</span>以及一位敵對史家怎麼說</h2>
+<p>他本人對希臘政策的檢討：來源未載。行為上的線索是，沙皇換人之後他不再依賴會議，1833 年改以三國君主直接會晤的方式重建東方同盟（明興格雷茨，案例 06）：從說服一位沙皇，改成綁住三位君主共同的利益。<span class="tag inf">推斷</span></p>
+<p>Fyffe 對他的希臘政策下了重話：說梅特涅對希臘無動於衷「並不正確」，他其實痛恨希臘的事業，因為它刺激了德意志的自由派運動；在他空洞而迂腐的人類行為哲學裡，每一種民族抱負都是放肆。<span class="tag ext">外部・史家評價</span>這是十九世紀英國自由派的評價，代表的是 Fyffe 的立場；同一段裡，Fyffe 對英國的卡斯爾雷就寬容得多，說他心裡沒有希臘，是因為歐洲更大的利益佔滿了他。讀者可以看到，同樣的政策，史家對兩個人給了不同的動機。<span class="tag inf">推斷</span></p>
+
+<h2><span class="n">九、剖析</span>借沙皇的威望，做奧地利的事</h2>
+<div class="verdict"><div class="ok"><b>成立</b>第 3 題「誰能替奧地利出力」：他不跟沙皇爭論原則，而是把沙皇要的原則給他，換到行動的主導權。拿坡里的國王則是被請來「請求」出兵的那個人，讓干預有正統的外衣（第 2 題）。</div><div class="ng"><b>失敗</b>名義是沙皇的，所以沙皇一死，名義就跟著走了。英國從頭到尾不承認這套原則，背後是英國國會與輿論（主題二），換一位外相只是讓分歧公開。他借來的力，都不在他手上。</div></div>
+<p><b>決定成敗的變數：沙皇對革命的恐懼，是否大於他對東正教和巴爾幹的利益。</b>1820 年禁衛軍兵變之後，恐懼佔上風；1825 年換了沙皇，利益佔上風。梅特涅的槓桿，建立在一個他無法控制的人心比例上。<span class="tag inf">推斷</span></p>
+<p><b>換一種做法會怎樣？</b>如果他在希臘問題上提早和英國找出一個有限的解決方案（例如讓希臘在鄂圖曼之下自治），也許能避免 1827 年英法俄三國越過奧地利聯手出兵。代價是承認「民族」可以從帝國裡分出去，而這對奧地利是最危險的先例。</p>
+<p class="mirror"><b>中國鏡子・狐假虎威：</b>狐狸借老虎的威風。<b>不成立之處：</b>故事裡的老虎被蒙在鼓裡；沙皇不是，他得到了自己想要的原則和角色。</p>
+<div class="sources"><p><b>資料來源</b></p><p>Fyffe, <i>A History of Modern Europe</i>：Treaty of Holy Alliance、Treaty between the Four Powers、序言（1815 年奧地利與拿坡里秘密條約）、Conference at Troppau、Contest between Metternich and Capodistrias、Circular of Troppau、Conference of Laibach、Metternich and the Greeks、Alexander adheres to policy of peace、Death of Castlereagh、Congress of Verona、Death of the Czar、Battle of Navarino 各節。</p></div>
+</section>
+
+<section class="case" id="case-06" data-nav="06 守成、不作為與崩潰（1830–1848）">
+<header class="case-head"><p class="kicker">梅特涅的判斷 · 案例 06 · 1830–1848</p>
+<h2 class="case-title">守成：模型還在運轉，世界已經換了題目</h2>
+<p class="lede">1830 年，巴黎再次革命，正是 1820 年特拉保原則要出兵處理的那種情況。梅特涅沒有出兵法國，卻在半年內出兵義大利，而且算準了法國不會開戰。這是他最後一次漂亮的計算。十八年後，維也納的學生與市民把他趕下台，他連夜逃出首都。同一個人、同一套工具，對外仍然有效，對內卻一路失效。</p>
+</header>
+<div class="question"><b>他面對的問題</b>前半段：法國換了一個革命產生的國王，革命黨在義大利、波蘭、比利時、德意志同時起事，奧地利要在哪裡用力、在哪裡忍？後半段：外面安靜了，帝國內部的不滿卻在累積，維也納要不要改？</div>
+<div class="cards">
+ <div class="co"><h4>七月革命與路易腓力</h4><p>1830 年 7 月巴黎起事，波旁王朝的查理十世出走，奧爾良家族的路易腓力登基，稱「法國人的國王」。這是 1815 年秩序第一次在大國本土被推翻。</p></div>
+ <div class="co"><h4>教皇國</h4><p>教皇以君主身份統治的義大利中部國家，首都羅馬，北至波隆那。1831 年起義的中心。</p></div>
+ <div class="co"><h4>不干預原則</h4><p>七月王朝對外宣稱的原則：法國不干涉鄰國內政，也要求別國不得干涉法國邊境附近的地區。它正好和梅特涅 1820 年的干預原則相反。</p></div>
+ <div class="co"><h4>明興格雷茨會晤</h4><p>1833 年秋，俄奧兩國君主在波希米亞的明興格雷茨會面，再與普魯士協調，議定遇到「秩序破壞者」時共同干預的原則。希臘戰爭時裂開的東方三國同盟由此重新黏合。</p></div>
+ <div class="co"><h4>關稅同盟（Zollverein）</h4><p>普魯士從 1828 年起和鄰近德意志邦國逐一簽訂的關稅條約，到 1830 年代中期涵蓋奧地利以外的大半個德意志。名義上是經濟，實際上把各邦的利益綁到柏林。奧地利不在其中。</p></div>
+ <div class="co"><h4>斐迪南一世與國務會議</h4><p>1835 年法蘭茨一世去世，長子斐迪南一世繼位。新皇帝無法親自理政，國事由大公與重臣組成的國務會議代行。梅特涅留任，但多了一個對手：主管內政與財政的柯洛弗拉特伯爵。</p></div>
+ <div class="co"><h4>三月革命</h4><p>1848 年 2 月巴黎再次革命，消息在 3 月初傳到中歐。3 月 13 日維也納起事，當晚梅特涅辭職，次日夜裡出逃。</p></div>
+</div>
+
+<h2><span class="n">一、當時的處境</span>原則和實力，第一次不能同時兌現</h2>
+<p>1830 年的這波革命，範圍比 1820 年大得多。Fyffe 的比較是：1789 年的大革命沒有在法國以外引起大規模起事；1830 年查理十世被逐之後，義大利、波蘭、比利時出現民族起義，北德幾個小邦爭取憲政；到 1848 年，整個中歐一起震動。<span class="tag ext">外部</span></p>
+<p>照 1820 年特拉保會議的原則，一個國家的政府被革命推翻，其他大國有權出兵恢復秩序。可是這一次被推翻的是法國，歐洲第二強國（序章圖 P-1）。奧地利的軍費在 1830 年只有法國的三分之一多一點；兵員雖然更多，錢卻養不起一場對法戰爭。<span class="tag ext">外部</span>俄國在 1830 年 11 月起被波蘭起義拖住，直到 1831 年 9 月才攻下華沙。<span class="tag ext">外部</span>原則還寫在紙上，執行原則的實力已經不在同一個地方。</p>
+<figure>
+ <figcaption><b>圖 6-1　奧地利軍費占法國軍費的比例，1817–1848</b>同年度兩國軍費相除，%。1821 年出兵拿坡里時接近法國；1840 年後停在三成，主因是法國擴軍，奧地利沒有跟上</figcaption>
+ <div class="chart" data-chart='{&quot;type&quot;: &quot;line&quot;, &quot;x&quot;: [1816, 1817, 1818, 1819, 1820, 1821, 1822, 1823, 1824, 1825, 1826, 1827, 1828, 1829, 1830, 1831, 1832, 1833, 1834, 1835, 1836, 1837, 1838, 1839, 1840, 1841, 1842, 1843, 1844, 1845, 1846, 1847, 1848], &quot;height&quot;: 260, &quot;y&quot;: {&quot;min&quot;: 0, &quot;max&quot;: 100, &quot;step&quot;: 25, &quot;fmt&quot;: &quot;%&quot;}, &quot;series&quot;: [{&quot;name&quot;: &quot;奧地利軍費 ÷ 法國軍費&quot;, &quot;color&quot;: &quot;c2&quot;, &quot;values&quot;: [null, 76.9, 74.0, 56.7, 65.6, 93.3, 72.6, 45.2, 52.5, 47.9, 43.7, 47.2, 40.9, 47.3, 36.2, 42.0, 45.7, 48.4, 55.7, 57.7, 50.4, 44.1, 44.5, 43.3, 30.3, 29.1, 26.7, 29.7, 30.4, 29.6, 30.4, 30.4, 31.8]}], &quot;marks&quot;: [{&quot;x&quot;: 1821, &quot;label&quot;: &quot;1821 出兵拿坡里&quot;}, {&quot;x&quot;: 1835, &quot;label&quot;: &quot;1835 新皇即位&quot;}, {&quot;x&quot;: 1840, &quot;label&quot;: &quot;1840 起停在三成&quot;}]}'></div>
+ <p class="note">資料：Correlates of War，National Material Capabilities v6.0（軍費以當年千英鎊計）。比例由本書計算。1816 年奧地利軍費缺值。絕對金額：1835 年奧地利 683 萬英鎊、法國 1,182 萬；1840 年奧地利 557 萬、法國 1,841 萬。兵員則互有高低：1830 年、1838–1839 年奧地利多於法國，1831–1833、1835–1837 年法國較多（序章圖 P-3）。</p>
+</figure>
+
+<h2><span class="n">二、他看到什麼</span>法國太遠太大，義大利是自己的家門口</h2>
+<p>Fyffe 的判斷是：在任何一場歐洲動盪裡，奧地利的危險在義大利，而不在東方。加利西亞的魯塞尼亞農民和波蘭貴族沒有共同語言，奧地利治下的波蘭領土並未真正受到威脅，所以維也納對波蘭起義保持「警覺的中立」，力氣都留給義大利。<span class="tag ext">外部</span></p>
+<p>他對法國看得更細。Fyffe 寫道，梅特涅知道路易腓力怕什麼：一是被說成和波拿巴家族同路（拿破崙的兩個姪子就在義大利起義軍裡），二是奧地利手上還有拿破崙的兒子萊希施塔特公爵，在維也納長大，必要時可以放回法國，路易腓力的王位會像 1814 年的路易十八一樣倒下。Fyffe 的評語是：哪裡有弱點，梅特涅都很快看出來，並且加以利用。<span class="tag ext">外部</span>這是序章第 5 題「對手的退路有多差」的標準用法：路易腓力真正的退路是保住王位，不是開戰。</p>
+
+<h2><span class="n">三、可選的路</span>三個戰場，三種答案</h2>
+<div class="tw"><table class="t">
+<tr><th>戰場</th><th>選項</th><th>好處</th><th>代價</th><th>他的判斷</th></tr>
+<tr><td rowspan="2">法國（1830 年 8 月）</td><td>照特拉保原則干預</td><td>原則一致</td><td>對歐洲第二強國開戰；俄國分身乏術；英國不會參加</td><td>不選</td></tr>
+<tr><td>承認路易腓力</td><td>避免大戰；路易腓力為了保王位會比任何共和政府更想和平</td><td>原則出現例外</td><td><b>選了這條</b></td></tr>
+<tr><td rowspan="3">教皇國（1831 年 2–3 月）</td><td>接受法國的不干預原則</td><td>不和法國衝突</td><td>起義從教皇國擴散到奧屬倫巴底、威尼西亞</td><td>不選</td></tr>
+<tr><td>只出兵帕爾馬、摩德納</td><td>法國表示可以容忍</td><td>起義的中心在教皇國</td><td>不夠</td></tr>
+<tr><td>出兵教皇國</td><td>從源頭撲滅</td><td>法國聲稱「可能開戰」</td><td><b>選了這條</b></td></tr>
+<tr><td rowspan="2">帝國內部（1835–1848）</td><td>改革：土地、出版、各族的地方自治</td><td>把不滿導入合法管道</td><td>承認民族與憲政是政治單位，等於否定帝國的組成原則</td><td>不選</td></tr>
+<tr><td>維持警察與審查，等問題自己過去</td><td>短期安靜</td><td>不滿轉入地下，一起爆發</td><td><b>實際上選了這條</b>（不作為也是一個決定）</td></tr>
+</table></div>
+
+<h2><span class="n">四、各方的利益與退路</span>1831 年的教皇國賭局</h2>
+<div class="tw"><table class="t mx">
+<tr><th>人物</th><th>想要</th><th>害怕</th><th>談不成的退路</th><th>最後拿到</th></tr>
+<tr><td>路易腓力</td><td>保住新王位；被歐洲王室承認</td><td>對整個歐洲大陸開戰；波拿巴派借勢</td><td>開戰，但只能靠 1793 年式的革命動員，輸一次就失去王位</td><td class="got">和平；藉機換掉主戰的首相</td></tr>
+<tr><td>拉菲特（法國首相，主戰派）</td><td>支持義大利革命</td><td>被國王架空</td><td>辭職</td><td class="got">1831 年 3 月去職</td></tr>
+<tr><td>卡西米爾·佩里埃（繼任首相）</td><td>法國的國際信用；不讓奧地利獨占義大利</td><td>被革命派綁架；也怕對奧示弱</td><td>出兵義大利</td><td class="got">奧軍限期撤出；列強聯名勸教皇改革；1832 年占領安科納</td></tr>
+<tr><td>教皇格列高利十六世</td><td>恢復世俗統治</td><td>教皇國被推翻</td><td>沒有自己的兵力</td><td class="got">奧軍兩度平亂；承諾的改革一項也沒做</td></tr>
+<tr><td>沙皇尼古拉一世</td><td>撲滅波蘭起義；懲罰推翻波旁的法國</td><td>革命擴散到俄屬波蘭以外</td><td>（被波蘭牽制）</td><td class="got">1833 年明興格雷茨的共同干預原則</td></tr>
+<tr><td>梅特涅</td><td>保住奧地利在義大利的支配</td><td>革命從教皇國蔓延到倫巴底</td><td>和法國打一場打不起的仗</td><td class="got">平亂成功；但接受法軍駐在安科納六年</td></tr>
+</table></div>
+<p>關鍵在第一列：路易腓力的退路比梅特涅的還差。梅特涅輸掉戰爭，奧地利還在；路易腓力輸掉戰爭，王位就沒了。Fyffe 記下法國外交部當時的正式回覆：干預帕爾馬、摩德納可以容忍，延伸到教皇國「可能」開戰，延伸到皮埃蒙特「必定」開戰。梅特涅把「可能」讀成「不會」，而他讀對了。<span class="tag ext">外部</span></p>
+
+<h2><span class="n">五、他的判斷與出牌順序</span></h2>
+<ol class="steps">
+<li><b>1830 年 8 月：承認路易腓力。</b>Fyffe 寫道，大多數歐洲宮廷把路易腓力看成唯一能取代法蘭西共和國的人而承認了他。<span class="tag ext">外部</span>特拉保原則在最大的案例上第一次讓位給實力。這一步的邏輯是：與其讓法國變成共和國，不如讓一個怕戰爭的國王坐在上面。<span class="tag inf">推斷</span></li>
+<li><b>1831 年 2 月：教皇國起義，教皇求援。</b>起義從波隆那蔓延到教皇國北部，摩德納大公逃進奧地利領土。新教皇格列高利十六世無力平亂，向奧地利求援。<span class="tag ext">外部</span></li>
+<li><b>1831 年 3 月：出兵。</b>Fyffe 記載他當時的表態：對奧地利來說，必要時亡於戰爭，也好過亡於革命；隨即下令奧軍進入教皇國。<span class="tag via">轉引</span>起義軍幾乎沒有抵抗，秩序很快恢復。</li>
+<li><b>同年春夏：讓步換和平。</b>法國新首相佩里埃只要求兩件事：奧軍盡早撤出；奧地利和其他列強一起要求教皇改革。兩件都答應了。Fyffe 寫道：這是奧地利第一次以某種憲政體制倡議者的面目出現。7 月，最後一批奧軍撤出教皇國。<span class="tag ext">外部</span></li>
+<li><b>1832 年 1–2 月：第二次出兵，接受法國的反制。</b>教皇沒有兌現改革，起義再起，奧軍再度越界。佩里埃不等談判，直接派兵搶占亞得里亞海岸的安科納。奧地利接受既成事實，沒有試圖驅逐法軍。兩國在義大利對峙到 1838 年雙方同時撤軍。<span class="tag ext">外部</span>他不為一座港口打一場打不起的仗。</li>
+<li><b>1832 年 7 月：在德意志重演卡爾斯巴德。</b>南德的群眾集會給了他藉口。邦聯議會宣布：各邦代議機構一律從屬於君主；議會拒絕納稅視同叛亂，中央列強可以出兵；禁止一切政治集會與結社，報刊噤聲，大學重新置於警察監視之下。<span class="tag ext">外部</span></li>
+<li><b>1833 年 4 月到秋天：用一次失敗的暴動擴大權力，再把俄普綁回來。</b>一小群人在法蘭克福攻擊衛兵所，市民袖手旁觀，很快平定。梅特涅藉此讓邦聯議會設立中央委員會，監督全德意志的政治案件；此後數年約兩千人受審，普魯士判了三十九個死刑（都未執行）。<span class="tag ext">外部</span>同年秋天，俄奧君主在明興格雷茨會面，與普魯士協調共同干預的原則。<span class="tag ext">外部</span></li>
+<li><b>1835 年 3 月：法蘭茨一世去世。</b>新皇帝斐迪南一世無法理政，梅特涅留任，但決策改由國務會議集體進行，他的對手柯洛弗拉特伯爵在會議裡代表一種模糊的自由主義。<span class="tag ext">外部</span>同一段時間，奧地利軍費從 1835 年的 683 萬英鎊降到 1840 年的 557 萬，法國則從 1,182 萬增加到 1,841 萬；比例由近六成掉到三成，此後沒有回升（圖 6-1）。<span class="tag ext">外部</span>預算由誰擋下、為何擋下：來源未載。</li>
+<li><b>1846 年 2 月：加利西亞。</b>波蘭流亡者策動的起義在奧屬加利西亞爆發。魯塞尼亞農民不跟地主起事，反而向奧地利官員報信，接著演變成農民屠殺貴族。波蘭貴族指控維也納懸賞他們的人頭。梅特涅發通函給各國宮廷，堅稱農民是自發的。<span class="tag ext">外部</span>事後維也納準備全帝國的土地立法，最後頒布的法令只是方便地主與農民自願協議。Fyffe 的評語是：打破無能傳統的機會出現過，然後錯過了；政府把農民這個最有力的武器，交到了對手手上。<span class="tag ext">外部</span></li>
+<li><b>1847–1848 年初：義大利從警察改為軍管。</b>奧軍統帥拉德茨基早就預見衝突，在維洛納築了要塞群、增加兵力；但 Fyffe 寫道，梅特涅直到最後一刻才放棄用警察和密探拖過去的希望，同意公開軍管。1848 年元旦後米蘭爆發抵制菸草引起的流血衝突。<span class="tag ext">外部</span></li>
+</ol>
+
+<h2><span class="n">六、計畫失靈時</span>1848 年 3 月 13 日的那一夜</h2>
+<p>革命爆發前兩週，梅特涅身邊的外交官許布納在日記裡描寫首相府的沙龍：</p>
+<blockquote><p class="zh">讓我驚訝卻不意外的，是這種無憂無慮、迷人的隨意。……我們的社會太習慣 1815 年以來奧地利的好天氣，已經忘了本世紀初的風暴。</p><p class="src"><q lang="fr">Ce qui me frappe sans m'étonner, c'est l'insouciance, le laisser-aller charmant qui, malgré les gros nuages qui pointent sur l'horizon, règnent dans ce salon … Notre société est si habituée au beau temps qui a régné en Autriche depuis 1815, qu'elle a perdu le souvenir des tempêtes du commencement du siècle.</q></p><cite>許布納日記，1848 年 2 月 25 日，《我生命中的一年》，轉引自 Hanoteau 編書信集結語 <span class="tag via">轉引</span></cite></blockquote>
+<p>3 月 3 日，匈牙利下議院通過決議，要求全帝國實行憲政。匈牙利反對派領袖科蘇特在演說中說：</p>
+<blockquote><p class="zh">從維也納體制的停屍間，飄來一股帶毒的空氣，麻痺我們的神經，在我們想高飛時把我們壓彎。</p><p class="src"><q lang="en">From the charnel-house of the Viennese system a poison-laden atmosphere steals over us, which paralyses our nerves and bows us when we would soar.</q></p><cite>科蘇特，1848 年 3 月 3 日，匈牙利下議院，轉引自 Fyffe <span class="tag via">轉引</span></cite></blockquote>
+<p>消息傳到維也納，國家破產、紙幣作廢的謠言同時流傳。<span class="tag ext">外部</span></p>
+<ol class="steps">
+<li><b>上午：下奧地利等級議會開會。</b>學生帶頭的群眾包圍議會大廳。窗口遞出一張紙條說議員傾向折衷方案，群眾衝進大廳，逼議員組成請願團前往皇宮。<span class="tag ext">外部</span></li>
+<li><b>下午：軍隊開槍。</b>新的部隊開到，被群眾誤以為是攻擊，有人從窗口往士兵頭上丟碎家具；士兵開槍，數人死亡。街上築起街壘。<span class="tag ext">外部</span></li>
+<li><b>傍晚：國務會議。</b>Fyffe 寫道，梅特涅幾乎是會議裡唯一一個輕看這場起事的人。請願團一批接一批湧進宮裡，他終於同意幾項具體改革，走到隔壁房間去起草廢除新聞審查的命令。他離開時，擠在會議廳裡的請願者喊出「打倒梅特涅」。他回來時，同僚已經離他而去：有些是長年和他作對的皇族成員，有些是曾經勸他及早讓步、勸不動的人。<span class="tag ext">外部</span></li>
+<li><b>深夜：辭職。</b>另一個版本出自英國人格雷維爾轉述的法國外交官說法，細節未必準確：梅特涅講了一個半小時沒有進入正題，約翰大公掏出懷錶提醒只剩半小時；柯洛弗拉特接著說，他和梅特涅在這個會議裡坐了二十五年，一直聽他這樣講話而從不切入正題。梅特涅表示先皇臨終要他發誓不離開新君，若皇族希望他走，他便視為解除誓言。皇族表示希望。<span class="tag via">轉引</span><span class="tag warn">⚠️ 二手轉述</span>兩個版本在結果上一致：<b>他不是被群眾推翻，是被自己的同僚放棄。</b></li>
+<li><b>3 月 14 日夜：出逃。</b>他先躲到朋友家，再連夜出城。小城的市政當局要他二十四小時內離開；奧爾米茨要塞指揮官不讓他進城；他和妻子在布拉格前一站下車，像賊一樣躲藏，付三倍車資到德勒斯登；車廂拉下窗簾穿過德意志，經荷蘭在 4 月 20 日抵達倫敦。<span class="tag via">轉引</span></li>
+</ol>
+<p>他在這一夜做了兩件事：先同意廢除審查，然後在失去支持時立刻退出。Fyffe 寫道，他離場時的幾句話帶著他最輝煌時期的尊嚴與鎮定；維也納的騷亂在辭職宣布後就平息了。<span class="tag ext">外部</span>這兩件事都對，但都晚了十年以上。<span class="tag inf">推斷</span></p>
+
+<h2><span class="n">七、結果</span>對外的成績單和對內的成績單</h2>
+<div class="tw"><table class="t">
+<tr><th>他要的</th><th>結果</th><th>和預期比</th></tr>
+<tr><td>1830 年的革命不變成歐洲大戰</td><td>做到。法國的新政權被納入體系，大國之間沒有開戰</td><td class="res ok">符合</td></tr>
+<tr><td>義大利不出現革命政權</td><td>1831、1832 年兩度平亂；但法軍駐安科納，教皇的改革一項未做</td><td class="res mix">軍事成功、政治失敗</td></tr>
+<tr><td>東方三國重新站在一起</td><td>明興格雷茨（1833）做到</td><td class="res ok">符合</td></tr>
+<tr><td>德意志維持奧地利主導</td><td>政治上靠議會法令維持；經濟上各邦經由關稅同盟綁到柏林</td><td class="res ng">不符合（他沒有對應的工具）</td></tr>
+<tr><td>帝國內部安靜</td><td>1846 加利西亞、1848 維也納、匈牙利、倫巴底同時起事</td><td class="res ng">不符合</td></tr>
+<tr><td>他本人的位置</td><td>1848 年 3 月下台出逃；1851 年 9 月回到維也納，從此不再掌權</td><td class="res ng">不符合</td></tr>
+</table></div>
+<p>他身後的帳也在這張表上。1848 年維也納制憲議會解除了農民土地上的封建負擔，Fyffe 說這幾乎是奧地利從那場動亂裡得到的唯一收穫；也就是 1846 年那道法令沒有做的事。<span class="tag ext">外部</span>1859 年 6 月 11 日，他在維也納去世，七天前奧軍在馬真塔戰敗，十三天後在索爾費里諾再敗，奧地利隨後失去倫巴底。<span class="tag ext">外部</span></p>
+
+<h2><span class="n">八、他事後怎麼說</span>知道房子在蛀，但不認為自己錯了</h2>
+<blockquote><p class="zh">我把時間都花在撐住被蟲蛀空的房子上。</p><p class="src"><q lang="fr">Je passe mon temps à étayer des édifices vermoulus.</q></p><cite>梅特涅語，《梅特涅回憶錄》第七卷第 301 頁，轉引自《梅特涅致列文夫人書信集》（Hanoteau 編，1909）編者結語；原句年份該處未載 <span class="tag via">轉引</span></cite></blockquote>
+<p>流亡倫敦時，他和同樣被 1848 年革命趕下台的法國首相基佐見面。基佐在回憶錄裡記下這段對話：</p>
+<blockquote><p class="zh">「錯誤從來沒有接近過我的頭腦。」——「我比您幸運，親王，我不只一次發現自己錯了。」</p><p class="src"><q lang="fr">« L'erreur n'a jamais approché de mon esprit. » — « J'ai été plus heureux que vous, mon prince ; je me suis plus d'une fois aperçu que je m'étais trompé. »</q></p><cite>基佐，《回憶錄》第五卷第 21 頁，轉引自同書編者結語 <span class="tag via">轉引</span><span class="tag mem">事後自述</span></cite></blockquote>
+<p>兩句話放在一起，正好是他的盲點。他看得到病徵（房子在蛀），但把它歸給時代、歸給「瘋狂的世界」，而不歸給自己的處方。Fyffe 用反諷寫他的流亡：從來沒有一次流亡過得這麼愉快，因為他深信，一個瘋狂的世界把它唯一真正明智公正的政治家趕走，是世界自作自受。<span class="tag ext">外部</span><span class="tag inf">推斷</span>這也解釋了收尾章要看的現象：1830 年以後，他對外持續調整，對內的工具十八年沒有換。</p>
+
+<h2><span class="n">九、剖析</span>對外的題目他都會，對內的題目不在考卷上</h2>
+<div class="verdict"><div class="ok"><b>成立</b>1830–1833 年，他仍然是歐洲最好的對手分析者。第 5 題「對手的退路有多差」：路易腓力的退路比他差，所以「可能開戰」等於不會開戰。第 4 題「時間站在誰那邊」：安科納不值得一場戰爭，他就讓。原則在法國讓位、在義大利執行、在德意志加碼，三個戰場三種答案，背後是同一個實力計算。</div><div class="ng"><b>失敗</b>序章的六個問題，全部都是國與國之間的問題。1848 年推倒他的，不是任何一個國家：是維也納的中產階級與學生、加利西亞的農民、匈牙利的貴族議會、義大利的城市，加上國家財政的謠言。這些力量在他的模型裡只有一個欄位，叫「革命黨」，處理方式只有一種，叫警察。Fyffe 的判語是：他以為把症狀壓到地表以下，危險的來源就枯竭了。</div></div>
+<p><b>決定成敗的變數：皇帝。</b>1835 年以前，法蘭茨一世是最後拍板的人，梅特涅的判斷可以變成國家行動。法蘭茨死後，拍板的人沒有了。書信集編者寫道，梅特涅的權力日益不穩，皇族裡不喜歡他，柯洛弗拉特成了強勁的對手。<span class="tag via">轉引</span>國務會議能擋，卻沒有人能推；1848 年 3 月 13 日那一夜，放棄他的正是這個會議。<span class="tag inf">推斷</span>他的方法一直依賴一個能拍板的主人；主人沒了，他沒有替自己建一個新的權力基礎。</p>
+<p><b>換一種做法會怎樣？</b>如果 1846 年加利西亞之後，他推動的是 1848 年議會後來做的那件事（解除農民的封建負擔），奧地利最大的人群就會站在皇室這一邊，而不是被交給對手。這不需要承認民族，也不需要憲法，只需要財政和地主貴族的讓步。<span class="tag inf">推斷</span>他沒有做，是因為他的模型把「改變」本身當成危險，而不是把「哪一種改變」當成選擇。</p>
+<p><b>他學到了什麼？</b>對外，他持續在學：1830 年承認路易腓力、1832 年吞下安科納，都是 1820 年的他不會做的讓步。對內，十八年裡看不到任何一次方法上的調整：1819 年的工具（審查、調查委員會、議會法令）在 1832、1833 年原樣再用一次，1848 年最後一夜才拿出廢除審查這張牌。<span class="tag inf">推斷</span></p>
+<p class="mirror"><b>中國鏡子・鯀治水：</b>鯀用堵，九年不成；禹改用疏。<b>不成立之處：</b>梅特涅自己說過在撐著蛀空的房子，他知道堵不住；他不改用疏，是因為在他的模型裡，替民族與憲政開一條合法的渠道，就等於承認多民族帝國的根基不成立。</p>
+<div class="sources"><p><b>資料來源</b></p><p>Fyffe, <i>A History of Modern Europe</i>：Insurrection in the Papal States；Attitude of France；Austrians suppress Roman revolt；Second Austrian intervention；French occupy Ancona；The Zollverein；Reaction in Germany；Attempt at Frankfort；France and England；Insurrection in Galicia；Vienna；Agitation in Austrian Italy；Europe in 1789 and 1848；The March Revolution at Vienna；Flight of Metternich；Ferdinand abdicates 各節。<i>Lettres du prince de Metternich à la comtesse de Lieven</i>（Hanoteau 編，1909）編者結語：引用《梅特涅回憶錄》第七、八卷、許布納《我生命中的一年》、格雷維爾回憶錄、基佐《回憶錄》第五卷。Correlates of War NMC v6.0。</p></div>
+</section>
+
+<div class="part-head" id="part-2" data-nav="第二部　四個主題"><span>第二部</span><b>四個主題：把六個案例串起來的線</b></div>
+
+<section class="theme" id="theme-nation" data-nav="主題一　多民族帝國與民族主義">
+<header class="case-head"><p class="kicker">梅特涅的判斷 · 主題一</p>
+<h2 class="case-title">為什麼他不能讓步：帝國的組成原則和民族主義互斥</h2>
+<p class="lede">六個案例裡，他對國家可以讓步（承認路易腓力、吞下安科納、讓普魯士拿走半個薩克森），對民族與憲政卻幾乎從不讓步。這不是性格，是帝國的結構。</p>
+</header>
+<p><b>先定義兩個詞。</b>「民族主義」主張一個民族應該有自己的國家；「多民族帝國」是一個王朝統治許多語言、宗教、歷史各不相同的人群，靠的是對同一個王室的效忠，而不是對同一個民族的認同。哈布斯堡王朝治下有德意志人、馬扎爾人（匈牙利人）、捷克人、波蘭人、魯塞尼亞人、克羅埃西亞人、塞爾維亞人、義大利人等。</p>
+<p>Fyffe 對這個帝國的診斷很直接：十八世紀以來，哈布斯堡能把這群由征服、聯姻與條約湊在一起的民族維繫在一起，靠的不是同化能力，也不是高明的行政，而是沒有任何活躍的公共生活。<span class="tag ext">外部</span>換句話說，帝國的穩定建立在大家都不談政治上。</p>
+<p>到了 1848 年，Fyffe 用一組對比總結這股力量的方向：<b>在德意志，一個民族分屬許多政府，民族本能推向統一；在奧地利，許多民族由一頂王冠統合，民族本能推向分離。</b><span class="tag ext">外部</span>同一個原則，對普魯士是機會，對奧地利是解體。</p>
+<div class="tw"><table class="t">
+<tr><th>民族主義在哪裡</th><th>對奧地利的意義</th><th>他的做法</th><th>出處案例</th></tr>
+<tr><td>德意志</td><td>統一運動會把奧地利擠出德意志，或把帝國的德意志部分拉走</td><td>把邦聯做弱；卡爾斯巴德與 1832–1833 年的議會法令</td><td>04、06</td></tr>
+<tr><td>義大利</td><td>倫巴底、威尼西亞是帝國最富的省分</td><td>1821、1831、1832 年出兵；「義大利只是一個地理名詞」</td><td>05、06</td></tr>
+<tr><td>匈牙利</td><td>帝國內部最強的憲政傳統（議會與州議會）</td><td>1812–1825 年不召開議會，以敕令徵稅</td><td>06</td></tr>
+<tr><td>波蘭（加利西亞）</td><td>貴族的民族運動，對上農民的土地問題</td><td>平亂後只頒布自願協議的土地法令</td><td>06</td></tr>
+</table></div>
+<p>「義大利只是一個地理名詞」是他最常被引用的一句話。Fyffe 指出，1815 年維也納會議把熱那亞共和國併給皮埃蒙特，正好開始了一連串推翻梅特涅那句名言的變化：失去共和國的熱那亞人，後來成了義大利統一運動的主力（馬志尼就是熱那亞人）。<span class="tag ext">外部</span></p>
+<p><b>結構上的結論。</b>他可以和任何一個國家談，因為國家之間的交易不會改變帝國的組成原則；他不能和民族運動談，因為承認任何一個民族有權決定自己的政府，其他民族就會提出同樣的要求。Fyffe 也提醒，後人懷疑維也納在匈牙利刻意挑動克羅埃西亞人對抗馬扎爾人，但梅特涅統治的整個原則是反對任何民族精神的發展，不論哪一族；維也納對克羅埃西亞人的照顧，大概只是保守的本能。<span class="tag ext">外部</span><b>他不玩民族牌，因為這張牌對奧地利只能出一次。</b><span class="tag inf">推斷</span></p>
+</section>
+
+<section class="theme" id="theme-britain" data-nav="主題二　他和英國：從卡斯爾雷到坎寧">
+<header class="case-head"><p class="kicker">梅特涅的判斷 · 主題二</p>
+<h2 class="case-title">最重要的夥伴，也是唯一不受他擺布的夥伴</h2>
+<p class="lede">他的每一次勝利都需要英國：1813 年的資金、1815 年的秘密同盟、1820 年代的歐洲協調。英國也是唯一一個他無法用宮廷手段說服的大國，因為英國外交最終要對國會負責。</p>
+</header>
+<div class="tw"><table class="t">
+<tr><th>時期</th><th>英國的角色</th><th>對梅特涅的意義</th><th>出處案例</th></tr>
+<tr><td>1813–1814</td><td>反法同盟的出資者</td><td>武裝調停能成立，靠的是英國願意付錢給打仗的人</td><td>02</td></tr>
+<tr><td>1815 年 1 月</td><td>和美國簽《根特條約》後騰出兵力，與奧、法簽秘密同盟</td><td>二對二變三對二，俄普讓步</td><td>03</td></tr>
+<tr><td>1815–1820</td><td>卡斯爾雷是他最可靠的同盟者</td><td>英國默許奧地利在義大利的支配</td><td>05</td></tr>
+<tr><td>1818 年後</td><td>英國拒絕加入抽象的政府聯盟</td><td>干預原則只能由東方三國背書</td><td>05</td></tr>
+<tr><td>1822 年後</td><td>卡斯爾雷自殺，坎寧接任</td><td>英國公開和他分道，最後和俄、法一起促成希臘獨立</td><td>05</td></tr>
+<tr><td>1830 年後</td><td>英國成為七月王朝的合作者</td><td>西方兩國憲政國家對上東方三國</td><td>06</td></tr>
+</table></div>
+<p><b>分手的機制在 1818 年就寫清楚了。</b>亞琛會議上，法國提議把四國同盟擴大為五國的歐洲聯盟。Fyffe 寫道，英國政府原本可能同意，是坎寧在內閣裡反對：和三國一起防止拿破崙或雅各賓派重新掌控法國，是合理的政策；和所有大國結成一個不針對任何具體對象的聯盟，等於把英國放在政府對抗人民的一邊。<span class="tag ext">外部</span>首相利物浦伯爵說出真正的理由：</p>
+<blockquote><p class="zh">在這整件事裡，我們必須記得，也應該讓盟友明白：對這些問題進行全面的、歐洲性的討論的地方，將是英國國會。</p><p class="src"><q lang="en">We must recollect in the whole of this business, and ought to make our Allies feel, that the general and European discussion of these questions will be in the British Parliament.</q></p><cite>利物浦伯爵，1818 年，轉引自 Fyffe <span class="tag via">轉引</span></cite></blockquote>
+<p>這句話把兩種體制的差別講透了。梅特涅的承諾只需要皇帝同意；卡斯爾雷的承諾要經得起國會與輿論。所以梅特涅能和沙皇、普魯士國王私下說定的事，和英國永遠只能說定一半。Fyffe 寫道，1820 年代初英國政府知道自己在國內不受歡迎，因此必須抵制任何干預的開端。<span class="tag ext">外部</span></p>
+<p><b>對他的模型意味著什麼。</b>Fyffe 的時間線顯示，英國的分道早於人事：坎寧 1818 年就在內閣裡反對，卡斯爾雷生前已經被禁止讓英國加入抽象的聯盟；1822 年卡斯爾雷死後，這個結構只是被公開。<span class="tag ext">外部</span>用序章的語言說，第 3 題「誰能替奧地利出力」裡，英國那一格真正要問的不是外交大臣，而是國會。梅特涅最有效的手法是私下說服君主與大臣（案例 02、04、05），而這正是對英國最不管用的手法。<span class="tag inf">推斷</span></p>
+</section>
+
+<section class="theme" id="theme-manifesto" data-nav="主題三　《共產黨宣言》為什麼點他的名">
+<header class="case-head"><p class="kicker">梅特涅的判斷 · 主題三</p>
+<h2 class="case-title">一份革命宣言的第二句話</h2>
+<p class="lede">1848 年 2 月在倫敦出版的《共產黨宣言》，開頭第二句就點了他的名。為什麼是他？可以分四層讀。</p>
+</header>
+<blockquote><p class="zh">一個幽靈，共產主義的幽靈，在歐洲遊蕩。舊歐洲的一切勢力，教皇和沙皇、梅特涅和基佐、法國的激進派和德國的警探，都為驅除這個幽靈而結成了神聖同盟。</p><p class="src"><q lang="en">A spectre is haunting Europe—the spectre of Communism. All the Powers of old Europe have entered into a holy alliance to exorcise this spectre: Pope and Czar, Metternich and Guizot, French Radicals and German police-spies.</q></p><cite>馬克思、恩格斯，《共產黨宣言》，1848 年 2 月倫敦出版；英文為 1888 年英譯本（恩格斯校訂） <span class="tag said">當時文件</span></cite></blockquote>
+<div class="tw"><table class="t">
+<tr><th>層次</th><th>宣言在說什麼</th><th>和梅特涅的關係</th></tr>
+<tr><td>1. 名單</td><td>天主教的教皇和東正教的沙皇、奧地利的首相和法國的首相，平常彼此對立的人，在這件事上站在一起</td><td>他是「跨國保守同盟」的代表人物，三十年來的會議體系正是這個同盟的制度化</td></tr>
+<tr><td>2. 用詞</td><td>英譯本的「神聖同盟」</td><td>1848 年的德文原文寫的是「神聖的圍剿」（heilige Hetzjagd），不是同盟；「神聖同盟」是 1888 年英譯本的用語，讓英語讀者直接聯想到 1815 年那份條約（案例 05）。<span class="tag ext">外部</span>原文的意思更直接：一場以神聖之名進行的追捕。</td></tr>
+<tr><td>3. 工具</td><td>「德國的警探」</td><td>卡爾斯巴德的大學監督與調查委員會（1819）、法蘭克福的中央委員會（1833），正是讓德意志激進派流亡海外的那套機器（案例 04、06）</td></tr>
+<tr><td>4. 時機</td><td>出版後幾週，名單上兩個人相繼下台</td><td>基佐在 2 月巴黎革命中去職，梅特涅在 3 月 13 日辭職；兩人後來在倫敦見面（案例 06）</td></tr>
+</table></div>
+<p><b>為什麼是共產主義者，而不只是自由派？</b>自由派反對他，因為他壓制憲法與出版自由。宣言的作者看到的是另一件事：這些在外交上互相提防的政府，在面對社會底層的變動時會一致行動。這正是宣言的論點：階級的利益跨越國界。開頭這份名單本身就是例證。<span class="tag inf">推斷</span></p>
+<p><b>一個反諷。</b>1846 年加利西亞農民屠殺波蘭貴族時，波蘭貴族指控奧地利政府煽動了一場「共產主義式的叛亂」；梅特涅本人還得發通函向各國澄清。<span class="tag ext">外部</span>在他統治的最後幾年，「共產主義」這個詞已經被所有人拿來互相指控，宣言接下來那一句問的正是這件事：「哪一個反對黨沒有被執政的對手罵成共產主義者？」<span class="tag said">當時文件</span></p>
+</section>
+
+<section class="theme" id="theme-two-views" data-nav="主題四　同一個人，兩種評價">
+<header class="case-head"><p class="kicker">梅特涅的判斷 · 主題四</p>
+<h2 class="case-title">Fyffe 的壓迫者，季辛吉的秩序建築師</h2>
+<p class="lede">本書大量引用的 Fyffe（1880 年代的英國自由派史家）把他寫成自由的敵人；一百年後，季辛吉把他當成研究「如何建立和平」的範本。兩種評價都有根據，差別在於問的是不同的問題。</p>
+</header>
+<div class="tw"><table class="t">
+<tr><th></th><th>Fyffe，《現代歐洲史》（1880–1889）</th><th>季辛吉，《重建的世界》（1957）</th></tr>
+<tr><td>問的問題</td><td>人民的自由與民族的權利有沒有前進</td><td>大國之間能不能避免全面戰爭</td></tr>
+<tr><td>衡量單位</td><td>社會、民族、個人</td><td>國家與國際秩序</td></tr>
+<tr><td>看到的梅特涅</td><td>哪裡有弱點，他都很快看出來；但把壓下症狀當成消除病源，那套自誇的治國術是多麼盲目</td><td>大意：一個弱國的外交官，把奧地利的弱點變成歐洲秩序的中心；他的秩序之所以穩定，是因為所有大國（包括戰敗的法國）都接受它的基本安排 <span class="tag warn">季辛吉觀點大意（非引文）</span></td></tr>
+<tr><td>成績的時間尺度</td><td>1815–1848：一個世代的壓制，以 1848 年的崩潰收場</td><td>1815 年後近一百年沒有全面大戰（中間有局部戰爭）</td></tr>
+<tr><td>對失敗的解釋</td><td>他拒絕時代</td><td>大意：保守主義者在革命時代的困境；他的方法高明，但沒有能讓秩序隨時代調整的機制 <span class="tag warn">季辛吉觀點大意（非引文）</span></td></tr>
+</table></div>
+<p><b>兩者其實可以同時成立。</b>案例 03 和 05 證明，他設計的國家間秩序確實讓戰敗國被納入、讓大國之間有一個談判的場所；案例 04 和 06 證明，同一套秩序把國內的變化全部當成威脅處理。<b>他在國際上建立「正當性」的本事，正是他在國內拒絕給出的東西：</b>他讓法國覺得自己是秩序的一員，卻不讓維也納的中產階級、匈牙利議會、加利西亞的農民有同樣的感覺。<span class="tag inf">推斷</span></p>
+<p><b>季辛吉為什麼欣賞他。</b>季辛吉研究的問題是：在一個意識形態對立、沒有任何一方能完全取勝的世界裡，和平怎麼維持。1950 年代的冷戰正是這種處境，而梅特涅在 1815 年面對的是同一種題目：一個被革命改造過的強國（法國），和一群必須共存的保守王朝。季辛吉後來也同時承受了兩種評價，這會在本系列第三本書討論。<span class="tag inf">推斷</span></p>
+</section>
+
+<div class="part-head" id="part-3" data-nav="第三部　收尾"><span>第三部</span><b>收尾：十四個決定放在一起看</b></div>
+
+<section class="theme" id="close-loop" data-nav="他從失敗裡學到什麼">
+<header class="case-head"><p class="kicker">梅特涅的判斷 · 收尾一</p>
+<h2 class="case-title">他學得很快，但只從某一種失敗裡學</h2>
+<p class="lede">把六個案例裡「計畫失靈」的時刻排成一列，看他下一次怎麼做，會看到一個清楚的分界：回饋來自國家時，他通常在下一局就換打法；回饋來自社會時，他十幾年都不換。</p>
+</header>
+<div class="tw"><table class="t">
+<tr><th>失靈的時刻</th><th>回饋來自誰</th><th>他下一步怎麼做</th><th>有沒有調整</th></tr>
+<tr><td>1809 年奧地利單獨開戰，第四次戰敗（主戰的是外交大臣施塔迪翁；他當時任駐巴黎大使，主張延後，但同意終須一戰 <span class="tag ext">外部</span>）</td><td>國家（法國）</td><td>此後不在盟友到位前開戰；1813 年先武裝調停，等俄普英都綁定才參戰（案例 01、02）</td><td class="res ok">有</td></tr>
+<tr><td>1813 年想留拿破崙當制衡俄國的砝碼，拿破崙不接受</td><td>國家（法國）</td><td>砝碼的想法沒有丟，換成波旁法國：1815 年把塔列朗拉進同盟（案例 02、03）</td><td class="res ok">有</td></tr>
+<tr><td>1814 年 11 月拉普魯士拆散俄普失敗</td><td>國家（普魯士）</td><td>六週內改用英、法兩張牌，1815 年 1 月 3 日簽下秘密同盟（案例 03）</td><td class="res ok">有</td></tr>
+<tr><td>1818–1819 年巴伐利亞、巴登搶先立憲</td><td>社會（中等邦借民意自保）</td><td>用議會宣言阻止其他邦國跟進；1832 年再用同一套法令（案例 04、06）</td><td class="res ng">沒有</td></tr>
+<tr><td>1820 年起英國拒絕干預原則</td><td>國家（英國），但背後是英國國會與輿論</td><td>改以東方三國背書干預（特拉保、萊巴赫、明興格雷茨）；基礎變窄（案例 05、06）</td><td class="res mix">換了夥伴，沒有換理解</td></tr>
+<tr><td>1825–1827 年拖不住希臘問題，納瓦里諾</td><td>國家（俄英法）</td><td>1830 年不再對法國堅持原則，承認路易腓力（案例 05、06）</td><td class="res ok">有</td></tr>
+<tr><td>1846 年加利西亞，農民對地主開戰</td><td>社會（農民）</td><td>頒布只靠自願協議的土地法令（案例 06）</td><td class="res ng">沒有</td></tr>
+<tr><td>1848 年 3 月 13 日</td><td>社會（中產階級、學生）</td><td>同意廢除審查，隨即失去同僚支持而辭職（案例 06）</td><td class="res ng">太晚</td></tr>
+</table></div>
+<p>分界的原因可以從他的工具看出來。國家給的回饋很具體：一封拒絕的信、一份條約、一支開到邊界的軍隊；他手上有對應的工具（聯姻、調停、同盟、會議）去回應。社會給的回饋是分散的：一部憲法、一場集會、一群不再效忠的農民；他手上對應的工具只有審查、調查和警察，而這些工具的作用是讓回饋消失，不是讓他讀懂回饋。<span class="tag inf">推斷</span><b>他用來處理社會訊號的工具，同時也是讓他收不到社會訊號的工具。</b>1848 年 2 月首相府沙龍裡的「無憂無慮」（案例 06），就是這套工具運轉良好的結果。</p>
+</section>
+
+<section class="theme" id="close-score" data-nav="十四個決定的成績表">
+<header class="case-head"><p class="kicker">梅特涅的判斷 · 收尾二</p>
+<h2 class="case-title">十四個決定，哪一題決定了成敗</h2>
+<p class="lede">每個決定只標一題：本書判斷最能解釋結果的那一題（序章第四節的六個問題）。標註是本書的分析，不是他的自述；「理由出處」一欄說明他當時的理由來自哪裡。</p>
+</header>
+<div class="tw"><table class="t">
+<tr><th>#</th><th>年份</th><th>決定</th><th>結果</th><th>決定成敗的那一題</th><th>理由出處</th><th>和他的預期比</th></tr>
+<tr><td>1</td><td>1810</td><td>聯姻拿破崙</td><td class="res ok">成功</td><td>4 時間站在誰那邊</td><td>法國外交檔案（轉引 Rose）；回憶錄說法相反</td><td>符合</td></tr>
+<tr><td>2</td><td>1812</td><td>出兵攻俄但保留實力</td><td class="res ok">成功</td><td>1 會不會一國獨霸</td><td>轉引（Fyffe、Rose）</td><td>符合</td></tr>
+<tr><td>3</td><td>1813</td><td>武裝調停：兩頭都贏的條件</td><td class="res ok">成功</td><td>5 對手的退路有多差</td><td>當時文件（轉引）＋回憶錄</td><td>符合</td></tr>
+<tr><td>4</td><td>1813</td><td>保證中等邦主權（特普利茨、里德）</td><td class="res mix">短成長敗</td><td>2 會不會動搖王朝正統</td><td>條約內容（轉引）</td><td>短期符合</td></tr>
+<tr><td>5</td><td>1813–14</td><td>想留拿破崙當砝碼</td><td class="res ng">失敗</td><td>5 對手的退路有多差</td><td>當時文件（轉引）</td><td>不符合</td></tr>
+<tr><td>6</td><td>1814</td><td>拉普魯士拆散俄普</td><td class="res ng">失敗</td><td>3 誰能替奧地利出力</td><td>當時書信（轉引）</td><td>不符合</td></tr>
+<tr><td>7</td><td>1815</td><td>英奧法秘密同盟</td><td class="res ok">成功</td><td>6 輸家會不會變成掀桌的人</td><td>推斷；佐證：塔列朗書信原文</td><td>符合</td></tr>
+<tr><td>8</td><td>1815</td><td>德意志邦聯</td><td class="res mix">短成長敗</td><td>2 會不會動搖王朝正統</td><td>《邦聯法》條文（轉引）</td><td>短期符合</td></tr>
+<tr><td>9</td><td>1819</td><td>卡爾斯巴德決議</td><td class="res mix">短成長敗</td><td>2 會不會動搖王朝正統</td><td>他的書信（轉引）</td><td>短期符合</td></tr>
+<tr><td>10</td><td>1820</td><td>特拉保的交易</td><td class="res ok">成功</td><td>3 誰能替奧地利出力</td><td>當時通函（轉引）；兵變影響為推斷</td><td>符合，但失去英國</td></tr>
+<tr><td>11</td><td>1821–25</td><td>拖住沙皇不救希臘</td><td class="res mix">短成長敗</td><td>4 時間站在誰那邊</td><td>轉引（Fyffe）</td><td>撐了四年；沙皇死後不符合</td></tr>
+<tr><td>12</td><td>1830–32</td><td>承認七月王朝、出兵教皇國</td><td class="res ok">成功</td><td>5 對手的退路有多差</td><td>他的表態（轉引 Fyffe）</td><td>符合</td></tr>
+<tr><td>13</td><td>1835–48</td><td>不改革（不作為）</td><td class="res ng">失敗</td><td>不在六題之內</td><td>推斷；他的「撐住蛀空的房子」（轉引）</td><td>不符合</td></tr>
+<tr><td>14</td><td>1848</td><td>三月革命下台</td><td class="res ng">失敗</td><td>不在六題之內</td><td>轉引（Fyffe、格雷維爾）</td><td>不符合</td></tr>
+</table></div>
+
+<h2><span class="n">讀這張表的三個發現</span></h2>
+<div class="tw"><table class="t">
+<tr><th>題目</th><th>決定成敗的次數</th><th>成功</th><th>短成長敗或部分</th><th>失敗</th></tr>
+<tr><td>1 會不會一國獨霸</td><td>1</td><td>1</td><td>0</td><td>0</td></tr>
+<tr><td>2 會不會動搖王朝正統</td><td>3</td><td>0</td><td>3</td><td>0</td></tr>
+<tr><td>3 誰能替奧地利出力</td><td>2</td><td>1</td><td>0</td><td>1</td></tr>
+<tr><td>4 時間站在誰那邊</td><td>2</td><td>1</td><td>1</td><td>0</td></tr>
+<tr><td>5 對手的退路有多差</td><td>3</td><td>2</td><td>0</td><td>1</td></tr>
+<tr><td>6 輸家會不會變成掀桌的人</td><td>1</td><td>1</td><td>0</td><td>0</td></tr>
+<tr><td>（不在六題之內）</td><td>2</td><td>0</td><td>0</td><td>2</td></tr>
+</table></div>
+<p><b>第一，第 2 題每一次都是「短期成功、長期付費」。</b>邦聯、中等邦主權、卡爾斯巴德，三次都靠「保住王朝正統」換到穩定，三次的帳單都在 1848 或 1866 年一起寄來。這一題他答得最一致，也是他整個體系最貴的地方。<span class="tag inf">推斷</span></p>
+<p><b>第二，第 5 題唯一的失敗，是對手的退路由另一種正統決定。</b>1830 年的路易腓力和 1813 年的拿破崙，處境很像：都是新王朝，都怕輸掉一場戰爭。差別是，路易腓力的王位靠「維持和平與財產」，所以退路是讓步；拿破崙的王位靠「勝利」，接受一份戰敗者的和約就等於失去王位，所以他寧可全輸（案例 02）。梅特涅第一次算錯、第二次算對，中間隔了十七年。<span class="tag inf">推斷</span></p>
+<p><b>第三，最後兩個決定不在六題之內。</b>這兩次失敗的對手不是任何一個國家，所以六個問題全部答對也沒有用。</p>
+</section>
+
+<section class="theme" id="close-seventh" data-nav="缺掉的第七個問題">
+<header class="case-head"><p class="kicker">梅特涅的判斷 · 收尾三</p>
+<h2 class="case-title">缺掉的第七個問題</h2>
+<p class="lede">他的模型問的是「外面的人想要什麼、怕什麼、退路是什麼」。缺的是同一組問題，轉過來問自己家裡的人。</p>
+</header>
+<div class="tw"><table class="t">
+<tr><th></th><th>六個問題問的是</th><th>第七個問題要問的是</th></tr>
+<tr><td>對象</td><td>其他大國的君主與大臣</td><td>自己國內的階層、族群、地方：中產階級、農民、匈牙利議會、義大利城市</td></tr>
+<tr><td>他們想要什麼</td><td>領土、安全、王位</td><td>出版自由、參與、土地、本族的自治</td></tr>
+<tr><td>他們的退路</td><td>戰爭、換盟友</td><td>不再效忠；在下一次危機時站到對面</td></tr>
+<tr><td>訊號怎麼來</td><td>外交照會、條約、軍隊調動</td><td>憲法、集會、出版品、匯率與謠言；而他的審查制度正好會把這些訊號消掉</td></tr>
+<tr><td>他在這裡的紀錄</td><td>十二個決定：六個成功、四個短期成功長期付費、兩個失敗</td><td>兩個決定，兩個失敗</td></tr>
+</table></div>
+<p>把它寫成一個問題：<b>「我自己陣營裡，誰的處境正在改變？我現在的工具還能讓他們站在我這邊，還是只能讓他們安靜？」</b><span class="tag inf">推斷</span></p>
+<p>這一題他不是沒有機會答。1818 年巴伐利亞、巴登立憲時，訊號來自中等邦的國王，他們借人民自保；1831 年他自己簽字要求教皇改革，卻沒有用一句話逼教皇兌現；1846 年加利西亞的農民已經告訴他帝國最大的人群站在哪一邊。三次都有現成的機會（案例 04、06）。每一次，他都把訊號歸入「革命黨」這一欄，用同一套工具處理。</p>
+<p>他的模型在國際上能贏，正是因為它只看國家：國家的利益算得清楚，退路列得出來。這個優點也是它的邊界。到了 1848 年，決定奧地利命運的已經不是他算得清楚的那些人。</p>
+</section>
+
+<section class="theme" id="close-legacy" data-nav="他留下什麼：通往俾斯麥">
+<header class="case-head"><p class="kicker">梅特涅的判斷 · 收尾四</p>
+<h2 class="case-title">他留下什麼：一個為俾斯麥準備好的舞台</h2>
+</header>
+<div class="tw"><table class="t">
+<tr><th>他留下的</th><th>原本的用途</th><th>後來被誰怎麼用</th></tr>
+<tr><td>鬆散的德意志邦聯，法蘭克福議會</td><td>讓各邦需要奧地利仲裁，又沒有力量自主行動</td><td>俾斯麥 1851–1859 年任普魯士駐法蘭克福議會代表，在這裡學會和奧地利周旋；1866 年以戰爭解散邦聯 <span class="tag ext">外部</span></td></tr>
+<tr><td>大國之間的協調慣例</td><td>以會議解決危機、把戰敗國納入</td><td>俾斯麥 1878 年主持柏林會議，以「誠實的掮客」自居 <span class="tag ext">外部</span></td></tr>
+<tr><td>東方三國的保守連結</td><td>共同干預革命</td><td>俾斯麥 1873 年的三皇同盟，改為服務德國的安全 <span class="tag ext">外部</span></td></tr>
+<tr><td>奧地利在德意志的經濟缺席</td><td>他沒有對應關稅同盟的工具</td><td>普魯士用關稅同盟把各邦的利益綁到柏林，政治統一前先完成經濟統一</td></tr>
+<tr><td>被壓下的德意志民族運動</td><td>壓制</td><td>俾斯麥把民族主義從革命派手裡拿過來，變成王朝的工具</td></tr>
+</table></div>
+<p>最後一列是兩個人最大的差別。梅特涅把民族主義看成必須壓制的力量，因為奧地利是多民族帝國，民族主義只能讓它分裂；俾斯麥的普魯士是德意志國家，民族主義可以讓它變大。同一股力量，換一個國家來用，方向就反過來。這是本系列第二本書的起點：<a href="/bismarck-casebook/" target="_blank" rel="noopener">俾斯麥</a>。</p>
+</section>
+
+<div class="part-head" id="part-4" data-nav="附錄"><span>附錄</span><b>名詞與資料</b></div>
+
+<section class="theme" id="glossary" data-nav="名詞小辭典">
+<header class="case-head"><p class="kicker">梅特涅的判斷 · 附錄一</p>
+<h2 class="case-title">名詞小辭典</h2>
+<p class="lede">依首次出現的順序排列。案例開頭的名詞卡已有定義的，這裡只補一句定位。</p>
+</header>
+<div class="tw"><table class="t">
+<tr><th>名詞</th><th>一句話定義</th><th>首見</th></tr>
+<tr><td>哈布斯堡王朝</td><td>統治奧地利及其屬地的王室；1804 年起稱奧地利帝國</td><td>序章</td></tr>
+<tr><td>神聖羅馬帝國</td><td>中歐由數百個邦國組成的鬆散帝國，哈布斯堡家族世襲皇帝頭銜，1806 年解散</td><td>序章</td></tr>
+<tr><td>奧屬尼德蘭</td><td>今比利時，十八世紀屬哈布斯堡家族，1790 年代被法國占領</td><td>序章</td></tr>
+<tr><td>雅各賓派</td><td>法國大革命中最激進的共和派，1793–1794 年主導恐怖統治</td><td>序章</td></tr>
+<tr><td>綜合國力指數（CINC）</td><td>Correlates of War 計畫用人口、城市人口、鋼鐵、能源、兵員、軍費六項占全世界的平均比例衡量國力</td><td>序章</td></tr>
+<tr><td>均勢</td><td>沒有任何一國強到可以支配其他各國的狀態；梅特涅外交的第一目標</td><td>序章</td></tr>
+<tr><td>正統（正統主義）</td><td>王位與領土的合法性來自世襲與條約，而不是人民或征服；維也納會議的組織原則</td><td>序章</td></tr>
+<tr><td>提爾西特和約（1807）</td><td>拿破崙與沙皇亞歷山大一世的和約，開啟法俄同盟</td><td>案例 01</td></tr>
+<tr><td>伊利里亞</td><td>亞得里亞海東岸，今斯洛維尼亞與克羅埃西亞沿海</td><td>案例 01</td></tr>
+<tr><td>武裝調停</td><td>奧地利 1813 年的姿態：帶著軍隊居中調停，談不成就加入一方</td><td>案例 02</td></tr>
+<tr><td>華沙大公國</td><td>拿破崙 1807 年以瓜分波蘭所得土地建立的附庸國</td><td>案例 02</td></tr>
+<tr><td>卡利什條約（1813）</td><td>俄普結盟條約，承諾讓普魯士恢復 1805 年的規模</td><td>案例 02</td></tr>
+<tr><td>漢薩城市</td><td>漢堡、呂貝克、不來梅等北德自由商港</td><td>案例 02</td></tr>
+<tr><td>肖蒙條約（1814）</td><td>英俄奧普約定共同作戰到底、戰後繼續結盟的條約</td><td>案例 02</td></tr>
+<tr><td>萊茵邦聯</td><td>拿破崙 1806 年組織的德意志邦國聯盟，成員多為中等邦</td><td>案例 02</td></tr>
+<tr><td>維也納會議（1814–1815）</td><td>擊敗拿破崙後，各國決定戰後歐洲疆界與秩序的會議</td><td>案例 03</td></tr>
+<tr><td>波蘭－薩克森問題</td><td>俄國要整個波蘭、普魯士要整個薩克森的聯合要求；維也納會議最大的危機</td><td>案例 03</td></tr>
+<tr><td>德意志邦聯（1815–1866）</td><td>取代神聖羅馬帝國的德語邦國聯盟，議會在法蘭克福，奧地利主持</td><td>案例 04</td></tr>
+<tr><td>等級議會</td><td>按貴族、教士、市民等身份分別選出的傳統代表機構</td><td>案例 04</td></tr>
+<tr><td>卡爾斯巴德決議（1819）</td><td>由邦聯議會通過的審查、大學監督與中央調查法令</td><td>案例 04</td></tr>
+<tr><td>神聖同盟（1815）</td><td>沙皇倡議、各君主以基督教原則互助的宣言；梅特涅稱之為「空話」</td><td>案例 05</td></tr>
+<tr><td>四國同盟（1815）</td><td>英俄奧普防止法國再起的條約，第六條約定定期會議，是「會議體系」的法律基礎</td><td>案例 05</td></tr>
+<tr><td>會議體系</td><td>1818–1822 年大國以定期會議處理歐洲危機的做法（亞琛、特拉保、萊巴赫、維洛納）</td><td>案例 05</td></tr>
+<tr><td>干預原則</td><td>1820 年特拉保通函宣告的原則：一國政府被革命推翻，其他大國有權出兵恢復秩序</td><td>案例 05</td></tr>
+<tr><td>特拉保、萊巴赫</td><td>1820、1821 年會議的地點，今捷克奧帕瓦、斯洛維尼亞盧比安納</td><td>案例 05</td></tr>
+<tr><td>教皇國</td><td>教皇以君主身份統治的義大利中部國家</td><td>案例 06</td></tr>
+<tr><td>七月王朝</td><td>1830–1848 年路易腓力統治下的法國</td><td>案例 06</td></tr>
+<tr><td>關稅同盟（Zollverein）</td><td>普魯士主導、奧地利以外的德意志邦國關稅聯盟</td><td>案例 06</td></tr>
+<tr><td>國務會議</td><td>1835 年後代替無法理政的斐迪南一世做決策的重臣與大公會議</td><td>案例 06</td></tr>
+<tr><td>三月革命（1848）</td><td>維也納、柏林等地在 1848 年 3 月爆發的革命；梅特涅於 3 月 13 日辭職</td><td>案例 06</td></tr>
+<tr><td>封建負擔（農奴勞役）</td><td>農民為使用地主土地而負擔的無償勞動與實物義務；1848 年由奧地利制憲議會廢除</td><td>案例 06</td></tr>
+</table></div>
+</section>
+
+<section class="theme" id="data" data-nav="資料附錄">
+<header class="case-head"><p class="kicker">梅特涅的判斷 · 附錄二</p>
+<h2 class="case-title">資料附錄</h2>
+</header>
+<div class="tw"><table class="t">
+<tr><th>資料</th><th>性質</th><th>本書怎麼用</th><th>版本</th></tr>
+<tr><td>C. A. Fyffe, <i>A History of Modern Europe 1792–1878</i>（1880–1889）</td><td>十九世紀英國自由派史著，引用大量當時文件</td><td>六個案例的事件骨架；他轉引的書信與表態</td><td>Project Gutenberg #6589</td></tr>
+<tr><td>J. Holland Rose, <i>The Life of Napoleon I</i>（1902）</td><td>拿破崙傳，查核法國外交檔案</td><td>1809–1814 年的婚事檔案、1813 年調停條件</td><td>Project Gutenberg #14300</td></tr>
+<tr><td><i>Mémoires du prince de Talleyrand</i>，第二、三卷</td><td>塔列朗回憶錄，收錄他在維也納會議期間寫給路易十八的書信原文</td><td>1815 年 1 月 4 日的密約書信</td><td>Project Gutenberg #28427、#30913</td></tr>
+<tr><td><i>Lettres du prince de Metternich à la comtesse de Lieven 1818–1819</i>（Jean Hanoteau 編，1909）</td><td>梅特涅書信，附編者導言與結語，引用《梅特涅回憶錄》、許布納、格雷維爾、基佐</td><td>他的自述、1848 年的經過與流亡、「撐住蛀空的房子」</td><td>Project Gutenberg #50708</td></tr>
+<tr><td>La Garde-Chambonas, <i>Anecdotal Recollections of the Congress of Vienna</i></td><td>維也納會議親歷者回憶</td><td>會議的社交與花費</td><td>Project Gutenberg #54061</td></tr>
+<tr><td>Marx &amp; Engels, <i>Manifesto of the Communist Party</i>（1848；1888 年英譯本）</td><td>當時文件</td><td>開頭點名梅特涅的段落</td><td>Project Gutenberg #61</td></tr>
+<tr><td>Correlates of War, National Material Capabilities v6.0（2021）</td><td>國力資料庫，1816 年起逐年</td><td>圖 P-1 至 P-3、圖 6-1</td><td>v6.0（2021）</td></tr>
+<tr><td>H. Kissinger, <i>A World Restored</i>（1957）</td><td>學術專著，受版權保護</td><td>只寫大意，並標明</td><td>未直接引用</td></tr>
+</table></div>
+<p class="note">國力資料引用：Correlates of War Project, National Material Capabilities, v6.0；J. David Singer, Stuart Bremer, and John Stuckey (1972), “Capability Distribution, Uncertainty, and Major Power War, 1820–1965,” in Bruce Russett (ed.), <i>Peace, War, and Numbers</i>, pp. 19–48. <a href="https://correlatesofwar.org/data-sets/national-material-capabilities/">資料與引用說明</a>。</p>
+<p class="note">圖 6-1 的比例、收尾章的題目分類與成績表，都是本書依上列資料計算或判斷，標為「推斷」。中文引語是本書翻譯，原文附在每段引語下方。</p>
+</section>
+</main>
+
+<script>
+(function(){const root=document.documentElement;document.getElementById('themebtn').onclick=()=>{const dark=root.dataset.theme?root.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;root.dataset.theme=dark?'light':'dark';};})();
+/* Casebook chart renderer: <div class="chart" data-chart='{...}'></div> */
+(function(){
+const NS='http://www.w3.org/2000/svg';
+const tip=document.getElementById('tip');
+const COL={c1:'var(--c1)',c2:'var(--c2)',c3:'var(--c3)',ink3:'var(--ink3)',ink:'var(--ink)'};
+const col=c=>COL[c]||c||'var(--c1)';
+function el(n,a,p){const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e;}
+function txt(s,a,p){const t=el('text',a,p);t.textContent=s;return t;}
+function show(html,ev){if(!tip)return;tip.innerHTML=html;tip.style.opacity=1;const r=tip.getBoundingClientRect();let L=ev.clientX+14,T=ev.clientY+14;if(L+r.width>innerWidth-8)L=ev.clientX-r.width-14;if(T+r.height>innerHeight-8)T=ev.clientY-r.height-14;tip.style.left=Math.max(8,L)+'px';tip.style.top=Math.max(8,T)+'px';}
+function hide(){if(tip)tip.style.opacity=0;}
+addEventListener('scroll',hide,{passive:true});
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+function fmt(v,f){if(v==null)return '';if(f==='%')return v+'%';if(f==='$B')return '$'+v+'B';if(f==='$M')return '$'+v+'M';if(f==='x')return v+'×';return String(v);}
+function legend(host,series){const d=document.createElement('div');d.className='legend';d.innerHTML=series.map(s=>`<span><i style="background:${col(s.color)}"></i>${esc(s.name)}</span>`).join('');host.appendChild(d);}
+function table(host,head,rows){const det=document.createElement('details');det.innerHTML='<summary>數據表</summary>';const t=document.createElement('table');t.innerHTML='<tr>'+head.map(h=>`<th>${esc(h)}</th>`).join('')+'</tr>'+rows.map(r=>'<tr>'+r.map(c=>`<td>${esc(c)}</td>`).join('')+'</tr>').join('');det.appendChild(t);host.appendChild(det);}
+function render(host){
+ let C;try{C=JSON.parse(host.dataset.chart);}catch(e){host.textContent='chart error';return;}
+ const W=Math.round(Math.max(320,Math.min(720,host.clientWidth||700))),NARROW=W<560;
+ const mk=(H)=>{const s=el('svg',{viewBox:`0 0 ${W} ${H}`,role:'img'});host.appendChild(s);return s;};
+ if(C.series&&C.type!=='bars'||C.type==='bars'&&C.series.length>1)legend(host,C.series||[]);
+ if(C.type==='line'){
+  const markCount=(C.marks||[]).length;const H=(C.height||280)+markCount*20,m={l:46,r:14,t:12+markCount*20,b:26};const s=mk(H);const xs=C.x,n=xs.length;
+  const x0=xs[0],x1=xs[n-1];const x=v=>m.l+(v-x0)/(x1-x0||1)*(W-m.l-m.r);
+  const Y=C.y||{};const all=C.series.flatMap(q=>q.values.filter(v=>v!=null));const ymin=Y.min!=null?Y.min:Math.min(0,...all),ymax=Y.max!=null?Y.max:Math.max(...all)*1.08;
+  const y=v=>H-m.b-(v-ymin)/(ymax-ymin)*(H-m.t-m.b);
+  if(C.shade)el('rect',{x:x(C.shade[0]),y:m.t,width:x(C.shade[1])-x(C.shade[0]),height:H-m.t-m.b,fill:'var(--quote)'},s);
+  const st=Y.step||((ymax-ymin)/4);for(let v=ymin;v<=ymax+1e-9;v+=st){el('line',{x1:m.l,x2:W-m.r,y1:y(v),y2:y(v),stroke:'var(--grid)'},s);txt(fmt(+v.toFixed(2),Y.fmt),{x:m.l-6,y:y(v)+4,'text-anchor':'end'},s);}
+  const xt=C.xticks||xs.filter((v,i)=>i%Math.ceil(n/(NARROW?5:9))===0);xt.forEach(v=>txt(C.xlabels?C.xlabels[xs.indexOf(v)]:Math.round(v),{x:x(v),y:H-8,'text-anchor':'middle'},s));
+  C.series.forEach(q=>{let d='';q.values.forEach((v,i)=>{if(v==null)return;d+=(d?'L':'M')+x(xs[i]).toFixed(1)+','+y(v).toFixed(1);});el('path',{d,fill:'none',stroke:col(q.color),'stroke-width':2,'stroke-dasharray':q.dash?'5 4':''},s);
+   if(q.dots)q.values.forEach((v,i)=>{if(v!=null)el('circle',{cx:x(xs[i]),cy:y(v),r:4,fill:col(q.color),stroke:'var(--surface)','stroke-width':1.5},s);});});
+  (C.marks||[]).forEach((mm,k)=>{el('line',{x1:x(mm.x),x2:x(mm.x),y1:m.t,y2:H-m.b,stroke:'var(--ink3)','stroke-dasharray':'3 3'},s);const t=txt(mm.label,{x:x(mm.x)+4,y:16+k*20,class:'lbl'},s);try{if(x(mm.x)+4+t.getComputedTextLength()>W-m.r){t.setAttribute('x',x(mm.x)-4);t.setAttribute('text-anchor','end');}}catch(e){}});
+  const vl=el('line',{y1:m.t,y2:H-m.b,stroke:'var(--ink3)',opacity:0},s);const ov=el('rect',{x:m.l,y:m.t,width:W-m.l-m.r,height:H-m.t-m.b,fill:'transparent'},s);
+  const mv=ev=>{const r=s.getBoundingClientRect();const px=(ev.clientX-r.left)/r.width*W;let bi=0;xs.forEach((v,i)=>{if(Math.abs(x(v)-px)<Math.abs(x(xs[bi])-px))bi=i;});vl.setAttribute('x1',x(xs[bi]));vl.setAttribute('x2',x(xs[bi]));vl.setAttribute('opacity',1);
+   show(`<b>${C.xlabels?C.xlabels[bi]:xs[bi]}</b>`+C.series.map(q=>`${esc(q.name)}：${fmt(q.values[bi],Y.fmt)}`).join('<br>'),ev);};
+  ov.addEventListener('pointermove',mv);ov.addEventListener('pointerdown',mv);ov.addEventListener('pointerleave',()=>{hide();vl.setAttribute('opacity',0);});
+  table(host,['',...C.series.map(q=>q.name)],xs.map((v,i)=>[C.xlabels?C.xlabels[i]:v,...C.series.map(q=>fmt(q.values[i],Y.fmt))]));
+ }
+ else if(C.type==='bars'){
+  const H=C.height||260,m={l:46,r:8,t:16,b:30};const s=mk(H);const cats=C.cats,ns=C.series.length,gw=(W-m.l-m.r)/cats.length;
+  const all=C.series.flatMap(q=>q.values);const Y=C.y||{};const ymin=Y.min!=null?Y.min:Math.min(0,...all),ymax=Y.max!=null?Y.max:Math.max(...all)*1.12;
+  const y=v=>m.t+(ymax-v)/(ymax-ymin)*(H-m.t-m.b);const st=Y.step||((ymax-ymin)/4);
+  for(let v=ymin;v<=ymax+1e-9;v+=st){el('line',{x1:m.l,x2:W-m.r,y1:y(v),y2:y(v),stroke:'var(--grid)'},s);txt(fmt(+v.toFixed(2),Y.fmt),{x:m.l-6,y:y(v)+4,'text-anchor':'end'},s);}
+  cats.forEach((c,i)=>{const x0=m.l+i*gw;const bw=gw*.76/ns;C.series.forEach((q,j)=>{const v=q.values[i];if(v==null)return;const bx=x0+gw*.12+j*bw;
+    el('rect',{x:bx,y:y(Math.max(0,v)),width:Math.max(1,bw-1.5),height:Math.max(1,Math.abs(y(v)-y(0))),rx:Math.min(3,bw/3),fill:col(q.colors?q.colors[i]:q.color)},s);
+    if(C.labels!==false&&(!NARROW||cats.length<=8))txt(fmt(v,Y.fmt),{x:bx+bw/2,y:v>=0?y(v)-4:y(v)+12,'text-anchor':'middle',class:'lbl'},s);});
+   if(!NARROW||cats.length<=8||i%2===0)txt(c,{x:x0+gw/2,y:H-10,'text-anchor':'middle'},s);
+   const hit=el('rect',{x:x0,y:m.t,width:gw,height:H-m.t-m.b,fill:'transparent'},s);const f=ev=>show(`<b>${esc(c)}</b>`+C.series.map(q=>`${esc(q.name)}：${fmt(q.values[i],Y.fmt)}`).join('<br>'),ev);hit.addEventListener('pointermove',f);hit.addEventListener('pointerdown',f);hit.addEventListener('pointerleave',hide);});
+  table(host,['',...C.series.map(q=>q.name)],cats.map((c,i)=>[c,...C.series.map(q=>fmt(q.values[i],Y.fmt))]));
+ }
+ else if(C.type==='hbar'){
+  const rows=C.rows,rh=NARROW?54:38,m={l:NARROW?8:(C.labelWidth||200),r:80,t:6,b:6};const H=m.t+m.b+rows.length*rh;const s=mk(H);
+  const max=C.max||Math.max(...rows.map(r=>r.value))*1.05;const x=v=>m.l+v/max*(W-m.l-m.r);
+  rows.forEach((r,i)=>{const yy=m.t+i*rh+(NARROW?18:4);if(NARROW)txt(r.label,{x:m.l,y:yy-4},s);else txt(r.label,{x:m.l-10,y:yy+15,'text-anchor':'end'},s);
+   el('rect',{x:m.l,y:yy,width:Math.max(2,x(r.value)-m.l),height:22,rx:4,fill:col(r.color)},s);txt(r.text!=null?r.text:String(r.value),{x:x(r.value)+6,y:yy+15,class:'lbl'},s);});
+  table(host,['項目','數值'],rows.map(r=>[r.label,r.text!=null?r.text:r.value]));
+ }
+ else if(C.type==='waterfall'){
+  const H=C.height||230,m={l:46,r:10,t:18,b:44};const s=mk(H);const steps=C.steps;let run=0;const bars=steps.map(st=>{let a,b;if(st.kind==='total'){a=0;b=st.value;run=st.value;}else if(st.kind==='end'){a=0;b=run;}else{a=run;b=run+st.value;run=b;}return [Math.min(a,b),Math.max(a,b),st];});
+  const Y=C.y||{};const ymax=Y.max||Math.max(...bars.map(b=>b[1]))*1.1,ymin=Y.min||Math.min(0,...bars.map(b=>b[0]));const y=v=>H-m.b-(v-ymin)/(ymax-ymin)*(H-m.t-m.b);const bw=(W-m.l-m.r)/steps.length;
+  const st_=Y.step||((ymax-ymin)/4);for(let v=ymin;v<=ymax+1e-9;v+=st_){el('line',{x1:m.l,x2:W-m.r,y1:y(v),y2:y(v),stroke:'var(--grid)'},s);txt(fmt(+v.toFixed(1),Y.fmt),{x:m.l-6,y:y(v)+4,'text-anchor':'end'},s);}
+  bars.forEach(([lo,hi,st],i)=>{const x0=m.l+i*bw+bw*.18;el('rect',{x:x0,y:y(hi),width:bw*.64,height:Math.max(2,y(lo)-y(hi)),rx:4,fill:col(st.color||(st.kind?'c1':(st.value<0?'c2':'c1')))},s);
+   txt(st.text||fmt(st.value,Y.fmt),{x:x0+bw*.32,y:y(hi)-6,'text-anchor':'middle',class:'lbl'},s);txt(st.label,{x:x0+bw*.32,y:H-m.b+18,'text-anchor':'middle'},s);});
+  table(host,['步驟','數值'],steps.map(st=>[st.label,st.text||fmt(st.value,Y.fmt)]));
+ }
+ else if(C.type==='timeline'){
+  const ev=C.events,rowH=NARROW?46:36,m={l:10,r:10,t:10,b:24};const H=m.t+m.b+ev.length*rowH;const s=mk(H);const a=C.start,b=C.end;const x=v=>m.l+(v-a)/(b-a)*(W-m.l-m.r);
+  for(let t=Math.ceil(a/5)*5;t<=b;t+=NARROW?10:5){el('line',{x1:x(t),x2:x(t),y1:m.t,y2:H-m.b,stroke:'var(--grid)'},s);txt(t,{x:x(t),y:H-6,'text-anchor':'middle'},s);}
+  ev.forEach((e,i)=>{const cy=m.t+i*rowH+rowH/2;const x1_=x(e.year),x2_=x(e.end||e.year);
+   if(e.end)el('rect',{x:x1_,y:cy-7,width:Math.max(6,x2_-x1_),height:14,rx:7,fill:col(e.color)},s);else el('circle',{cx:x1_,cy,r:7,fill:col(e.color),stroke:'var(--surface)','stroke-width':2},s);
+   const t=txt((e.end?e.year+'–'+e.end:e.year)+'　'+e.label,{x:x2_+12,y:cy+4,'text-anchor':'start'},s);t.style.fontSize=NARROW?'11px':'12px';let tw=0;try{tw=t.getComputedTextLength();}catch(er){tw=0;}
+   if(x2_+12+tw>W-m.r){if(x1_-12-tw>=m.l){t.setAttribute('x',x1_-12);t.setAttribute('text-anchor','end');}else{t.setAttribute('x',Math.max(m.l,W-m.r-tw));t.setAttribute('y',cy-12);}}});
+  table(host,['年份','事件'],ev.map(e=>[e.end?e.year+'–'+e.end:e.year,e.label]));
+ } else if(C.type==='lanes'){
+  const L=C.lanes,rh=NARROW?64:52,m={l:NARROW?8:170,r:14,t:8,b:24};const H=m.t+m.b+L.length*rh;const s=mk(H);const a=C.start,b=C.end;const x=v=>m.l+(v-a)/(b-a)*(W-m.l-m.r);
+  const KC={rule:'var(--c1)',repeat:'var(--c2)',fix:'var(--c3)'};
+  for(let t=Math.ceil(a/10)*10;t<=b;t+=10){el('line',{x1:x(t),x2:x(t),y1:m.t,y2:H-m.b,stroke:'var(--grid)'},s);txt(t,{x:x(t),y:H-6,'text-anchor':'middle'},s);}
+  L.forEach((ln,i)=>{const cy=m.t+i*rh+(NARROW?36:rh/2);if(NARROW)txt(ln.label,{x:m.l,y:cy-16,class:'lbl'},s);else txt(ln.label,{x:m.l-10,y:cy+4,'text-anchor':'end',class:'lbl'},s);
+   el('line',{x1:x(ln.events[0].year),x2:x(ln.events[ln.events.length-1].year),y1:cy,y2:cy,stroke:'var(--rule)','stroke-width':2},s);
+   ln.events.forEach(e=>{const c=el('circle',{cx:x(e.year),cy,r:8,fill:KC[e.kind]||'var(--ink3)',stroke:'var(--surface)','stroke-width':2},s);
+    const hit=el('circle',{cx:x(e.year),cy,r:14,fill:'transparent'},s);const f=ev=>show(`<b>${e.year}</b>${esc(e.text)}`,ev);hit.addEventListener('pointermove',f);hit.addEventListener('pointerdown',f);hit.addEventListener('pointerleave',hide);});});
+  table(host,['主題','年份','事件'],L.flatMap(ln=>ln.events.map(e=>[ln.label,e.year,e.text])));
+ }
+}
+document.querySelectorAll('.chart[data-chart]').forEach(render);
+})();
+
+
+(function(){
+ function tog(a,b,ga,gb,note,notes,dimId){
+  var A=document.getElementById(a),B=document.getElementById(b),GA=document.getElementById(ga),GB=document.getElementById(gb),N=document.getElementById(note),F=dimId?document.getElementById(dimId):null;
+  if(!A)return;
+  function set(s){A.setAttribute('aria-pressed',s==='a');B.setAttribute('aria-pressed',s==='b');GA.style.opacity=s==='a'?1:0;GB.style.opacity=s==='b'?1:0;if(F)F.classList.toggle('dim',s==='a');N.textContent=notes[s];}
+  A.onclick=function(){set('a')};B.onclick=function(){set('b')};
+ }
+ tog('vc-a','vc-b','vc-ga','vc-gb','vc-note',{a:'戰勝四強各說各話，戰敗的法國被排除在外。奧地利和英國擋不住俄普聯手，英國的陸軍還被綁在北美。',b:'英美《根特條約》讓英國騰出兵力。英、奧、法簽下秘密防禦條約，二對二變成三對二，俄普開始讓步。'},'n-fr');
+})();
+</script>
+</body>
+</html>
