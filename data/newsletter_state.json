@@ -1,5 +1,5 @@
 {
-  "last_sent_at": "2026-12-12T10:01:21.133Z",
+  "last_sent_at": "2026-12-18T22:39:02.544Z",
   "history": [
     {
       "sent_at": "2026-05-09T03:02:04.013Z",
@@ -792,6 +792,28 @@
           "title": "巴菲特的判斷: A Casebook of Warren Buffett's Decisions, 1965–2025",
           "link": "https://chunghaolee.com/posts/buffett-casebook/",
           "pubDate": "2026-12-05T13:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "sent_at": "2026-12-18T22:39:02.544Z",
+      "broadcast_id": "8bd31436-1ec7-4d06-a69b-410368b6ae2f",
+      "item_count": 3,
+      "items": [
+        {
+          "title": "[External Article] - 十年，你的時間去了哪些平台？丨晚點小數據",
+          "link": "https://chunghaolee.com/reading-notes/%E4%BD%A0%E7%9A%84%E6%99%82%E9%96%93%E5%8E%BB%E4%BA%86%E5%93%AA%E4%BA%9B%E5%B9%B3%E5%8F%B0/",
+          "pubDate": "2026-12-14T00:10:00.000Z"
+        },
+        {
+          "title": "俾斯麥的判斷: A Casebook of Bismarck’s Decisions",
+          "link": "https://chunghaolee.com/posts/bismarck-casebook/",
+          "pubDate": "2026-12-12T13:05:00.000Z"
+        },
+        {
+          "title": "梅特涅的判斷: A Casebook of Metternich’s Decisions",
+          "link": "https://chunghaolee.com/posts/metternich-casebook/",
+          "pubDate": "2026-12-12T13:00:00.000Z"
         }
       ]
     }
