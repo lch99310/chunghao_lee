@@ -8,7 +8,7 @@ showAuthor = true
 
 ## AI makes mistakes. I find out why.
 
-I learned this work on factory lines, long before AI. Today I do it for AI at TikTok.
+Long before AI, I worked on factory lines. That is where I learned to find out why things go wrong. Today I do the same for AI at TikTok.
 
 Hi, I'm **Chung-Hao (CH) Lee 李崇豪**, based in Sydney.
 
