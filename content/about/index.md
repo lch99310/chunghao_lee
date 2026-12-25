@@ -26,7 +26,7 @@ Different places, the same work: analysis to find out why, and process so the fi
 
 ### The machines underneath
 
-AI also needs machines to run on. For the past two years I've been studying the data centres that house them — power, cooling, where to build, cost and contracts — and writing it up as I go: the 14-part [Data Center 101](/tags/data-center-101/) series, a data-driven framework for where to build data centres in Australia, made at GovHack 2025, a public hackathon, a [daily briefing](https://github.com/lch99310/My_Daily_Digest) I run on data-centre and power-grid news, and essays on the capital behind the build, starting with [Why Global Capital Is Betting on Sydney's AI Data Centers](/posts/sydney-ai-data-center-advantages/).
+AI also needs machines to run on. I come to them from hardware manufacturing, where suppliers, process control and finding the cause of a failure were the daily work. For the past two years I've been studying the data centres that house them — power, cooling, where to build, cost and contracts — and writing it up as I go: the 14-part [Data Center 101](/tags/data-center-101/) series, a data-driven framework for where to build data centres in Australia, made at GovHack 2025, a public hackathon, a [daily briefing](https://github.com/lch99310/My_Daily_Digest) I run on data-centre and power-grid news, and essays on the capital behind the build, starting with [Why Global Capital Is Betting on Sydney's AI Data Centers](/posts/sydney-ai-data-center-advantages/).
 
 ---
 
@@ -35,7 +35,7 @@ AI also needs machines to run on. For the past two years I've been studying the 
 ### TikTok — Product Operations Manager, Model Operation (AI/ML)
 *Sydney · 2025 – present*
 
-I own two connected pieces of work on TikTok's AI models: the evaluation data that shows whether a model is right, and the Root Cause Analysis (RCA) that explains why when it isn't.
+My work on TikTok's AI models has two connected parts: the evaluation data that shows whether a model is right, and the Root Cause Analysis (RCA) that explains why when it isn't.
 
 #### AI agents + evaluation pipeline — from 0→1
 
