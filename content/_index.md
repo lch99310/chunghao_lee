@@ -1,4 +1,4 @@
-I learned this on factory lines, long before AI. At Pegatron, when products started failing inspection, everyone first suspected our own line; the real cause was a supplier that had quietly changed one material. At Wistron, I used AI to catch laptop failures early. Now, at TikTok, I do the same for AI itself: build the answer keys that show whether it got things right, and find out why when it didn't.
+Long before AI, I worked on factory lines. That is where I learned to find out why things go wrong. At Pegatron, when products started failing inspection, everyone first suspected our own line; the real cause was a supplier that had quietly changed one material. At Wistron, I used AI to catch laptop failures early. Now, at TikTok, I do the same for AI itself: build the answer keys that show whether it got things right, and find out why when it didn't.
 
 [About me](about) · [Portfolio](Portfolio) · [Posts](posts)
 
