@@ -14,9 +14,9 @@ Hi, I'm **Chung-Hao (CH) Lee 李崇豪**, based in Sydney.
 
 ### Now: TikTok
 
-AI models make a huge number of judgment calls every day, and some of them will be wrong. At TikTok I built the process and the platform that find those mistakes, trace each one to its cause, and send it to the team that can fix it. It has cut investigation time by about 56%. The latest version adds an AI assistant that does the first round of digging, while people make the final call.
+AI models make a huge number of judgment calls every day, and some of them will be wrong. To know which ones, you need an answer key: cases where the right answer is already known. At TikTok I build it. I break one fuzzy judgment into small, clear questions, have a team of AI agents answer them, and have people check a sample of each batch.
 
-I also build the answer key. To know whether a model is right, you need cases where the right answer is already known. I use a team of AI agents to produce them, labeled at ~99% accuracy and used to test the models in production.
+When a model gets one wrong, the next question is why. I led the design of the process and the platform that help trace mistakes to their cause and send them to the team that can fix them. The latest version adds an AI assistant that does the first round of digging, while people make the final call.
 
 ### How I got here
 
@@ -26,40 +26,40 @@ Different places, the same work: analysis to find out why, and process so the fi
 
 ### The machines underneath
 
-AI also needs machines to run on. For the past two years I've been studying the data centres that house them — power, cooling, where to build, cost and contracts — and writing it up as I go: the 14-part [Data Center 101](/tags/data-center-101/) series, a data-driven framework for where to build data centres in Australia, made at GovHack 2025, a public hackathon, a [daily briefing](https://github.com/lch99310/My_Daily_Digest) I run on data-centre and power-grid news, and essays on the capital behind the build, starting with [Why Global Capital Is Betting on Sydney's AI Data Centers](/posts/sydney-ai-data-center-advantages/).
+AI also needs machines to run on. I come to them from hardware manufacturing, where suppliers, process control and finding the cause of a failure were the daily work. For the past two years I've been studying the data centres that house them — power, cooling, where to build, cost and contracts — and writing it up as I go: the 14-part [Data Center 101](/tags/data-center-101/) series, a data-driven framework for where to build data centres in Australia, made at GovHack 2025, a public hackathon, a [daily briefing](https://github.com/lch99310/My_Daily_Digest) I run on data-centre and power-grid news, and essays on the capital behind the build, starting with [Why Global Capital Is Betting on Sydney's AI Data Centers](/posts/sydney-ai-data-center-advantages/).
 
 ---
 
 ## Experience
 
-### TikTok — Product Operation Manager, Model Operation (AI/ML)
+### TikTok — Product Operations Manager, Model Operation (AI/ML)
 *Sydney · 2025 – present*
 
-I own Root Cause Analysis for TikTok's AI safety models — the process, the platform, the AI agents that evaluate it, and the day-to-day operation that keeps production models improving.
-
-#### RCA process + platform — built both from 0→1
-
-- Designed the end-to-end RCA process from scratch: how issues surface, how the right cases are found, how root cause is analysed, and how each finding is routed to the owning team — algorithm, labeling, engineering, or policy — for the fix.
-- Built the platform that operationalizes that process: consolidated data scattered across disconnected systems into one standardized workspace, unifying discovery, investigation, analysis, and issue hand-off in one place. Authored 15+ PRDs (product requirement documents) across Engineering, Data, Ops, and Policy.
-- Cut end-to-end RCA time ~56% across the core team; 40+ active users, 10,000+ monthly queries, adoption spreading beyond RCA to adjacent functions.
-- Evolved through three versions — human checklists → decision trees → RCA Copilot, an AI agent that plans the evidence it needs, retrieves it through purpose-built skills, and traces every model error to a single root cause, with people steering and making the final call.
+My work on TikTok's AI models has two connected parts: the evaluation data that shows whether a model is right, and the Root Cause Analysis (RCA) that explains why when it isn't.
 
 #### AI agents + evaluation pipeline — from 0→1
 
 - Built multi-agent AI systems from scratch to clean and validate data at scale (prompt engineering, multi-agent orchestration, agent loops), producing the high-quality datasets used to evaluate production models.
-- Stood up the team's first systematic, repeatable model-evaluation pipeline: 62 iterations at ~99% labeling accuracy over 13 batches.
+- Stood up the team's first systematic, repeatable model-evaluation pipeline, reaching ~99% labeling accuracy.
+
+#### RCA process + platform — led both from 0→1
+
+- Designed the end-to-end RCA process from scratch: how issues surface, how the right cases are found, how root cause is analysed, and how each finding is routed to the owning team — algorithm, labeling, engineering, or policy — for the fix.
+- Led the design of the platform that puts that process to work: it consolidated data scattered across disconnected systems into one standardized workspace, unifying discovery, investigation, analysis, and issue hand-off in one place. Wrote its product requirements with Engineering, Data, Ops, and Policy.
+- Investigation time fell by about 56%, and teams beyond RCA have started using it.
+- Evolved through three versions — human checklists → decision trees → RCA Copilot, an AI agent that plans the evidence it needs, retrieves it through purpose-built skills, and helps trace an error to its root cause, with people steering and making the final call.
 
 #### RCA operation
 
 - In the system's early days, ran RCA across every production model — broad coverage while the process was still forming.
-- As the RCA platform matured and the operation scaled across the organisation, my scope focused to owning a high-priority safety model end-to-end in greater depth — raising that model's accuracy (F1) 38% (to 80%+) by having one AI agent describe what it sees, another decide, and an arbiter settle disagreements, which keeps the agents from making things up.
+- As the RCA platform matured and the operation scaled across the organisation, my scope focused to owning one important model end-to-end in greater depth — improving its accuracy by having one AI agent describe what it sees, another decide, and an arbiter settle disagreements, which keeps the agents from making things up.
 - Established a recurring Product–Ops–Policy review that turns root-cause findings into owned fixes — a standing governance forum with named accountability, replacing case-by-case escalation with a systematic feedback loop from risk discovery to downstream ownership.
 
 #### Story Sharing - When the model wasn't the problem
 
 **The goal was not a higher score. It was a score we could trust.**
 
-A high-priority safety model was making too many wrong calls. The obvious move was to tune the model and watch the score go up. I didn't start there, because the answer key we scored it against wasn't reliable yet. If the answers themselves are inconsistent, a rising score can simply mean the model has got better at copying the mistakes. You celebrate, then ship something worse.
+An important model was making too many wrong calls. The obvious move was to tune the model and watch the score go up. I didn't start there, because the answer key we scored it against wasn't reliable yet. If the answers themselves are inconsistent, a rising score can simply mean the model has got better at copying the mistakes. You celebrate, then ship something worse.
 
 So before touching the model, I fixed the answer key. First, I broke one big judgment into a few smaller questions, each with a clear standard, so two people, or two AI agents, were far more likely to agree. Second, I separated seeing from deciding: one agent only describes what is visible, with no rules in mind, and a second makes the call from that description. A judge that didn't write the description can't invent details to support a conclusion it has already reached. Third, I put people where they matter: instead of re-checking everything, we reviewed a sample of each batch and looked for the mistakes that kept coming back.
 
@@ -68,7 +68,7 @@ The model's accuracy (F1) rose 38%, to above 80%. The more valuable result was t
 **What looks like a model problem is often a measurement problem. Check the ruler before you tune the machine.**
 
 - *TikTok Spot Bonus Team Award, 2026 Q3*
-- *TikTok Spot Bonus Award, 2025 Q4 — for independently leading the RCA platform with strong ownership and cross-functional delivery.*
+- *TikTok Spot Bonus Award, 2025 Q4 — for leading the design and rollout of the RCA framework.*
 
 ---
 
@@ -125,7 +125,7 @@ MBA major in Supply Chain Management; MS in Information Systems with a machine-l
 ## Selected Achievements
 
 - **TikTok Spot Bonus Team Award, 2026 Q3**
-- **TikTok Spot Bonus Award, 2025 Q4** — for leading RCA Copilot 0→1
+- **TikTok Spot Bonus Award, 2025 Q4** — for leading the design and rollout of the RCA framework
 - **Dell Outstanding Leadership & Execution Award, 2023** — presented to the Wistron AI Team for the programme I led, signed by Dell's SVP of Worldwide Procurement
 - **Wistron Excellent Digital Transformation Project Award, 2023**
 - **Springer-published research** — *Baseball Informatics: From MiLB to MLB Debut*; featured in *Maryland Today* · UMD Outstanding Graduate Student Award nomination, 2022
@@ -138,7 +138,11 @@ MBA major in Supply Chain Management; MS in Information Systems with a machine-l
 
 ## Also Built in Public
 
-I tend to solve my own problems by building something, then open-sourcing it.
+I tend to solve my own problems by building something, then sharing it in public.
+
+**[Engram](/portfolio/engram/)** — a memory system for my AI: a second AI reviews important answers before I see them, scripted checks run before saving, and a mistake that comes back moves up to a stricter check.
+
+**[From 40 MW to usable capacity](/portfolio/data-center-contract-case-study/)** (in Chinese) — a commercial reading of a public data-centre contract filed with the US SEC.
 
 **[multi-lens-thinking](https://github.com/lch99310/multi-lens-thinking)** — a six-stage AI reasoning pipeline that routes a question through four parallel analytical lenses before answering.
 
