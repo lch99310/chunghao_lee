@@ -58,22 +58,22 @@ I kept the split from Part I: closed flagships count as frontier, while open-sou
 
 沿用上一篇的分法，閉源旗艦算旗艦，開源模型和小型模型算大眾。把新推出的模型補進樣本，重新跑一次回歸，結果是：旗艦牌價每年大約降到前一年的七到八成，看頂層怎麼歸類。沿著這個斜率往前延伸，2030 年代後半以後，旗艦模型的價格會進入電力成本的範圍。[⁴]
 
-![Scatter chart: frontier list prices have drifted down since 2021, and the extrapolated trend meets the $0.033 power cost line in the second half of the 2030s or later; the commodity list-price regression shows no clear trend; DeepSeek V4.1 Flash, at $0.019 paid, is already below that line.](fig2-price-trend.png)
+![Scatter chart: frontier list prices have drifted down since 2021, and the extrapolated trend meets the $0.033 power cost line in the second half of the 2030s or later; the commodity list-price regression falls about 15% a year; DeepSeek V4.1 Flash, at $0.019 paid, is already below that line.](fig2-price-trend.png)
 
 <details>
 <summary>中文圖</summary>
 
-![散布圖：旗艦模型牌價自 2021 年以來緩步下降，外推在 2030 年代後半以後碰到每百萬詞元 0.033 美元的電力成本線；大眾模型的牌價回歸線沒有明顯趨勢；DeepSeek V4.1 Flash 實付 0.019 美元已低於該線](fig2-price-trend-zh.png)
+![散布圖：旗艦模型牌價自 2021 年以來緩步下降，外推在 2030 年代後半以後碰到每百萬詞元 0.033 美元的電力成本線；大眾模型的牌價回歸線每年降約一成五；DeepSeek V4.1 Flash 實付 0.019 美元已低於該線](fig2-price-trend-zh.png)
 
 </details>
 
-The list-price line for commodity models, in green, does not fall. It even tilts up slightly, though statistically there is no clear trend. Each generation is more capable, and open-source labs have also released stronger models at higher prices. To see how much cheaper commodity models have become, look at what it costs to buy the same capability. Epoch AI estimates that this cost drops 47% every quarter, which leaves about one-thirteenth after a year.[⁵]
+Commodity models are falling too. Put open-source models from DeepSeek, Qwen, GLM, MiniMax, Kimi, NVIDIA and Mistral together with the small models from each lab, and list prices drop by about 15% a year on average. Prices vary widely from model to model, so the margin of error is large. List prices fall slowly because each generation is more capable, and open-source labs have also released stronger models at higher prices. What users actually pay has fallen much faster: on OpenRouter, the average price paid for open-source models dropped 79% between early January and late November.[¹] Another way to look at it is what it costs to buy the same capability. Epoch AI estimates that this cost drops 47% every quarter, which leaves about one-thirteenth after a year.[⁵]
 
-大眾模型的牌價線（圖上的綠線）卻沒有往下走，甚至略微上揚，統計上看不出明顯趨勢。這是因為每一代的能力都在提高，開源陣營也推出了更強、定價更高的模型。要看它變便宜多少，得看「買到同樣的能力要花多少錢」。Epoch AI 的估計是，達到同等能力的成本每季下降 47%，一年下來只剩十三分之一左右。[⁵]
+大眾模型也在往下走。把 DeepSeek、Qwen、GLM、MiniMax、Kimi、NVIDIA、Mistral 等開源模型，和各家的小型模型放在一起，牌價平均每年降約一成五。各款價格差很多，這個估計的誤差不小。牌價降得慢，是因為每一代的能力都在提高，開源陣營也推出了更強、定價更高的模型。使用者實際付的錢降得快得多：OpenRouter 上，開源模型的實付均價從年初到 11 月下旬跌了 79%。[¹] 還有一種看法，是看「買到同樣的能力要花多少錢」。Epoch AI 的估計是，達到同等能力的成本每季下降 47%，一年下來只剩十三分之一左右。[⁵]
 
-The lowest point on the chart, the green diamond, is the October release of DeepSeek V4.1 Flash. Users on OpenRouter paid an average of $0.019 per million tokens for it, below the power cost line I drew six months ago.[¹] That does not mean it sells for less than its electricity. AI agents reread the same context again and again, caching spares most of the repeated computation, and each token now uses less power. The line itself is moving down.
+The lowest diamond on the chart is the October release of DeepSeek V4.1 Flash. Users on OpenRouter paid an average of $0.019 per million tokens for it, below the power cost line I drew six months ago.[¹] That does not mean it sells for less than its electricity. AI agents reread the same context again and again, caching spares most of the repeated computation, and each token now uses less power. The line itself is moving down.
 
-圖上最低的那個綠色菱形，是 DeepSeek V4.1 Flash 的 10 月版。它在 OpenRouter 上的實付均價是每百萬詞元 0.019 美元，已經低於我半年前畫的電力成本線。[¹] 這不代表它賣得比電費還便宜。AI agent 會反覆讀取同一份上下文，快取省下大部分的重複計算，每個詞元用的電也跟著變少，那條線本身正在往下移。
+圖上最低的那個菱形，是 DeepSeek V4.1 Flash 的 10 月版。它在 OpenRouter 上的實付均價是每百萬詞元 0.019 美元，已經低於我半年前畫的電力成本線。[¹] 這不代表它賣得比電費還便宜。AI agent 會反覆讀取同一份上下文，快取省下大部分的重複計算，每個詞元用的電也跟著變少，那條線本身正在往下移。
 
 So prices are not falling evenly. New tiers open at the top, and each one then begins to sink. Who is using the top, and who is using the bottom?
 
@@ -393,7 +393,7 @@ Intelligence may be on the same road. The next time a model gets cheaper, ask wh
 
 [³] Artificial Analysis, [model leaderboard](https://artificialanalysis.ai/leaderboards/models), Intelligence Index v5.1.1, retrieved December 25, 2026. Each model at its highest reasoning setting.
 
-[⁴] Same blended price as Part I (cache, input and output at 7:2:1) and same log-linear regression. Some points were read off the Part I chart, whose classification is kept; newly added open-source models such as DeepSeek V4 Pro, Kimi and GLM count as commodity. All frontier models (46): ÷1.29 a year, 95% interval 1.04 to 1.61, R² 0.11. With Fable and Astra set apart (40): ÷1.44, R² 0.23. With older high-priced models set apart as well (35): ÷1.26, R² 0.15. Commodity models (35): ×1.13 a year, 95% interval 0.78 to 1.65, R² 0.01, no detectable trend in either direction, so no extrapolation is drawn. This is a trend extrapolation, not a forecast.
+[⁴] Same blended price as Part I (cache, input and output at 7:2:1) and same log-linear regression. Some points were read off the Part I chart, whose classification is kept; newly added open-source models such as DeepSeek V4 Pro, Kimi and GLM count as commodity. All frontier models (46): ÷1.29 a year, 95% interval 1.04 to 1.61, R² 0.11. With Fable and Astra set apart (40): ÷1.44, R² 0.23. With older high-priced models set apart as well (35): ÷1.26, R² 0.15. Commodity models (54, combining the Part I sample with open-source and small models released since, using current OpenRouter prices where a lab publishes none): ÷1.18 a year, 95% interval 0.81 to 1.71, R² 0.01. A flat trend cannot be ruled out, so no extrapolation is drawn. Dollar levels for the open-source average price paid are the author's conversion from OpenRouter's shares and percentage change. This is a trend extrapolation, not a forecast.
 
 [⁵] Epoch AI, [The Plunging Price of Thought](https://epoch.ai/publications/the-plunging-price-of-thought).
 
@@ -448,7 +448,7 @@ Intelligence may be on the same road. The next time a model gets cheaper, ask wh
 
 [³] Artificial Analysis，[模型排行榜](https://artificialanalysis.ai/leaderboards/models)，智慧指數 v5.1.1，2026 年 12 月 25 日擷取，各模型取最高推理檔。
 
-[⁴] 沿用上一篇的混合價（快取：輸入：輸出為 7:2:1）與對數線性回歸；部分樣本由上一篇圖表讀點，分類也沿用上一篇；新加入的 DeepSeek V4 Pro、Kimi、GLM 等開源模型歸在大眾。全部旗艦（46 個）每年降到 1/1.29，95% 區間 1.04 至 1.61，R² 為 0.11；Fable 與 Astra 另計時（40 個）為 1/1.44，R² 為 0.23；新舊高價模型都另計時（35 個）為 1/1.26，R² 為 0.15。大眾模型（35 個）每年為前一年的 1.13 倍，95% 區間 0.78 至 1.65，R² 為 0.01，統計上看不出漲跌，因此不外推。此為趨勢外推，不是預測。
+[⁴] 沿用上一篇的混合價（快取：輸入：輸出為 7:2:1）與對數線性回歸；部分樣本由上一篇圖表讀點，分類也沿用上一篇；新加入的 DeepSeek V4 Pro、Kimi、GLM 等開源模型歸在大眾。全部旗艦（46 個）每年降到 1/1.29，95% 區間 1.04 至 1.61，R² 為 0.11；Fable 與 Astra 另計時（40 個）為 1/1.44，R² 為 0.23；新舊高價模型都另計時（35 個）為 1/1.26，R² 為 0.15。大眾模型（54 個，上一篇的樣本加上之後推出的開源與小型模型；原廠沒有公布牌價時，採用 OpenRouter 現價）每年降到 1/1.18，95% 區間 0.81 至 1.71，R² 為 0.01，統計上還不能排除持平，因此不外推。圖中開源模型實付均價的金額由作者依 OpenRouter 的占比與降幅換算。此為趨勢外推，不是預測。
 
 [⁵] Epoch AI，[The Plunging Price of Thought](https://epoch.ai/publications/the-plunging-price-of-thought)。
 
