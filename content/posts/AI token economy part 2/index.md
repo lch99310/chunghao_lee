@@ -58,18 +58,18 @@ I kept the split from Part I: closed flagships count as frontier, while open-sou
 
 沿用上一篇的分法，閉源旗艦算旗艦，開源模型和小型模型算大眾。把新推出的模型補進樣本，重新跑一次回歸，結果是：旗艦牌價每年大約降到前一年的七到八成，看頂層怎麼歸類。沿著這個斜率往前延伸，2030 年代後半以後，旗艦模型的價格會進入電力成本的範圍。[⁴]
 
-![Scatter chart: frontier list prices have drifted down since 2021, and the extrapolated trend meets the $0.033 power cost line in the second half of the 2030s or later; DeepSeek V4.1 Flash, at $0.019 paid, is already below that line.](fig2-price-trend.png)
+![Scatter chart: frontier list prices have drifted down since 2021, and the extrapolated trend meets the $0.033 power cost line in the second half of the 2030s or later; the commodity list-price regression shows no clear trend; DeepSeek V4.1 Flash, at $0.019 paid, is already below that line.](fig2-price-trend.png)
 
 <details>
 <summary>中文圖</summary>
 
-![散布圖：旗艦模型牌價自 2021 年以來緩步下降，外推在 2030 年代後半以後碰到每百萬詞元 0.033 美元的電力成本線；DeepSeek V4.1 Flash 實付 0.019 美元已低於該線](fig2-price-trend-zh.png)
+![散布圖：旗艦模型牌價自 2021 年以來緩步下降，外推在 2030 年代後半以後碰到每百萬詞元 0.033 美元的電力成本線；大眾模型的牌價回歸線沒有明顯趨勢；DeepSeek V4.1 Flash 實付 0.019 美元已低於該線](fig2-price-trend-zh.png)
 
 </details>
 
-Commodity models are moving faster. The green points on the chart do not seem to fall, because each generation is also more capable. The fair comparison is what it costs to buy the same capability. Epoch AI estimates that this cost drops 47% every quarter, which leaves about one-thirteenth after a year.[⁵]
+The list-price line for commodity models, in green, does not fall. It even tilts up slightly, though statistically there is no clear trend. Each generation is more capable, and open-source labs have also released stronger models at higher prices. To see how much cheaper commodity models have become, look at what it costs to buy the same capability. Epoch AI estimates that this cost drops 47% every quarter, which leaves about one-thirteenth after a year.[⁵]
 
-大眾模型走得更快。圖上的綠點看起來沒有往下掉，是因為每一代的能力都在提高。要比較，得看「買到同樣的能力要花多少錢」。Epoch AI 的估計是，達到同等能力的成本每季下降 47%，一年下來只剩十三分之一左右。[⁵]
+大眾模型的牌價線（圖上的綠線）卻沒有往下走，甚至略微上揚，統計上看不出明顯趨勢。這是因為每一代的能力都在提高，開源陣營也推出了更強、定價更高的模型。要看它變便宜多少，得看「買到同樣的能力要花多少錢」。Epoch AI 的估計是，達到同等能力的成本每季下降 47%，一年下來只剩十三分之一左右。[⁵]
 
 The lowest point on the chart, the green diamond, is the October release of DeepSeek V4.1 Flash. Users on OpenRouter paid an average of $0.019 per million tokens for it, below the power cost line I drew six months ago.[¹] That does not mean it sells for less than its electricity. AI agents reread the same context again and again, caching spares most of the repeated computation, and each token now uses less power. The line itself is moving down.
 
@@ -108,21 +108,21 @@ The most expensive text work is math and logic, at an average of $1.01 per milli
 
 最貴的文字任務是數學與邏輯，每百萬詞元平均 1.01 美元，是寫程式的六倍以上。OpenRouter 的解釋是，解高等數學需要大量使用前沿模型，推理過程也特別長。[¹]
 
-This is what commodity markets tend to look like. Specialty grades sell at high prices in small amounts. Standard grades sell cheaply in bulk. Most of what people do in a day, such as writing email, summarizing, sorting, answering customers or fixing a few lines of code, needs only the standard grade.
+This is what commodity markets tend to look like. Frontier models are expensive and used sparingly. Commodity models are cheap and used in bulk. Most of what people do in a day, such as writing email, summarizing, sorting, answering customers or fixing a few lines of code, needs only a commodity model.
 
-這就是大宗商品市場常見的樣子。特殊規格的產品賣得貴、賣得少，標準品賣得便宜、賣得多。大多數人每天要做的事，寫信、摘要、分類、客服、改一段程式，用標準品就夠了。
+這就是大宗商品市場常見的樣子。旗艦模型賣得貴、用得少，大眾模型賣得便宜、用得多。大多數人每天要做的事，寫信、摘要、分類、客服、改一段程式，用大眾模型就夠了。
 
-Once the standard grade is good enough, volume takes off. And volume changes the structure of cost.
+Once commodity models are good enough, volume takes off. And volume changes the structure of cost.
 
-標準品一旦夠用，量就會暴增。而量，會改變成本的結構。
+大眾模型一旦夠用，量就會暴增。而量，會改變成本的結構。
 
 ---
 
 ## More volume, thinner cost // 量越大，成本越薄
 
-When a company builds a data center and fills it with chips, the money is gone on day one. Every additional token carries a little less of it.
+When a company builds a data center and fills it with chips, the money is gone on day one. Every additional token spreads that fixed cost a little thinner. Power is different. It is a variable cost: each extra token takes a little more electricity, and volume cannot dilute it. As fixed costs thin out, power is what remains at the bottom.
 
-蓋一座機房、買一批晶片，錢在第一天就花掉了。之後每多產出一個詞元(Token)，分到的成本就少一點。
+蓋一座機房、買一批晶片，錢在第一天就花掉了。之後每多產出一個詞元(Token)，攤薄的固定成本就少一點。電不一樣，電是變動成本，每多產出一個詞元，就要多用一點電，沒辦法靠量攤掉。固定成本越攤越薄，留在底部的就是電。
 
 Google is the easiest case to observe. In May 2025 it processed 480 trillion tokens a month. A year later it processed 3.2 quadrillion, 6.7 times as many.[⁶] Over the same period, quarterly depreciation at its parent, Alphabet, went from $5.0 billion to $7.1 billion, or 1.4 times.[⁷] Divide one by the other, roughly, and the depreciation carried by each token fell by nearly 80%.
 
@@ -285,21 +285,42 @@ Place the United States and China on that picture, and their strengths fall in d
 
 把美國和中國放進這張圖，兩邊的強項剛好錯開。
 
-| Layer | United States | China |
-|---|---|---|
-| **Applications** | High revenue. OpenAI and Anthropic have a combined run rate of about $131 billion [¹⁹] | High volume. More than 140 trillion tokens a day nationwide [⁸] |
-| **Models** | Leads in capability. Top index score of 65 [³] | Leads in open source. Top score of 43, at low prices [³] |
-| **Infrastructure** | Heavy investment. Four companies' quarterly capital spending is about 10 times that of Tencent, Alibaba and Baidu combined [⁷][¹⁷] | Built quickly, not yet full. Rack occupancy of 71.4% [²⁰] |
-| **Chips** | Leads in advanced design; most leading-edge manufacturing is done in Taiwan | Local capacity expanding; supply tight for now [¹³] |
-| **Energy** | Generated 4.43 trillion kWh in 2025 [²¹] | Consumed 10.37 trillion kWh in 2025 [²²] |
-
-| 層 | 美國 | 中國 |
-|---|---|---|
-| **應用** | 收入高。OpenAI 與 Anthropic 年化營收合計約 1,310 億美元 [¹⁹] | 用量大。全國每日超過 140 兆詞元(Token) [⁸] |
-| **模型** | 能力領先。評測指數最高 65 [³] | 開源領先，指數最高 43，價格低 [³] |
-| **基礎設施** | 投入大。四家單季資本支出約為騰訊、阿里、百度合計的 10 倍 [⁷][¹⁷] | 建得快，但沒用滿。機架上架率 71.4% [²⁰] |
-| **晶片** | 掌握最先進的設計，先進製程多由台灣代工 | 本地產能擴充中，短期供應偏緊 [¹³] |
-| **能源** | 2025 年發電 4.43 兆度 [²¹] | 2025 年用電 10.37 兆度 [²²] |
+<table>
+  <thead>
+    <tr>
+      <th style="width:20%; text-align:left; vertical-align:top;">Layer<br><span style="font-weight:400; opacity:.7;">層</span></th>
+      <th style="width:40%; text-align:left; vertical-align:top;">United States<br><span style="font-weight:400; opacity:.7;">美國</span></th>
+      <th style="width:40%; text-align:left; vertical-align:top;">China<br><span style="font-weight:400; opacity:.7;">中國</span></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="vertical-align:top;"><strong>Applications</strong><br><span style="font-weight:400; opacity:.7;">應用</span></td>
+      <td style="vertical-align:top;">High revenue. OpenAI and Anthropic have a combined run rate of about $131 billion [¹⁹]<br><span style="font-weight:400; opacity:.7;">收入高。OpenAI 與 Anthropic 年化營收合計約 1,310 億美元</span></td>
+      <td style="vertical-align:top;">High volume. More than 140 trillion tokens a day nationwide [⁸]<br><span style="font-weight:400; opacity:.7;">用量大。全國每日超過 140 兆詞元(Token)</span></td>
+    </tr>
+    <tr>
+      <td style="vertical-align:top;"><strong>Models</strong><br><span style="font-weight:400; opacity:.7;">模型</span></td>
+      <td style="vertical-align:top;">Leads in capability. Top index score of 65 [³]<br><span style="font-weight:400; opacity:.7;">能力領先。評測指數最高 65</span></td>
+      <td style="vertical-align:top;">Leads in open source. Top score of 43, at low prices [³]<br><span style="font-weight:400; opacity:.7;">開源領先，指數最高 43，價格低</span></td>
+    </tr>
+    <tr>
+      <td style="vertical-align:top;"><strong>Infrastructure</strong><br><span style="font-weight:400; opacity:.7;">基礎設施</span></td>
+      <td style="vertical-align:top;">Heavy investment. Four companies' quarterly capital spending is about 10 times that of Tencent, Alibaba and Baidu combined [⁷][¹⁷]<br><span style="font-weight:400; opacity:.7;">投入大。四家單季資本支出約為騰訊、阿里、百度合計的 10 倍</span></td>
+      <td style="vertical-align:top;">Built quickly, not yet full. Rack occupancy of 71.4% [²⁰]<br><span style="font-weight:400; opacity:.7;">建得快，但沒用滿。機架上架率 71.4%</span></td>
+    </tr>
+    <tr>
+      <td style="vertical-align:top;"><strong>Chips</strong><br><span style="font-weight:400; opacity:.7;">晶片</span></td>
+      <td style="vertical-align:top;">Leads in advanced design; most leading-edge manufacturing is done in Taiwan<br><span style="font-weight:400; opacity:.7;">掌握最先進的設計，先進製程多由台灣代工</span></td>
+      <td style="vertical-align:top;">Local capacity expanding; supply tight for now [¹³]<br><span style="font-weight:400; opacity:.7;">本地產能擴充中，短期供應偏緊</span></td>
+    </tr>
+    <tr>
+      <td style="vertical-align:top;"><strong>Energy</strong><br><span style="font-weight:400; opacity:.7;">能源</span></td>
+      <td style="vertical-align:top;">Generated 4.43 trillion kWh in 2025 [²¹]<br><span style="font-weight:400; opacity:.7;">2025 年發電 4.43 兆度</span></td>
+      <td style="vertical-align:top;">Consumed 10.37 trillion kWh in 2025 [²²]<br><span style="font-weight:400; opacity:.7;">2025 年用電 10.37 兆度</span></td>
+    </tr>
+  </tbody>
+</table>
 
 In the upper layers, the United States is quickest at turning capability into revenue. Its strength is capital: four companies spent $202 billion in a single quarter. China's strength lies further down. In 2025 it added more than 400 GW of wind and solar capacity alone. The United States added 53 GW of large-scale capacity from all sources.[²²][²⁴]
 
@@ -372,7 +393,7 @@ Intelligence may be on the same road. The next time a model gets cheaper, ask wh
 
 [³] Artificial Analysis, [model leaderboard](https://artificialanalysis.ai/leaderboards/models), Intelligence Index v5.1.1, retrieved December 25, 2026. Each model at its highest reasoning setting.
 
-[⁴] Same blended price as Part I (cache, input and output at 7:2:1) and same log-linear regression. Some points were read off the Part I chart, whose classification is kept; newly added open-source models such as DeepSeek V4 Pro, Kimi and GLM count as commodity. All frontier models (46): ÷1.29 a year, 95% interval 1.04 to 1.61, R² 0.11. With Fable and Astra set apart (40): ÷1.44, R² 0.23. With older high-priced models set apart as well (35): ÷1.26, R² 0.15. This is a trend extrapolation, not a forecast.
+[⁴] Same blended price as Part I (cache, input and output at 7:2:1) and same log-linear regression. Some points were read off the Part I chart, whose classification is kept; newly added open-source models such as DeepSeek V4 Pro, Kimi and GLM count as commodity. All frontier models (46): ÷1.29 a year, 95% interval 1.04 to 1.61, R² 0.11. With Fable and Astra set apart (40): ÷1.44, R² 0.23. With older high-priced models set apart as well (35): ÷1.26, R² 0.15. Commodity models (35): ×1.13 a year, 95% interval 0.78 to 1.65, R² 0.01, no detectable trend in either direction, so no extrapolation is drawn. This is a trend extrapolation, not a forecast.
 
 [⁵] Epoch AI, [The Plunging Price of Thought](https://epoch.ai/publications/the-plunging-price-of-thought).
 
@@ -427,7 +448,7 @@ Intelligence may be on the same road. The next time a model gets cheaper, ask wh
 
 [³] Artificial Analysis，[模型排行榜](https://artificialanalysis.ai/leaderboards/models)，智慧指數 v5.1.1，2026 年 12 月 25 日擷取，各模型取最高推理檔。
 
-[⁴] 沿用上一篇的混合價（快取：輸入：輸出為 7:2:1）與對數線性回歸；部分樣本由上一篇圖表讀點，分類也沿用上一篇；新加入的 DeepSeek V4 Pro、Kimi、GLM 等開源模型歸在大眾。全部旗艦（46 個）每年降到 1/1.29，95% 區間 1.04 至 1.61，R² 為 0.11；Fable 與 Astra 另計時（40 個）為 1/1.44，R² 為 0.23；新舊高價模型都另計時（35 個）為 1/1.26，R² 為 0.15。此為趨勢外推，不是預測。
+[⁴] 沿用上一篇的混合價（快取：輸入：輸出為 7:2:1）與對數線性回歸；部分樣本由上一篇圖表讀點，分類也沿用上一篇；新加入的 DeepSeek V4 Pro、Kimi、GLM 等開源模型歸在大眾。全部旗艦（46 個）每年降到 1/1.29，95% 區間 1.04 至 1.61，R² 為 0.11；Fable 與 Astra 另計時（40 個）為 1/1.44，R² 為 0.23；新舊高價模型都另計時（35 個）為 1/1.26，R² 為 0.15。大眾模型（35 個）每年為前一年的 1.13 倍，95% 區間 0.78 至 1.65，R² 為 0.01，統計上看不出漲跌，因此不外推。此為趨勢外推，不是預測。
 
 [⁵] Epoch AI，[The Plunging Price of Thought](https://epoch.ai/publications/the-plunging-price-of-thought)。
 
