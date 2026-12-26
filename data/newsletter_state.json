@@ -1,5 +1,5 @@
 {
-  "last_sent_at": "2026-12-18T22:39:02.544Z",
+  "last_sent_at": "2026-12-26T02:05:18.039Z",
   "history": [
     {
       "sent_at": "2026-05-09T03:02:04.013Z",
@@ -814,6 +814,18 @@
           "title": "梅特涅的判斷: A Casebook of Metternich’s Decisions",
           "link": "https://chunghaolee.com/posts/metternich-casebook/",
           "pubDate": "2026-12-12T13:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "sent_at": "2026-12-26T02:05:18.039Z",
+      "broadcast_id": "b1e37804-40f3-4a72-beb4-07df8c987428",
+      "item_count": 1,
+      "items": [
+        {
+          "title": "【Passport to AI Era Special Edition】When Intelligence Becomes a Commodity, Part II: Where Does the Price Stop?",
+          "link": "https://chunghaolee.com/posts/when-intelligence-becomes-a-commodity-part-2/",
+          "pubDate": "2026-12-26T00:00:00.000Z"
         }
       ]
     }
