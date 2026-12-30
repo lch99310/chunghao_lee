@@ -8,14 +8,15 @@ thumbnail = 'pic.png'
 
 ![](pic.png)
 
-This is the AI era. This series is what I learned from using AI in 2026, in three parts:
+This is the AI era. This series is what I learned from using AI in 2026, in four parts:
 
-現在是 AI 時代。這個系列是我 2026 年使用 AI 的心得，一共三篇：
+現在是 AI 時代。這個系列是我 2026 年使用 AI 的心得，一共四篇：
 
 <ul style="list-style: none; padding-left: 0; line-height: 1.9;">
   <li><strong>① Everyone Uses AI Now. But Do You Know If It Got It Right? // ① AI 時代，人人都用 AI，但你要知道 AI 做得對不對</strong> (this part // 本篇)</li>
   <li style="opacity: .45;"><a href="/posts/ai-and-people-2/">② Everyone Uses AI Now. But Do You Know Who Should Do What, and How? // ② AI 時代，人人都用 AI，但你要知道交給誰、怎麼做</a></li>
   <li style="opacity: .45;"><a href="/posts/ai-and-people-3/">③ Everyone Uses AI Now. But Do You Know What to Build? // ③ AI 時代，人人都用 AI，但你要知道要做什麼</a></li>
+  <li style="opacity: .45;"><a href="/posts/ai-and-people-4/">④ Everyone Uses AI Now. But We Need to Change How We Think and Work // ④ AI 時代，人人都用 AI，但思維跟做事方法要跟著調整</a></li>
 </ul>
 
 This part is about one thing: AI lets you walk into a new field and reach expert level fast, but whether its work is right is still yours to know.

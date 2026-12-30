@@ -8,14 +8,15 @@ thumbnail = 'pic.png'
 
 ![](pic.png)
 
-This is the AI era. This series is what I learned from using AI in 2026, in three parts:
+This is the AI era. This series is what I learned from using AI in 2026, in four parts:
 
-現在是 AI 時代。這個系列是我 2026 年使用 AI 的心得，一共三篇：
+現在是 AI 時代。這個系列是我 2026 年使用 AI 的心得，一共四篇：
 
 <ul style="list-style: none; padding-left: 0; line-height: 1.9;">
   <li style="opacity: .45;"><a href="/posts/ai-and-people-1/">① Everyone Uses AI Now. But Do You Know If It Got It Right? // ① AI 時代，人人都用 AI，但你要知道 AI 做得對不對</a></li>
   <li style="opacity: .45;"><a href="/posts/ai-and-people-2/">② Everyone Uses AI Now. But Do You Know Who Should Do What, and How? // ② AI 時代，人人都用 AI，但你要知道交給誰、怎麼做</a></li>
   <li><strong>③ Everyone Uses AI Now. But Do You Know What to Build? // ③ AI 時代，人人都用 AI，但你要知道要做什麼</strong> (this part // 本篇)</li>
+  <li style="opacity: .45;"><a href="/posts/ai-and-people-4/">④ Everyone Uses AI Now. But We Need to Change How We Think and Work // ④ AI 時代，人人都用 AI，但思維跟做事方法要跟著調整</a></li>
 </ul>
 
 This part is about one thing: when doing is no longer scarce, what becomes scarce.
@@ -165,9 +166,9 @@ In 2024 I was stuck on the first half of the line from [Part 1](/posts/ai-and-pe
 
 2024 年的我，卡在[第一篇](/posts/ai-and-people-1/)那句話的前半句：因為不會，所以做不到。2026 年，這句話不成立了。「不會」這個藉口被拿走之後，留下來的只剩一個問題：**你想做什麼？**
 
-This series covered three things. Doing has become cheap, but you have to know whether the work is right; you have to know who should do each piece; and finally, you have to know what to build. The first two are methods anyone can copy. The third comes from the life you've lived, the things you've seen, the dots you've connected, and it can't be copied.
+The first three parts of this series covered three things. Doing has become cheap, but you have to know whether the work is right; you have to know who should do each piece; and finally, you have to know what to build. The first two are methods anyone can copy. The third comes from the life you've lived, the things you've seen, the dots you've connected, and it can't be copied.
 
-這個系列談了三件事。做變便宜了，但你得知道它做得對不對；你得知道每件事該交給誰；最後，你得知道要做什麼。前兩件，方法都抄得走；第三件，來自你過的生活、你看過的東西、你連起來的點，抄不走。
+這個系列的前三篇談了三件事。做變便宜了，但你得知道它做得對不對；你得知道每件事該交給誰；最後，你得知道要做什麼。前兩件，方法都抄得走；第三件，來自你過的生活、你看過的東西、你連起來的點，抄不走。
 
 As long as the people using products are people, there's a place for people who understand people.
 
