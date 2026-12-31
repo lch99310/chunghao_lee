@@ -9,6 +9,11 @@ on:
     branches:
       - main
 
+  # Rebuild at 00:00 AEDT on 1 January 2027 (13:00 UTC on 31 December).
+  # Scheduled runs can start late; the date gate below prevents later annual rebuilds.
+  schedule:
+    - cron: "0 13 31 12 *"
+
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
 
@@ -31,8 +36,26 @@ defaults:
     shell: bash
 
 jobs:
+  # Allow the scheduled rebuild only on the intended UTC date.
+  publication-window:
+    runs-on: ubuntu-latest
+    outputs:
+      run-build: ${{ steps.check.outputs.run-build }}
+    steps:
+      - id: check
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          if [ "$EVENT_NAME" != "schedule" ] || [ "$(date -u +%F)" = "2026-12-31" ]; then
+            echo "run-build=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "run-build=false" >> "$GITHUB_OUTPUT"
+          fi
+
   # Build job
   build:
+    needs: publication-window
+    if: needs.publication-window.outputs.run-build == 'true'
     runs-on: ubuntu-latest
     env:
       DART_SASS_VERSION: 1.89.2
