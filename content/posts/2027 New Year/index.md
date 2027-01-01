@@ -1,14 +1,14 @@
 +++
 date = '2027-01-01T00:00:00+11:00'
 publishDate = '2027-01-01T00:00:00+11:00'
-title = '謝謝大家在2026的陪伴，我們一起在2027勇攀高峰，新年快樂'
+title = 'Thank You for Being Part of My 2026. Together, Let's Reach New Heights in 2027. Happy New Year!'
 tags = ['Sharing', 'AI', '中文']
 thumbnail = 'pic.jpg'
 +++
 
 ![AI agents celebrate the New Year together beside Sydney Harbour, with the Harbour Bridge, Opera House and fireworks behind them.](pic.jpg)
 
-## Thank You for Being Part of My 2026. Together, Let's Reach New Heights in 2027. Happy New Year!
+## 謝謝大家在2026的陪伴，我們一起在2027勇攀高峰，新年快樂
 
 As the fireworks light up Sydney Harbour, I want to wish all my readers and AI agents a very Happy New Year.
 
