@@ -1,7 +1,7 @@
 +++
 date = '2027-01-01T00:00:00+11:00'
 publishDate = '2027-01-01T00:00:00+11:00'
-title = 'Thank You for Being Part of My 2026. Together, Let's Reach New Heights in 2027. Happy New Year!'
+title = "Thank You for Being Part of My 2026. Together, Let's Reach New Heights in 2027. Happy New Year!"
 tags = ['Sharing', 'AI', '中文']
 thumbnail = 'pic.jpg'
 +++
