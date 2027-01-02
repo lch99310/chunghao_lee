@@ -1,5 +1,5 @@
 {
-  "last_sent_at": "2026-12-26T02:05:18.039Z",
+  "last_sent_at": "2027-01-02T00:29:43.787Z",
   "history": [
     {
       "sent_at": "2026-05-09T03:02:04.013Z",
@@ -826,6 +826,33 @@
           "title": "【Passport to AI Era Special Edition】When Intelligence Becomes a Commodity, Part II: Where Does the Price Stop?",
           "link": "https://chunghaolee.com/posts/when-intelligence-becomes-a-commodity-part-2/",
           "pubDate": "2026-12-26T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "sent_at": "2027-01-02T00:29:43.787Z",
+      "broadcast_id": "30b9fb27-9a5c-4f24-b48a-d89f8f3440b6",
+      "item_count": 4,
+      "items": [
+        {
+          "title": "Thank You for Being Part of My 2026. Together, Let's Reach New Heights in 2027. Happy New Year!",
+          "link": "https://chunghaolee.com/posts/2027-new-year/",
+          "pubDate": "2026-12-31T13:00:00.000Z"
+        },
+        {
+          "title": "Everyone Uses AI Now. But We Need to Change How We Think and Work",
+          "link": "https://chunghaolee.com/posts/ai-and-people-4/",
+          "pubDate": "2026-12-30T12:46:00.000Z"
+        },
+        {
+          "title": "[External Article] - 從 SemiAnalysis 到華爾街，AI 正在改變金融業丨Rollout Lab",
+          "link": "https://chunghaolee.com/reading-notes/external-article----%E5%BE%9E-semianalysis-%E5%88%B0%E8%8F%AF%E7%88%BE%E8%A1%97ai-%E6%AD%A3%E5%9C%A8%E6%94%B9%E8%AE%8A%E9%87%91%E8%9E%8D%E6%A5%AD/",
+          "pubDate": "2026-12-30T00:10:00.000Z"
+        },
+        {
+          "title": "[External Article] - 每度電少賺 25%，寧德時代的利潤去哪兒了",
+          "link": "https://chunghaolee.com/reading-notes/external-article----%E6%AF%8F%E5%BA%A6%E9%9B%BB%E5%B0%91%E8%B3%BA-25%E5%AF%A7%E5%BE%B7%E6%99%82%E4%BB%A3%E7%9A%84%E5%88%A9%E6%BD%A4%E5%8E%BB%E5%93%AA%E5%85%92%E4%BA%86/",
+          "pubDate": "2026-12-30T00:10:00.000Z"
         }
       ]
     }
